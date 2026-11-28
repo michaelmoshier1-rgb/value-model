@@ -1929,6 +1929,384 @@
 "close_fair": 0.77,
 "clv": 1.52946,
 "close_mins": 38
+},
+"401926212|h2h": {
+"id": "401926212|h2h",
+"sport": "cbb",
+"event_id": "401926212",
+"commence": "2026-11-28T13:00:00-05:00",
+"mkt": "h2h",
+"side": "home",
+"home": "Purdue Fort Wayne",
+"away": "Wofford",
+"game": "Wofford @ Purdue Fort Wayne",
+"label": "Purdue Fort Wayne",
+"book": "kalshi",
+"price": 0.57,
+"american": null,
+"d_eff": 1.70312,
+"fair": 0.6191,
+"model": 0.8222,
+"edge": 0.0544,
+"max_price": 0.5841,
+"units": 1.0,
+"why": [
+"rating +2.9 (home)",
+"home +9.8"
+],
+"locked_at": "2026-11-28T08:58:54.424768-05:00",
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"close_price": null,
+"close_fair": null,
+"clv": null,
+"close_mins": null
+},
+"401926757|h2h": {
+"id": "401926757|h2h",
+"sport": "cbb",
+"event_id": "401926757",
+"commence": "2026-11-28T13:30:00-05:00",
+"mkt": "h2h",
+"side": "away",
+"home": "Pepperdine",
+"away": "Lehigh",
+"game": "Lehigh @ Pepperdine",
+"label": "Lehigh",
+"book": "kalshi",
+"price": 0.19,
+"american": null,
+"d_eff": 4.98075,
+"fair": 0.2237,
+"model": 0.3304,
+"edge": 0.1141,
+"max_price": 0.2057,
+"units": 1.0,
+"why": [
+"rating +4.4 (home)",
+"Lehigh B2B",
+"travel +0.8"
+],
+"locked_at": "2026-11-28T08:58:54.424768-05:00",
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"close_price": null,
+"close_fair": null,
+"clv": null,
+"close_mins": null
+},
+"401924779|h2h": {
+"id": "401924779|h2h",
+"sport": "cbb",
+"event_id": "401924779",
+"commence": "2026-11-28T14:00:00-05:00",
+"mkt": "h2h",
+"side": "home",
+"home": "Morgan State",
+"away": "Manhattan",
+"game": "Manhattan @ Morgan State",
+"label": "Morgan State",
+"book": "kalshi",
+"price": 0.58,
+"american": null,
+"d_eff": 1.6749,
+"fair": 0.6256,
+"model": 0.7863,
+"edge": 0.0478,
+"max_price": 0.5905,
+"units": 1.0,
+"why": [
+"rating +0.2 (home)",
+"home +9.8",
+"travel +0.6"
+],
+"locked_at": "2026-11-28T08:58:54.424768-05:00",
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"close_price": null,
+"close_fair": null,
+"clv": null,
+"close_mins": null
+},
+"401921031|h2h": {
+"id": "401921031|h2h",
+"sport": "cbb",
+"event_id": "401921031",
+"commence": "2026-11-28T14:00:00-05:00",
+"mkt": "h2h",
+"side": "home",
+"home": "UNC Asheville",
+"away": "Georgia Southern",
+"game": "Georgia Southern @ UNC Asheville",
+"label": "UNC Asheville",
+"book": "kalshi",
+"price": 0.47,
+"american": null,
+"d_eff": 2.05155,
+"fair": 0.545,
+"model": 0.732,
+"edge": 0.118,
+"max_price": 0.5116,
+"units": 1.0,
+"why": [
+"rating -1.5 (home)",
+"home +9.8"
+],
+"locked_at": "2026-11-28T08:58:54.424768-05:00",
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"close_price": null,
+"close_fair": null,
+"clv": null,
+"close_mins": null
+},
+"401920350|h2h": {
+"id": "401920350|h2h",
+"sport": "cbb",
+"event_id": "401920350",
+"commence": "2026-11-28T14:00:00-05:00",
+"mkt": "h2h",
+"side": "home",
+"home": "Presbyterian",
+"away": "Sacramento State",
+"game": "Sacramento State @ Presbyterian",
+"label": "Presbyterian",
+"book": "kalshi",
+"price": 0.55,
+"american": null,
+"d_eff": 1.76266,
+"fair": 0.6054,
+"model": 0.7933,
+"edge": 0.0671,
+"max_price": 0.5706,
+"units": 1.0,
+"why": [
+"rating +0.5 (home)",
+"home +9.8",
+"travel +0.4"
+],
+"locked_at": "2026-11-28T08:58:54.424768-05:00",
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"close_price": null,
+"close_fair": null,
+"clv": null,
+"close_mins": null
+},
+"401911202|h2h": {
+"id": "401911202|h2h",
+"sport": "cbb",
+"event_id": "401911202",
+"commence": "2026-11-28T14:00:00-05:00",
+"mkt": "h2h",
+"side": "home",
+"home": "Harvard",
+"away": "Fordham",
+"game": "Fordham @ Harvard",
+"label": "Harvard",
+"book": "kalshi",
+"price": 0.42,
+"american": null,
+"d_eff": 2.28806,
+"fair": 0.4807,
+"model": 0.703,
+"edge": 0.0999,
+"max_price": 0.4494,
+"units": 1.0,
+"why": [
+"rating -2.1 (home)",
+"home +9.8"
+],
+"locked_at": "2026-11-28T08:58:54.424768-05:00",
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"close_price": null,
+"close_fair": null,
+"clv": null,
+"close_mins": null
+},
+"401911031|h2h": {
+"id": "401911031|h2h",
+"sport": "cbb",
+"event_id": "401911031",
+"commence": "2026-11-28T14:00:00-05:00",
+"mkt": "h2h",
+"side": "home",
+"home": "Southern Indiana",
+"away": "Ball State",
+"game": "Ball State @ Southern Indiana",
+"label": "Southern Indiana",
+"book": "kalshi",
+"price": 0.41,
+"american": null,
+"d_eff": 2.34229,
+"fair": 0.4821,
+"model": 0.7087,
+"edge": 0.1293,
+"max_price": 0.4508,
+"units": 1.0,
+"why": [
+"rating -2.2 (home)",
+"home +9.8"
+],
+"locked_at": "2026-11-28T08:58:54.424768-05:00",
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"close_price": null,
+"close_fair": null,
+"clv": null,
+"close_mins": null
+},
+"401924913|h2h": {
+"id": "401924913|h2h",
+"sport": "cbb",
+"event_id": "401924913",
+"commence": "2026-11-28T15:00:00-05:00",
+"mkt": "h2h",
+"side": "away",
+"home": "UNLV",
+"away": "UT Rio Grande Valley",
+"game": "UT Rio Grande Valley @ UNLV",
+"label": "UT Rio Grande Valley",
+"book": "kalshi",
+"price": 0.16,
+"american": null,
+"d_eff": 5.90291,
+"fair": 0.193,
+"model": 0.3068,
+"edge": 0.139,
+"max_price": 0.1771,
+"units": 1.0,
+"why": [
+"rating -3.3 (home)",
+"home +9.8"
+],
+"locked_at": "2026-11-28T08:58:54.424768-05:00",
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"close_price": null,
+"close_fair": null,
+"clv": null,
+"close_mins": null
+},
+"401925033|h2h": {
+"id": "401925033|h2h",
+"sport": "cbb",
+"event_id": "401925033",
+"commence": "2026-11-28T16:00:00-05:00",
+"mkt": "h2h",
+"side": "home",
+"home": "Louisiana",
+"away": "McNeese",
+"game": "McNeese @ Louisiana",
+"label": "Louisiana",
+"book": "kalshi",
+"price": 0.27,
+"american": null,
+"d_eff": 3.52365,
+"fair": 0.3263,
+"model": 0.5058,
+"edge": 0.1497,
+"max_price": 0.302,
+"units": 1.0,
+"why": [
+"rating -9.4 (home)",
+"home +9.8"
+],
+"locked_at": "2026-11-28T08:58:54.424768-05:00",
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"close_price": null,
+"close_fair": null,
+"clv": null,
+"close_mins": null
+},
+"401920924|h2h": {
+"id": "401920924|h2h",
+"sport": "cbb",
+"event_id": "401920924",
+"commence": "2026-11-28T16:00:00-05:00",
+"mkt": "h2h",
+"side": "home",
+"home": "Mount St. Mary's",
+"away": "Drexel",
+"game": "Drexel @ Mount St. Mary's",
+"label": "Mount St. Mary's",
+"book": "kalshi",
+"price": 0.35,
+"american": null,
+"d_eff": 2.7328,
+"fair": 0.4133,
+"model": 0.6257,
+"edge": 0.1295,
+"max_price": 0.3847,
+"units": 1.0,
+"why": [
+"rating -5.2 (home)",
+"home +9.8"
+],
+"locked_at": "2026-11-28T08:58:54.424768-05:00",
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"close_price": null,
+"close_fair": null,
+"clv": null,
+"close_mins": null
+},
+"401927367|h2h": {
+"id": "401927367|h2h",
+"sport": "cbb",
+"event_id": "401927367",
+"commence": "2026-11-28T18:00:00-05:00",
+"mkt": "h2h",
+"side": "home",
+"home": "North Dakota State",
+"away": "Drake",
+"game": "Drake @ North Dakota State",
+"label": "North Dakota State",
+"book": "kalshi",
+"price": 0.34,
+"american": null,
+"d_eff": 2.81129,
+"fair": 0.3908,
+"model": 0.5543,
+"edge": 0.0988,
+"max_price": 0.3633,
+"units": 1.0,
+"why": [
+"rating +1.9 (home)",
+"N Dakota St B2B",
+"Drake B2B"
+],
+"locked_at": "2026-11-28T08:58:54.424768-05:00",
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"close_price": null,
+"close_fair": null,
+"clv": null,
+"close_mins": null
 }
 },
 "closes": {
@@ -2423,7 +2801,7 @@
 }
 },
 "401861969": {
-"t": "2026-11-28T07:53:22.881077-05:00",
+"t": "2026-11-28T08:58:54.424768-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -2454,7 +2832,7 @@
 }
 },
 "401871102": {
-"t": "2026-11-28T07:53:22.881077-05:00",
+"t": "2026-11-28T08:58:54.424768-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -2485,7 +2863,7 @@
 }
 },
 "401869947": {
-"t": "2026-11-28T07:53:22.881077-05:00",
+"t": "2026-11-28T08:58:54.424768-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -2516,7 +2894,7 @@
 }
 },
 "401858316": {
-"t": "2026-11-28T07:53:22.881077-05:00",
+"t": "2026-11-28T08:58:54.424768-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -2541,13 +2919,13 @@
 -340.0
 ],
 "cur": [
-230.0,
--285.0
+240.0,
+-298.0
 ]
 }
 },
 "401858539": {
-"t": "2026-11-28T07:53:22.881077-05:00",
+"t": "2026-11-28T08:58:54.424768-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -2578,7 +2956,7 @@
 }
 },
 "401862843": {
-"t": "2026-11-28T07:53:22.881077-05:00",
+"t": "2026-11-28T08:58:54.424768-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -2609,7 +2987,7 @@
 }
 },
 "401858542": {
-"t": "2026-11-28T07:53:22.881077-05:00",
+"t": "2026-11-28T08:58:54.424768-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -2640,7 +3018,7 @@
 }
 },
 "401858541": {
-"t": "2026-11-28T07:53:22.881077-05:00",
+"t": "2026-11-28T08:58:54.424768-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -2671,7 +3049,7 @@
 }
 },
 "401860928": {
-"t": "2026-11-28T07:53:22.881077-05:00",
+"t": "2026-11-28T08:58:54.424768-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -3661,11 +4039,343 @@
 310.0
 ]
 }
+},
+"401926212": {
+"t": "2026-11-28T08:58:54.424768-05:00",
+"k": {
+"h2h": {
+"away": [
+0.43,
+0.44,
+0.56,
+0.57
+],
+"home": [
+0.57,
+0.58,
+0.42,
+0.43
+]
+},
+"spreads": [],
+"totals": []
+},
+"dk": {
+"open": [
+-130.0,
+110.0
+],
+"cur": [
+-135.0,
+114.0
+]
+}
+},
+"401926757": {
+"t": "2026-11-28T08:58:54.424768-05:00",
+"k": {
+"h2h": {
+"home": [
+0.81,
+0.82,
+0.18,
+0.19
+],
+"away": [
+0.18,
+0.19,
+0.81,
+0.82
+]
+},
+"spreads": [],
+"totals": []
+},
+"dk": {
+"open": [
+-470.0,
+360.0
+],
+"cur": [
+-550.0,
+410.0
+]
+}
+},
+"401924779": {
+"t": "2026-11-28T08:58:54.424768-05:00",
+"k": {
+"h2h": {
+"home": [
+0.56,
+0.58,
+0.42,
+0.44
+],
+"away": [
+0.42,
+0.43,
+0.57,
+0.58
+]
+},
+"spreads": [],
+"totals": []
+},
+"dk": {
+"open": [
+-155.0,
+130.0
+],
+"cur": [
+-148.0,
+124.0
+]
+}
+},
+"401921031": {
+"t": "2026-11-28T08:58:54.424768-05:00",
+"k": {
+"h2h": {
+"home": [
+0.46,
+0.47,
+0.53,
+0.54
+],
+"away": [
+0.53,
+0.54,
+0.46,
+0.47
+]
+},
+"spreads": [],
+"totals": []
+},
+"dk": {
+"open": [
+-125.0,
+105.0
+],
+"cur": [
+-102.0,
+-118.0
+]
+}
+},
+"401920350": {
+"t": "2026-11-28T08:58:54.424768-05:00",
+"k": {
+"h2h": {
+"away": [
+0.45,
+0.46,
+0.54,
+0.55
+],
+"home": [
+0.55,
+0.56,
+0.44,
+0.45
+]
+},
+"spreads": [],
+"totals": []
+},
+"dk": {
+"open": [
+-125.0,
+105.0
+],
+"cur": [
+-130.0,
+110.0
+]
+}
+},
+"401911202": {
+"t": "2026-11-28T08:58:54.424768-05:00",
+"k": {
+"h2h": {
+"home": [
+0.41,
+0.42,
+0.58,
+0.59
+],
+"away": [
+0.58,
+0.59,
+0.41,
+0.42
+]
+},
+"spreads": [],
+"totals": []
+},
+"dk": {
+"open": [
+136.0,
+-162.0
+],
+"cur": [
+136.0,
+-162.0
+]
+}
+},
+"401911031": {
+"t": "2026-11-28T08:58:54.424768-05:00",
+"k": {
+"h2h": {
+"home": [
+0.4,
+0.41,
+0.59,
+0.6
+],
+"away": [
+0.59,
+0.6,
+0.4,
+0.41
+]
+},
+"spreads": [],
+"totals": []
+},
+"dk": {
+"open": [
+124.0,
+-148.0
+],
+"cur": [
+136.0,
+-162.0
+]
+}
+},
+"401924913": {
+"t": "2026-11-28T08:58:54.424768-05:00",
+"k": {
+"h2h": {
+"away": [
+0.15,
+0.16,
+0.84,
+0.85
+],
+"home": [
+0.84,
+0.85,
+0.15,
+0.16
+]
+},
+"spreads": [],
+"totals": []
+},
+"dk": null
+},
+"401925033": {
+"t": "2026-11-28T08:58:54.424768-05:00",
+"k": {
+"h2h": {
+"home": [
+0.26,
+0.27,
+0.73,
+0.74
+],
+"away": [
+0.72,
+0.73,
+0.27,
+0.28
+]
+},
+"spreads": [],
+"totals": []
+},
+"dk": {
+"open": [
+300.0,
+-380.0
+],
+"cur": [
+260.0,
+-325.0
+]
+}
+},
+"401920924": {
+"t": "2026-11-28T08:58:54.424768-05:00",
+"k": {
+"h2h": {
+"home": [
+0.34,
+0.35,
+0.65,
+0.66
+],
+"away": [
+0.65,
+0.66,
+0.34,
+0.35
+]
+},
+"spreads": [],
+"totals": []
+},
+"dk": {
+"open": [
+185.0,
+-225.0
+],
+"cur": [
+180.0,
+-218.0
+]
+}
+},
+"401927367": {
+"t": "2026-11-28T08:58:54.424768-05:00",
+"k": {
+"h2h": {
+"home": [
+0.33,
+0.34,
+0.66,
+0.67
+],
+"away": [
+0.66,
+0.67,
+0.33,
+0.34
+]
+},
+"spreads": [],
+"totals": []
+},
+"dk": {
+"open": [
+195.0,
+-238.0
+],
+"cur": [
+185.0,
+-225.0
+]
+}
 }
 },
 "locks": {
-"nba": "2026-11-27T08:00:00-05:00",
-"cbb": "2026-11-27T08:00:00-05:00",
+"nba": "2026-11-28T08:00:00-05:00",
+"cbb": "2026-11-28T08:00:00-05:00",
 "nfl": "2026-11-24T09:00:00-05:00",
 "cfb": "2026-11-22T09:00:00-05:00"
 },
@@ -3677,400 +4387,254 @@
 },
 "boards": {
 "nba": {
-"at": "2026-11-27T08:49:30.021610-05:00",
+"at": "2026-11-28T08:58:54.424768-05:00",
 "rows": [
 {
 "sport": "nba",
-"id": "401909326",
-"game": "Heat @ Knicks",
-"commence": "2026-11-27T19:00:00-05:00",
-"home": "Knicks",
-"away": "Heat",
-"margin": 6.52,
-"model_home": 0.7065,
-"mkt_home": 0.6174,
-"p_home": 0.6397,
+"id": "401910046",
+"game": "Magic @ Wizards",
+"commence": "2026-11-28T17:00:00-05:00",
+"home": "Wizards",
+"away": "Magic",
+"margin": -1.13,
+"model_home": 0.4625,
+"mkt_home": 0.3918,
+"p_home": 0.4094,
 "why": [
-"rating +3.6 (home)",
-"home +1.6",
-"OG Anunoby Out -0.9",
-"Giannis Antetokounmpo Day-To-Day -2.0"
+"rating -2.5 (home)",
+"home +1.4",
+"Justin Champagnie Out -0.4",
+"Anthony Black Day-To-Day -0.4"
 ],
 "best": {
-"team": "Knicks",
-"price": 0.62,
-"edge": 0.005,
-"p": 0.6397
+"team": "Wizards",
+"price": 0.41,
+"edge": -0.041,
+"p": 0.4094
 },
 "status": "no edge"
 },
 {
 "sport": "nba",
-"id": "401909327",
-"game": "Bucks @ Pistons",
-"commence": "2026-11-27T19:30:00-05:00",
-"home": "Pistons",
-"away": "Bucks",
-"margin": 7.24,
-"model_home": 0.7269,
-"mkt_home": 0.7772,
-"p_home": 0.7646,
-"why": [
-"rating +11.4 (home)",
-"home +1.6",
-"Duncan Robinson Out -1.4",
-"Cade Cunningham Out -4.1",
-"Jalen Duren Out -0.5"
-],
-"best": {
-"team": "Bucks",
-"price": 0.22,
-"edge": 0.0146,
-"p": 0.2354
-},
-"status": "no edge"
-},
-{
-"sport": "nba",
-"id": "401909328",
-"game": "76ers @ Pacers",
-"commence": "2026-11-27T19:30:00-05:00",
-"home": "Pacers",
-"away": "76ers",
-"margin": -1.1,
-"model_home": 0.4636,
-"mkt_home": 0.4066,
-"p_home": 0.4209,
-"why": [
-"rating -4.2 (home)",
-"home +1.6",
-"Kelly Oubre Jr. Day-To-Day -0.3",
-"Tyrese Haliburton Out -1.3",
-"Joel Embiid Day-To-Day -0.7",
-"Jaylen Brown Out -2.6"
-],
-"best": {
-"team": "Pacers",
-"price": 0.4,
-"edge": 0.0098,
-"p": 0.4209
-},
-"status": "no edge"
-},
-{
-"sport": "nba",
-"id": "401909329",
-"game": "Nets @ Raptors",
-"commence": "2026-11-27T19:30:00-05:00",
-"home": "Raptors",
+"id": "401910047",
+"game": "Nets @ Hornets",
+"commence": "2026-11-28T18:00:00-05:00",
+"home": "Hornets",
 "away": "Nets",
-"margin": 8.19,
-"model_home": 0.7526,
-"mkt_home": 0.7586,
-"p_home": 0.7571,
+"margin": 8.45,
+"model_home": 0.7594,
+"mkt_home": 0.6765,
+"p_home": 0.6972,
 "why": [
-"rating +6.2 (home)",
-"home +1.6",
-"Kawhi Leonard Out -0.3",
-"RJ Barrett Out -2.1",
+"rating +3.7 (home)",
+"home +1.4",
+"Nets B2B",
+"Grayson Allen Out -1.3",
+"Ryan Kalkbrenner Day-To-Day -0.2",
 "Moritz Wagner Out -1.4",
 "Nolan Traore Out -1.3"
 ],
 "best": {
-"team": "Raptors",
-"price": 0.77,
-"edge": -0.0324,
-"p": 0.7571
+"team": "Hornets",
+"price": 0.7,
+"edge": -0.0244,
+"p": 0.6972
 },
 "status": "no edge"
 },
 {
 "sport": "nba",
-"id": "401909330",
-"game": "Hawks @ Celtics",
-"commence": "2026-11-27T20:00:00-05:00",
-"home": "Celtics",
-"away": "Hawks",
-"margin": 7.64,
-"model_home": 0.7379,
-"mkt_home": 0.7512,
-"p_home": 0.7479,
+"id": "401910048",
+"game": "Pacers @ Bulls",
+"commence": "2026-11-28T20:00:00-05:00",
+"home": "Bulls",
+"away": "Pacers",
+"margin": 2.98,
+"model_home": 0.5982,
+"mkt_home": 0.5721,
+"p_home": 0.5786,
 "why": [
-"rating +4.5 (home)",
-"home +1.6",
-"Mitchell Robinson Out -0.4",
-"Jock Landale Out -0.3",
-"CJ McCollum Out -1.3"
+"rating +1.7 (home)",
+"home +1.4",
+"Pacers B2B",
+"Norman Powell Out -1.9",
+"Jalen Smith Day-To-Day -0.8",
+"Caleb Wilson Out -1.1",
+"T.J. McConnell Out -0.6",
+"Tyrese Haliburton Out -1.2"
 ],
 "best": {
-"team": "Celtics",
-"price": 0.76,
-"edge": -0.0322,
-"p": 0.7479
-},
-"status": "no edge"
-},
-{
-"sport": "nba",
-"id": "401909331",
-"game": "Grizzlies @ Timberwolves",
-"commence": "2026-11-27T20:30:00-05:00",
-"home": "Timberwolves",
-"away": "Grizzlies",
-"margin": 6.5,
-"model_home": 0.706,
-"mkt_home": 0.6309,
-"p_home": 0.6497,
-"why": [
-"rating +3.1 (home)",
-"home +1.6",
-"LaMelo Ball Day-To-Day -0.5",
-"Anthony Edwards Out -1.2",
-"Isaiah Stewart Day-To-Day -0.3",
-"Zach Edey Day-To-Day -0.3",
-"Cameron Boozer Out -2.2",
-"Jerami Grant Out -0.6"
-],
-"best": {
-"team": "Timberwolves",
-"price": 0.64,
-"edge": -0.0098,
-"p": 0.6497
-},
-"status": "no edge"
-},
-{
-"sport": "nba",
-"id": "401909332",
-"game": "Mavericks @ Suns",
-"commence": "2026-11-27T21:00:00-05:00",
-"home": "Suns",
-"away": "Mavericks",
-"margin": 2.16,
-"model_home": 0.5713,
-"mkt_home": 0.5427,
-"p_home": 0.5499,
-"why": [
-"rating +0.5 (home)",
-"home +1.6"
-],
-"best": {
-"team": "Suns",
-"price": 0.55,
-"edge": -0.0307,
-"p": 0.5499
-},
-"status": "no edge"
-},
-{
-"sport": "nba",
-"id": "401909333",
-"game": "Lakers @ Spurs",
-"commence": "2026-11-27T21:30:00-05:00",
-"home": "Spurs",
-"away": "Lakers",
-"margin": 6.32,
-"model_home": 0.7008,
-"mkt_home": 0.6571,
-"p_home": 0.6681,
-"why": [
-"rating +4.6 (home)",
-"home +1.6",
-"Dylan Harper Out -2.4",
-"De'Aaron Fox Day-To-Day -0.4",
-"Austin Reaves Out -2.6"
-],
-"best": {
-"team": "Spurs",
-"price": 0.67,
-"edge": -0.0254,
-"p": 0.6681
-},
-"status": "no edge"
-},
-{
-"sport": "nba",
-"id": "401909334",
-"game": "Nuggets @ Jazz",
-"commence": "2026-11-27T21:30:00-05:00",
-"home": "Jazz",
-"away": "Nuggets",
-"margin": -6.08,
-"model_home": 0.3063,
-"mkt_home": 0.2084,
-"p_home": 0.2329,
-"why": [
-"rating -5.8 (home)",
-"home +1.6",
-"Jaxson Hayes Day-To-Day -0.3",
-"Lauri Markkanen Out -0.8",
-"Jaren Jackson Jr. Out -0.3"
-],
-"best": {
-"team": "Jazz",
-"price": 0.21,
-"edge": 0.0508,
-"p": 0.2329
-},
-"status": "PLAY"
-},
-{
-"sport": "nba",
-"id": "401909335",
-"game": "Pelicans @ Clippers",
-"commence": "2026-11-27T21:30:00-05:00",
-"home": "Clippers",
-"away": "Pelicans",
-"margin": 3.81,
-"model_home": 0.6246,
-"mkt_home": 0.588,
-"p_home": 0.5971,
-"why": [
-"rating +1.0 (home)",
-"home +1.6",
-"Trendon Watford Out -0.2",
-"Dejounte Murray Out -0.5"
-],
-"best": {
-"team": "Clippers",
+"team": "Bulls",
 "price": 0.58,
-"edge": 0.0001,
-"p": 0.5971
+"edge": -0.0309,
+"p": 0.5786
 },
 "status": "no edge"
 },
 {
 "sport": "nba",
-"id": "401909336",
-"game": "Warriors @ Trail Blazers",
-"commence": "2026-11-27T21:30:00-05:00",
-"home": "Trail Blazers",
-"away": "Warriors",
-"margin": 9.69,
-"model_home": 0.7904,
-"mkt_home": 0.7723,
-"p_home": 0.7768,
+"id": "401910049",
+"game": "Thunder @ Bucks",
+"commence": "2026-11-28T20:00:00-05:00",
+"home": "Bucks",
+"away": "Thunder",
+"margin": -11.03,
+"model_home": 0.1791,
+"mkt_home": 0.1847,
+"p_home": 0.1833,
 "why": [
-"rating +4.9 (home)",
-"home +1.6",
-"Ja Morant Out -0.7",
-"Stephen Curry Out -3.8"
+"rating -10.4 (home)",
+"home +1.4",
+"Bucks B2B",
+"Kasparas Jakucionis Out -0.8",
+"Aday Mara Out -1.5"
 ],
 "best": {
-"team": "Trail Blazers",
-"price": 0.77,
-"edge": -0.0071,
-"p": 0.7768
+"team": "Thunder",
+"price": 0.83,
+"edge": -0.0276,
+"p": 0.8167
+},
+"status": "no edge"
+},
+{
+"sport": "nba",
+"id": "401910050",
+"game": "76ers @ Rockets",
+"commence": "2026-11-28T20:30:00-05:00",
+"home": "Rockets",
+"away": "76ers",
+"margin": 15.81,
+"model_home": 0.9061,
+"mkt_home": 0.812,
+"p_home": 0.8355,
+"why": [
+"rating +4.3 (home)",
+"home +1.4",
+"76ers B2B",
+"Joel Embiid Out -2.4",
+"LeBron James Out -2.6",
+"Jaylen Brown Out -2.5"
+],
+"best": {
+"team": "Rockets",
+"price": 0.81,
+"edge": 0.0179,
+"p": 0.8355
 },
 "status": "no edge"
 }
 ]
 },
 "cbb": {
-"at": "2026-11-27T08:49:30.021610-05:00",
+"at": "2026-11-28T08:58:54.424768-05:00",
 "rows": [
 {
 "sport": "cbb",
-"id": "401920429",
-"game": "Virginia @ Xavier",
-"commence": "2026-11-27T11:00:00-05:00",
-"home": "Xavier",
-"away": "Virginia",
-"margin": -6.07,
-"model_home": 0.2815,
-"mkt_home": 0.2665,
-"p_home": 0.2702,
+"id": "401920890",
+"game": "Siena @ Seton Hall",
+"commence": "2026-11-28T12:00:00-05:00",
+"home": "Seton Hall",
+"away": "Siena",
+"margin": 12.72,
+"model_home": 0.8872,
+"mkt_home": 0.9258,
+"p_home": 0.9162,
 "why": [
-"rating -7.4 (home)"
+"rating +6.1 (home)",
+"home +9.8"
 ],
 "best": {
-"team": "Xavier",
-"price": 0.26,
-"edge": -0.0119,
-"p": 0.2702
+"team": "Siena",
+"price": 0.07,
+"edge": 0.1245,
+"p": 0.0838
 },
-"status": "no edge"
+"status": "long shot"
 },
 {
 "sport": "cbb",
-"id": "401920848",
-"game": "Liberty @ St. Thomas",
-"commence": "2026-11-27T12:00:00-05:00",
+"id": "401920849",
+"game": "Princeton @ St. Thomas",
+"commence": "2026-11-28T12:00:00-05:00",
 "home": "St. Thomas",
-"away": "Liberty",
-"margin": 3.65,
-"model_home": 0.6359,
-"mkt_home": 0.5043,
-"p_home": 0.5372,
+"away": "Princeton",
+"margin": 3.23,
+"model_home": 0.6209,
+"mkt_home": 0.5427,
+"p_home": 0.5623,
 "why": [
-"rating +5.2 (home)",
-"travel -0.3"
+"rating +4.7 (home)",
+"St Thomas B2B",
+"Princeton B2B"
 ],
 "best": {
 "team": "St. Thomas",
-"price": 0.5,
-"edge": 0.0381,
-"p": 0.5372
-},
-"status": "PLAY"
-},
-{
-"sport": "cbb",
-"id": "401924810",
-"game": "Vermont @ Merrimack",
-"commence": "2026-11-27T13:00:00-05:00",
-"home": "Merrimack",
-"away": "Vermont",
-"margin": -3.62,
-"model_home": 0.3651,
-"mkt_home": 0.417,
-"p_home": 0.404,
-"why": [
-"rating -5.1 (home)"
-],
-"best": {
-"team": "Vermont",
-"price": 0.59,
-"edge": -0.018,
-"p": 0.596
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401921416",
-"game": "Hampton @ UMass Lowell",
-"commence": "2026-11-27T13:00:00-05:00",
-"home": "UMass Lowell",
-"away": "Hampton",
-"margin": 1.76,
-"model_home": 0.5665,
-"mkt_home": 0.5514,
-"p_home": 0.5552,
-"why": [
-"rating +2.5 (home)"
-],
-"best": {
-"team": "UMass Lowell",
 "price": 0.55,
-"edge": -0.0214,
-"p": 0.5552
+"edge": -0.0089,
+"p": 0.5623
 },
 "status": "no edge"
 },
 {
 "sport": "cbb",
-"id": "401920753",
-"game": "Bryant & Stratton (OH) @ Youngstown State",
-"commence": "2026-11-27T13:00:00-05:00",
-"home": "Youngstown State",
-"away": "Bryant & Stratton (OH)",
-"margin": 10.35,
-"model_home": 0.8379,
-"mkt_home": null,
-"p_home": 0.8379,
+"id": "401918961",
+"game": "Elon @ NC State",
+"commence": "2026-11-28T12:00:00-05:00",
+"home": "NC State",
+"away": "Elon",
+"margin": 12.66,
+"model_home": 0.8861,
+"mkt_home": 0.9431,
+"p_home": 0.9289,
 "why": [
-"rating +3.6 (home)",
+"rating +7.4 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Elon",
+"price": 0.04,
+"edge": 0.6662,
+"p": 0.0711
+},
+"status": "long shot"
+},
+{
+"sport": "cbb",
+"id": "401927389",
+"game": "Robert Morris @ Northern Iowa",
+"commence": "2026-11-28T13:00:00-05:00",
+"home": "Northern Iowa",
+"away": "Robert Morris",
+"margin": 8.34,
+"model_home": 0.7865,
+"mkt_home": 0.6958,
+"p_home": 0.7185,
+"why": [
+"rating +1.0 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Northern Iowa",
+"price": 0.7,
+"edge": 0.0053,
+"p": 0.7185
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401927379",
+"game": "IU Columbus @ Indiana State",
+"commence": "2026-11-28T13:00:00-05:00",
+"home": "Indiana State",
+"away": "IU Columbus",
+"margin": 12.57,
+"model_home": 0.8844,
+"mkt_home": null,
+"p_home": 0.8844,
+"why": [
+"rating +6.4 (home)",
 "home +9.8"
 ],
 "best": null,
@@ -4078,64 +4642,88 @@
 },
 {
 "sport": "cbb",
-"id": "401920533",
-"game": "St. John's @ Iowa State",
-"commence": "2026-11-27T13:00:00-05:00",
-"home": "Iowa State",
-"away": "St. John's",
-"margin": -0.54,
-"model_home": 0.4793,
-"mkt_home": 0.3908,
-"p_home": 0.4129,
+"id": "401926212",
+"game": "Wofford @ Purdue Fort Wayne",
+"commence": "2026-11-28T13:00:00-05:00",
+"home": "Purdue Fort Wayne",
+"away": "Wofford",
+"margin": 9.7,
+"model_home": 0.8222,
+"mkt_home": 0.5514,
+"p_home": 0.6191,
 "why": [
-"rating -1.0 (home)",
-"Iowa State B2B",
-"St John's B2B",
-"travel +0.4"
+"rating +2.9 (home)",
+"home +9.8"
 ],
 "best": {
-"team": "Iowa State",
-"price": 0.38,
-"edge": 0.0414,
-"p": 0.4129
+"team": "Purdue Fort Wayne",
+"price": 0.57,
+"edge": 0.0544,
+"p": 0.6191
 },
 "status": "PLAY"
 },
 {
 "sport": "cbb",
-"id": "401929288",
-"game": "Wake Forest @ Memphis",
-"commence": "2026-11-27T13:30:00-05:00",
-"home": "Memphis",
-"away": "Wake Forest",
-"margin": -0.9,
-"model_home": 0.466,
-"mkt_home": 0.5514,
-"p_home": 0.5301,
+"id": "401921414",
+"game": "Hampton @ Radford",
+"commence": "2026-11-28T13:00:00-05:00",
+"home": "Radford",
+"away": "Hampton",
+"margin": 3.03,
+"model_home": 0.6136,
+"mkt_home": 0.5427,
+"p_home": 0.5605,
 "why": [
-"rating -1.0 (home)"
+"rating +4.2 (home)",
+"Radford B2B",
+"Hampton B2B"
 ],
 "best": {
-"team": "Wake Forest",
-"price": 0.46,
-"edge": -0.0157,
-"p": 0.4699
+"team": "Radford",
+"price": 0.54,
+"edge": 0.0055,
+"p": 0.5605
 },
 "status": "no edge"
 },
 {
 "sport": "cbb",
-"id": "401921827",
-"game": "Southern @ Vanderbilt",
-"commence": "2026-11-27T14:00:00-05:00",
-"home": "Vanderbilt",
-"away": "Southern",
-"margin": 19.17,
-"model_home": 0.9661,
-"mkt_home": null,
-"p_home": 0.9661,
+"id": "401920775",
+"game": "Vermont @ Colgate",
+"commence": "2026-11-28T13:00:00-05:00",
+"home": "Colgate",
+"away": "Vermont",
+"margin": 2.94,
+"model_home": 0.6102,
+"mkt_home": 0.5635,
+"p_home": 0.5752,
 "why": [
-"rating +14.8 (home)",
+"rating +4.0 (home)",
+"Colgate B2B",
+"Vermont B2B"
+],
+"best": {
+"team": "Colgate",
+"price": 0.57,
+"edge": -0.0204,
+"p": 0.5752
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401920310",
+"game": "Alcorn State @ Georgia Tech",
+"commence": "2026-11-28T13:00:00-05:00",
+"home": "Georgia Tech",
+"away": "Alcorn State",
+"margin": 13.54,
+"model_home": 0.9014,
+"mkt_home": 0.9728,
+"p_home": 0.955,
+"why": [
+"rating +6.9 (home)",
 "home +9.8"
 ],
 "best": null,
@@ -4143,557 +4731,104 @@
 },
 {
 "sport": "cbb",
-"id": "401929407",
-"game": "Clarke @ South Dakota",
-"commence": "2026-11-27T14:00:00-05:00",
-"home": "South Dakota",
-"away": "Clarke",
-"margin": 13.63,
-"model_home": 0.9029,
-"mkt_home": null,
-"p_home": 0.9029,
+"id": "401911395",
+"game": "North Carolina Central @ Gardner-Webb",
+"commence": "2026-11-28T13:00:00-05:00",
+"home": "Gardner-Webb",
+"away": "North Carolina Central",
+"margin": 2.88,
+"model_home": 0.6081,
+"mkt_home": 0.5325,
+"p_home": 0.5514,
 "why": [
-"rating +8.0 (home)",
+"rating -5.8 (home)",
 "home +9.8"
 ],
-"best": null,
-"status": "no Kalshi market"
-},
-{
-"sport": "cbb",
-"id": "401929181",
-"game": "South Alabama @ Fresno State",
-"commence": "2026-11-27T14:00:00-05:00",
-"home": "Fresno State",
-"away": "South Alabama",
-"margin": -1.8,
-"model_home": 0.4319,
-"mkt_home": 0.4892,
-"p_home": 0.4748,
-"why": [
-"rating -1.8 (home)",
-"travel -0.6"
-],
 "best": {
-"team": "South Alabama",
-"price": 0.51,
-"edge": -0.0044,
-"p": 0.5252
+"team": "Gardner-Webb",
+"price": 0.55,
+"edge": -0.0281,
+"p": 0.5514
 },
 "status": "no edge"
 },
 {
 "sport": "cbb",
-"id": "401921224",
-"game": "Navy @ Fairfield",
-"commence": "2026-11-27T14:00:00-05:00",
-"home": "Fairfield",
-"away": "Navy",
-"margin": 7.59,
-"model_home": 0.7652,
-"mkt_home": 0.6575,
-"p_home": 0.6844,
+"id": "401926757",
+"game": "Lehigh @ Pepperdine",
+"commence": "2026-11-28T13:30:00-05:00",
+"home": "Pepperdine",
+"away": "Lehigh",
+"margin": 4.61,
+"model_home": 0.6696,
+"mkt_home": 0.8119,
+"p_home": 0.7763,
 "why": [
-"rating -0.3 (home)",
-"home +9.8",
-"travel +0.7"
-],
-"best": {
-"team": "Fairfield",
-"price": 0.66,
-"edge": 0.0129,
-"p": 0.6844
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401919786",
-"game": "Maine @ Le Moyne",
-"commence": "2026-11-27T14:00:00-05:00",
-"home": "Le Moyne",
-"away": "Maine",
-"margin": 1.12,
-"model_home": 0.5426,
-"mkt_home": 0.4783,
-"p_home": 0.4943,
-"why": [
-"rating +1.4 (home)"
-],
-"best": {
-"team": "Maine",
-"price": 0.5,
-"edge": -0.0229,
-"p": 0.5057
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401921717",
-"game": "Georgetown @ UCLA",
-"commence": "2026-11-27T14:30:00-05:00",
-"home": "UCLA",
-"away": "Georgetown",
-"margin": 2.58,
-"model_home": 0.5971,
-"mkt_home": 0.7508,
-"p_home": 0.7124,
-"why": [
-"rating +2.6 (home)",
-"UCLA B2B",
-"Georgetown B2B",
+"rating +4.4 (home)",
+"Lehigh B2B",
 "travel +0.8"
 ],
 "best": {
-"team": "Georgetown",
-"price": 0.25,
-"edge": 0.0931,
-"p": 0.2876
+"team": "Lehigh",
+"price": 0.19,
+"edge": 0.1141,
+"p": 0.2237
 },
 "status": "PLAY"
 },
 {
 "sport": "cbb",
-"id": "401928468",
-"game": "Texas State @ Louisiana Tech",
-"commence": "2026-11-27T15:00:00-05:00",
-"home": "Louisiana Tech",
-"away": "Texas State",
-"margin": 1.76,
-"model_home": 0.5664,
-"mkt_home": 0.3425,
-"p_home": 0.3985,
-"why": [
-"rating -7.4 (home)",
-"home +9.8"
-],
-"best": {
-"team": "Louisiana Tech",
-"price": 0.36,
-"edge": 0.0595,
-"p": 0.3985
-},
-"status": "PLAY"
-},
-{
-"sport": "cbb",
-"id": "401924738",
-"game": "Princeton @ UNC Wilmington",
-"commence": "2026-11-27T15:00:00-05:00",
-"home": "UNC Wilmington",
-"away": "Princeton",
-"margin": 11.35,
-"model_home": 0.8602,
-"mkt_home": 0.7478,
-"p_home": 0.7759,
-"why": [
-"rating +4.7 (home)",
-"home +9.8"
-],
-"best": {
-"team": "UNC Wilmington",
-"price": 0.76,
-"edge": 0.004,
-"p": 0.7759
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401920542",
-"game": "TCU @ Baylor",
-"commence": "2026-11-27T15:00:00-05:00",
-"home": "Baylor",
-"away": "TCU",
-"margin": 1.9,
-"model_home": 0.5719,
-"mkt_home": 0.6369,
-"p_home": 0.6207,
-"why": [
-"rating +2.4 (home)",
-"Baylor B2B",
-"TCU B2B"
-],
-"best": {
-"team": "TCU",
-"price": 0.36,
-"edge": 0.0085,
-"p": 0.3793
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401919021",
-"game": "Auburn Montgomery @ UAB",
-"commence": "2026-11-27T15:00:00-05:00",
-"home": "UAB",
-"away": "Auburn Montgomery",
-"margin": 12.32,
-"model_home": 0.8797,
+"id": "401925710",
+"game": "Clinton @ Winthrop",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Winthrop",
+"away": "Clinton",
+"margin": 11.47,
+"model_home": 0.8627,
 "mkt_home": null,
-"p_home": 0.8797,
-"why": [
-"rating +6.3 (home)",
-"home +9.8"
-],
-"best": null,
-"status": "no Kalshi market"
-},
-{
-"sport": "cbb",
-"id": "401902282",
-"game": "Bellarmine @ Butler",
-"commence": "2026-11-27T15:00:00-05:00",
-"home": "Butler",
-"away": "Bellarmine",
-"margin": 9.54,
-"model_home": 0.8182,
-"mkt_home": 0.9311,
-"p_home": 0.9029,
-"why": [
-"rating +2.8 (home)",
-"home +9.8"
-],
-"best": {
-"team": "Bellarmine",
-"price": 0.06,
-"edge": 0.5185,
-"p": 0.0971
-},
-"status": "long shot"
-},
-{
-"sport": "cbb",
-"id": "401921417",
-"game": "La Salle @ Bucknell",
-"commence": "2026-11-27T15:30:00-05:00",
-"home": "Bucknell",
-"away": "La Salle",
-"margin": -4.07,
-"model_home": 0.3491,
-"mkt_home": 0.2232,
-"p_home": 0.2547,
-"why": [
-"rating -5.3 (home)"
-],
-"best": {
-"team": "Bucknell",
-"price": 0.21,
-"edge": 0.1491,
-"p": 0.2547
-},
-"status": "PLAY"
-},
-{
-"sport": "cbb",
-"id": "401920774",
-"game": "Colgate @ Hofstra",
-"commence": "2026-11-27T15:30:00-05:00",
-"home": "Hofstra",
-"away": "Colgate",
-"margin": 7.23,
-"model_home": 0.7545,
-"mkt_home": 0.6092,
-"p_home": 0.6456,
-"why": [
-"rating -0.0 (home)",
-"home +9.8"
-],
-"best": {
-"team": "Hofstra",
-"price": 0.62,
-"edge": 0.0142,
-"p": 0.6456
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401920532",
-"game": "Oregon @ Maryland",
-"commence": "2026-11-27T15:30:00-05:00",
-"home": "Maryland",
-"away": "Oregon",
-"margin": -0.81,
-"model_home": 0.4692,
-"mkt_home": 0.583,
-"p_home": 0.5546,
-"why": [
-"rating -0.6 (home)",
-"Maryland B2B",
-"Oregon B2B",
-"travel -0.5"
-],
-"best": {
-"team": "Oregon",
-"price": 0.42,
-"edge": 0.0192,
-"p": 0.4454
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401921818",
-"game": "Arkansas-Pine Bluff @ Missouri",
-"commence": "2026-11-27T16:00:00-05:00",
-"home": "Missouri",
-"away": "Arkansas-Pine Bluff",
-"margin": 20.32,
-"model_home": 0.9735,
-"mkt_home": null,
-"p_home": 0.9735,
-"why": [
-"rating +15.9 (home)",
-"home +9.8"
-],
-"best": null,
-"status": "no Kalshi market"
-},
-{
-"sport": "cbb",
-"id": "401912213",
-"game": "Radford @ American University",
-"commence": "2026-11-27T16:00:00-05:00",
-"home": "American University",
-"away": "Radford",
-"margin": 7.58,
-"model_home": 0.7649,
-"mkt_home": 0.745,
-"p_home": 0.75,
-"why": [
-"rating +0.5 (home)",
-"home +9.8"
-],
-"best": {
-"team": "American University",
-"price": 0.75,
-"edge": -0.0172,
-"p": 0.75
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401911212",
-"game": "UMBC @ George Washington",
-"commence": "2026-11-27T16:00:00-05:00",
-"home": "George Washington",
-"away": "UMBC",
-"margin": 13.63,
-"model_home": 0.9029,
-"mkt_home": 0.9491,
-"p_home": 0.9375,
-"why": [
-"rating +7.6 (home)",
-"home +9.8"
-],
-"best": {
-"team": "UMBC",
-"price": 0.04,
-"edge": 0.464,
-"p": 0.0625
-},
-"status": "long shot"
-},
-{
-"sport": "cbb",
-"id": "401929283",
-"game": "Cincinnati @ Boston College",
-"commence": "2026-11-27T16:30:00-05:00",
-"home": "Boston College",
-"away": "Cincinnati",
-"margin": -2.18,
-"model_home": 0.4177,
-"mkt_home": 0.2181,
-"p_home": 0.268,
-"why": [
-"rating -2.9 (home)",
-"Boston College B2B",
-"Cincinnati B2B"
-],
-"best": {
-"team": "Boston College",
-"price": 0.23,
-"edge": 0.1056,
-"p": 0.268
-},
-"status": "PLAY"
-},
-{
-"sport": "cbb",
-"id": "401924845",
-"game": "Niagara @ Lafayette",
-"commence": "2026-11-27T16:30:00-05:00",
-"home": "Lafayette",
-"away": "Niagara",
-"margin": 10.99,
-"model_home": 0.8523,
-"mkt_home": 0.6369,
-"p_home": 0.6908,
-"why": [
-"rating +4.0 (home)",
-"home +9.8"
-],
-"best": {
-"team": "Lafayette",
-"price": 0.67,
-"edge": 0.0077,
-"p": 0.6908
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401909789",
-"game": "Villanova @ Kansas",
-"commence": "2026-11-27T17:00:00-05:00",
-"home": "Kansas",
-"away": "Villanova",
-"margin": 12.18,
-"model_home": 0.877,
-"mkt_home": 0.8579,
 "p_home": 0.8627,
 "why": [
-"rating +5.3 (home)",
+"rating +4.2 (home)",
 "home +9.8"
 ],
-"best": {
-"team": "Villanova",
-"price": 0.13,
-"edge": -0.0046,
-"p": 0.1373
-},
-"status": "no edge"
+"best": null,
+"status": "no Kalshi market"
 },
 {
 "sport": "cbb",
-"id": "401921718",
-"game": "Texas @ Saint Mary's",
-"commence": "2026-11-27T17:00:00-05:00",
-"home": "Saint Mary's",
-"away": "Texas",
-"margin": -0.08,
-"model_home": 0.497,
-"mkt_home": 0.2559,
-"p_home": 0.3162,
+"id": "401924779",
+"game": "Manhattan @ Morgan State",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Morgan State",
+"away": "Manhattan",
+"margin": 8.33,
+"model_home": 0.7863,
+"mkt_home": 0.5721,
+"p_home": 0.6256,
 "why": [
-"rating -0.3 (home)",
-"Saint Mary's B2B",
-"Texas B2B"
+"rating +0.2 (home)",
+"home +9.8",
+"travel +0.6"
 ],
 "best": {
-"team": "Saint Mary's",
-"price": 0.26,
-"edge": 0.1562,
-"p": 0.3162
-},
-"status": "edge too big - likely missing info"
-},
-{
-"sport": "cbb",
-"id": "401920810",
-"game": "Marquette @ Texas A&M",
-"commence": "2026-11-27T17:00:00-05:00",
-"home": "Texas A&M",
-"away": "Marquette",
-"margin": 2.61,
-"model_home": 0.5981,
-"mkt_home": 0.5325,
-"p_home": 0.5489,
-"why": [
-"rating +3.4 (home)"
-],
-"best": {
-"team": "Texas A&M",
-"price": 0.53,
-"edge": 0.0026,
-"p": 0.5489
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401920382",
-"game": "Old Dominion @ Virginia Tech",
-"commence": "2026-11-27T17:00:00-05:00",
-"home": "Virginia Tech",
-"away": "Old Dominion",
-"margin": 9.78,
-"model_home": 0.8242,
-"mkt_home": 0.9357,
-"p_home": 0.9078,
-"why": [
-"rating +3.4 (home)",
-"home +9.8"
-],
-"best": {
-"team": "Old Dominion",
-"price": 0.07,
-"edge": 0.2367,
-"p": 0.0922
-},
-"status": "long shot"
-},
-{
-"sport": "cbb",
-"id": "401927366",
-"game": "Drake @ Boise State",
-"commence": "2026-11-27T17:30:00-05:00",
-"home": "Boise State",
-"away": "Drake",
-"margin": 2.05,
-"model_home": 0.5776,
-"mkt_home": 0.6806,
-"p_home": 0.6548,
-"why": [
-"rating +2.3 (home)"
-],
-"best": {
-"team": "Drake",
-"price": 0.32,
-"edge": 0.0297,
-"p": 0.3452
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401920541",
-"game": "Michigan @ Kansas State",
-"commence": "2026-11-27T17:30:00-05:00",
-"home": "Kansas State",
-"away": "Michigan",
-"margin": -5.5,
-"model_home": 0.3002,
-"mkt_home": 0.2522,
-"p_home": 0.2642,
-"why": [
-"rating -6.9 (home)",
-"Kansas St B2B",
-"Michigan B2B"
-],
-"best": {
-"team": "Kansas State",
-"price": 0.24,
-"edge": 0.0453,
-"p": 0.2642
+"team": "Morgan State",
+"price": 0.58,
+"edge": 0.0478,
+"p": 0.6256
 },
 "status": "PLAY"
 },
 {
 "sport": "cbb",
-"id": "401913531",
-"game": "Western Kentucky @ Illinois",
-"commence": "2026-11-27T18:00:00-05:00",
-"home": "Illinois",
-"away": "Western Kentucky",
-"margin": 14.82,
-"model_home": 0.921,
-"mkt_home": 0.9728,
-"p_home": 0.9599,
+"id": "401922241",
+"game": "New College @ Stetson",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Stetson",
+"away": "New College",
+"margin": 14.09,
+"model_home": 0.9102,
+"mkt_home": null,
+"p_home": 0.9102,
 "why": [
 "rating +8.1 (home)",
 "home +9.8"
@@ -4703,493 +4838,1384 @@
 },
 {
 "sport": "cbb",
-"id": "401911030",
-"game": "Bowling Green @ Indiana",
-"commence": "2026-11-27T18:00:00-05:00",
-"home": "Indiana",
-"away": "Bowling Green",
-"margin": 12.63,
-"model_home": 0.8855,
-"mkt_home": 0.9491,
-"p_home": 0.9332,
+"id": "401922224",
+"game": "North Florida @ Columbia",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Columbia",
+"away": "North Florida",
+"margin": 16.71,
+"model_home": 0.9442,
+"mkt_home": 0.8989,
+"p_home": 0.9102,
 "why": [
-"rating +7.3 (home)",
+"rating +10.4 (home)",
 "home +9.8"
 ],
 "best": {
-"team": "Bowling Green",
-"price": 0.03,
-"edge": 1.0866,
-"p": 0.0668
+"team": "Columbia",
+"price": 0.92,
+"edge": -0.0162,
+"p": 0.9102
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401921245",
+"game": "Central Connecticut @ Navy",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Navy",
+"away": "Central Connecticut",
+"margin": -1.96,
+"model_home": 0.4258,
+"mkt_home": 0.4892,
+"p_home": 0.4733,
+"why": [
+"rating -1.9 (home)",
+"Navy B2B"
+],
+"best": {
+"team": "Central Connecticut",
+"price": 0.5,
+"edge": 0.0177,
+"p": 0.5267
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401921158",
+"game": "Delaware State @ North Carolina A&T",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "North Carolina A&T",
+"away": "Delaware State",
+"margin": 11.83,
+"model_home": 0.87,
+"mkt_home": 0.8316,
+"p_home": 0.8412,
+"why": [
+"rating +5.4 (home)",
+"home +9.8"
+],
+"best": {
+"team": "North Carolina A&T",
+"price": 0.85,
+"edge": -0.0206,
+"p": 0.8412
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401921031",
+"game": "Georgia Southern @ UNC Asheville",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "UNC Asheville",
+"away": "Georgia Southern",
+"margin": 6.5,
+"model_home": 0.732,
+"mkt_home": 0.4826,
+"p_home": 0.545,
+"why": [
+"rating -1.5 (home)",
+"home +9.8"
+],
+"best": {
+"team": "UNC Asheville",
+"price": 0.47,
+"edge": 0.118,
+"p": 0.545
+},
+"status": "PLAY"
+},
+{
+"sport": "cbb",
+"id": "401920977",
+"game": "Troy @ Chattanooga",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Chattanooga",
+"away": "Troy",
+"margin": 9.35,
+"model_home": 0.8135,
+"mkt_home": 0.6225,
+"p_home": 0.6702,
+"why": [
+"rating +2.9 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Chattanooga",
+"price": 0.65,
+"edge": 0.0065,
+"p": 0.6702
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401920728",
+"game": "Prairie View A&M @ Iowa",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Iowa",
+"away": "Prairie View A&M",
+"margin": 17.48,
+"model_home": 0.952,
+"mkt_home": null,
+"p_home": 0.952,
+"why": [
+"rating +13.7 (home)",
+"home +9.8"
+],
+"best": null,
+"status": "no Kalshi market"
+},
+{
+"sport": "cbb",
+"id": "401920415",
+"game": "The Citadel @ High Point",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "High Point",
+"away": "The Citadel",
+"margin": 14.16,
+"model_home": 0.9112,
+"mkt_home": 0.9728,
+"p_home": 0.9574,
+"why": [
+"rating +9.2 (home)",
+"home +9.8"
+],
+"best": null,
+"status": "no Kalshi market"
+},
+{
+"sport": "cbb",
+"id": "401920350",
+"game": "Sacramento State @ Presbyterian",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Presbyterian",
+"away": "Sacramento State",
+"margin": 8.59,
+"model_home": 0.7933,
+"mkt_home": 0.5427,
+"p_home": 0.6054,
+"why": [
+"rating +0.5 (home)",
+"home +9.8",
+"travel +0.4"
+],
+"best": {
+"team": "Presbyterian",
+"price": 0.55,
+"edge": 0.0671,
+"p": 0.6054
+},
+"status": "PLAY"
+},
+{
+"sport": "cbb",
+"id": "401920077",
+"game": "Marist @ George Mason",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "George Mason",
+"away": "Marist",
+"margin": 11.71,
+"model_home": 0.8677,
+"mkt_home": 0.9463,
+"p_home": 0.9266,
+"why": [
+"rating +6.4 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Marist",
+"price": 0.05,
+"edge": 0.376,
+"p": 0.0734
 },
 "status": "long shot"
 },
 {
 "sport": "cbb",
-"id": "401933055",
-"game": "Southern Wesleyan @ South Carolina Upstate",
-"commence": "2026-11-27T18:00:00-05:00",
-"home": "South Carolina Upstate",
-"away": "Southern Wesleyan",
-"margin": 11.34,
-"model_home": 0.86,
-"mkt_home": null,
-"p_home": 0.86,
-"why": [
-"rating +4.9 (home)",
-"home +9.8"
-],
-"best": null,
-"status": "no Kalshi market"
-},
-{
-"sport": "cbb",
-"id": "401921185",
-"game": "Towson @ Pennsylvania",
-"commence": "2026-11-27T18:00:00-05:00",
-"home": "Pennsylvania",
-"away": "Towson",
-"margin": 9.31,
-"model_home": 0.8125,
-"mkt_home": 0.6092,
-"p_home": 0.66,
-"why": [
-"rating +2.5 (home)",
-"home +9.8"
-],
-"best": {
-"team": "Pennsylvania",
-"price": 0.63,
-"edge": 0.0212,
-"p": 0.66
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401929284",
-"game": "UCF @ Georgia",
-"commence": "2026-11-27T19:00:00-05:00",
-"home": "Georgia",
-"away": "UCF",
-"margin": 3.65,
-"model_home": 0.6361,
-"mkt_home": 0.6636,
-"p_home": 0.6568,
-"why": [
-"rating +4.9 (home)",
-"Georgia B2B",
-"UCF B2B"
-],
-"best": {
-"team": "UCF",
-"price": 0.34,
-"edge": -0.0351,
-"p": 0.3432
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401926756",
-"game": "Lehigh @ UC Santa Barbara",
-"commence": "2026-11-27T19:00:00-05:00",
-"home": "UC Santa Barbara",
-"away": "Lehigh",
-"margin": 6.32,
-"model_home": 0.7265,
-"mkt_home": 0.9124,
-"p_home": 0.866,
-"why": [
-"rating +7.7 (home)",
-"travel +0.8"
-],
-"best": {
-"team": "Lehigh",
-"price": 0.09,
-"edge": 0.4002,
-"p": 0.134
-},
-"status": "edge too big - likely missing info"
-},
-{
-"sport": "cbb",
-"id": "401918980",
-"game": "North Carolina Wesleyan @ East Carolina",
-"commence": "2026-11-27T19:00:00-05:00",
-"home": "East Carolina",
-"away": "North Carolina Wesleyan",
-"margin": 12.23,
-"model_home": 0.8779,
-"mkt_home": null,
-"p_home": 0.8779,
-"why": [
-"rating +5.9 (home)",
-"home +9.8"
-],
-"best": null,
-"status": "no Kalshi market"
-},
-{
-"sport": "cbb",
-"id": "401912711",
-"game": "West Virginia @ North Carolina",
-"commence": "2026-11-27T19:00:00-05:00",
-"home": "North Carolina",
-"away": "West Virginia",
-"margin": 0.5,
-"model_home": 0.5192,
-"mkt_home": 0.417,
-"p_home": 0.4425,
-"why": [
-"rating +0.6 (home)"
-],
-"best": {
-"team": "North Carolina",
-"price": 0.43,
-"edge": -0.0103,
-"p": 0.4425
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401911380",
-"game": "Charleston Southern @ East Tennessee State",
-"commence": "2026-11-27T19:00:00-05:00",
-"home": "East Tennessee State",
-"away": "Charleston Southern",
-"margin": 9.86,
-"model_home": 0.8261,
-"mkt_home": 0.8371,
-"p_home": 0.8344,
-"why": [
-"rating +3.5 (home)",
-"home +9.8"
-],
-"best": {
-"team": "Charleston Southern",
-"price": 0.16,
-"edge": -0.0222,
-"p": 0.1656
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401925703",
-"game": "Oakland @ Houston",
-"commence": "2026-11-27T19:30:00-05:00",
-"home": "Houston",
-"away": "Oakland",
-"margin": 20.06,
-"model_home": 0.972,
-"mkt_home": null,
-"p_home": 0.972,
-"why": [
-"rating +16.8 (home)",
-"home +9.8"
-],
-"best": null,
-"status": "no Kalshi market"
-},
-{
-"sport": "cbb",
-"id": "401929289",
-"game": "Penn State @ Mississippi State",
-"commence": "2026-11-27T19:30:00-05:00",
-"home": "Mississippi State",
-"away": "Penn State",
-"margin": 2.31,
-"model_home": 0.5872,
-"mkt_home": 0.705,
-"p_home": 0.6756,
-"why": [
-"rating +3.3 (home)"
-],
-"best": {
-"team": "Penn State",
-"price": 0.29,
-"edge": 0.0658,
-"p": 0.3244
-},
-"status": "PLAY"
-},
-{
-"sport": "cbb",
-"id": "401929381",
-"game": "Lane College @ Little Rock",
-"commence": "2026-11-27T20:00:00-05:00",
-"home": "Little Rock",
-"away": "Lane College",
-"margin": 10.5,
-"model_home": 0.8413,
-"mkt_home": null,
-"p_home": 0.8413,
-"why": [
-"rating +3.5 (home)",
-"home +9.8"
-],
-"best": null,
-"status": "no Kalshi market"
-},
-{
-"sport": "cbb",
-"id": "401928624",
-"game": "Missouri State @ Oral Roberts",
-"commence": "2026-11-27T20:00:00-05:00",
-"home": "Oral Roberts",
-"away": "Missouri State",
-"margin": 7.88,
-"model_home": 0.7734,
-"mkt_home": 0.6369,
-"p_home": 0.671,
-"why": [
-"rating +0.8 (home)",
-"home +9.8"
-],
-"best": {
-"team": "Oral Roberts",
-"price": 0.65,
-"edge": 0.0077,
-"p": 0.671
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401925829",
-"game": "North Dakota State @ North Texas",
-"commence": "2026-11-27T20:00:00-05:00",
-"home": "North Texas",
-"away": "North Dakota State",
-"margin": -0.75,
-"model_home": 0.4715,
-"mkt_home": 0.6958,
-"p_home": 0.6397,
-"why": [
-"rating -0.9 (home)"
-],
-"best": {
-"team": "North Dakota State",
-"price": 0.31,
-"edge": 0.1087,
-"p": 0.3603
-},
-"status": "PLAY"
-},
-{
-"sport": "cbb",
-"id": "401922264",
-"game": "Idaho @ Washington State",
-"commence": "2026-11-27T20:00:00-05:00",
-"home": "Washington State",
-"away": "Idaho",
-"margin": 8.71,
-"model_home": 0.7965,
-"mkt_home": 0.8465,
-"p_home": 0.834,
-"why": [
-"rating +1.7 (home)",
-"home +9.8"
-],
-"best": {
-"team": "Idaho",
-"price": 0.15,
-"edge": 0.0446,
-"p": 0.166
-},
-"status": "PLAY"
-},
-{
-"sport": "cbb",
-"id": "401920737",
-"game": "Northeastern @ Northwestern",
-"commence": "2026-11-27T20:00:00-05:00",
-"home": "Northwestern",
-"away": "Northeastern",
-"margin": 10.45,
-"model_home": 0.8402,
-"mkt_home": 0.8677,
-"p_home": 0.8608,
-"why": [
-"rating +4.2 (home)",
-"home +9.8"
-],
-"best": {
-"team": "Northeastern",
-"price": 0.11,
-"edge": 0.191,
-"p": 0.1392
-},
-"status": "edge too big - likely missing info"
-},
-{
-"sport": "cbb",
-"id": "401911524",
-"game": "Pacific @ UC Davis",
-"commence": "2026-11-27T20:00:00-05:00",
-"home": "UC Davis",
-"away": "Pacific",
-"margin": -3.01,
-"model_home": 0.3873,
-"mkt_home": 0.3425,
-"p_home": 0.3537,
-"why": [
-"rating -4.0 (home)",
-"UC Davis B2B",
-"Pacific B2B"
-],
-"best": {
-"team": "UC Davis",
-"price": 0.33,
-"edge": 0.0239,
-"p": 0.3537
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401920543",
-"game": "Miami @ Alabama",
-"commence": "2026-11-27T20:30:00-05:00",
-"home": "Alabama",
-"away": "Miami",
-"margin": -0.92,
-"model_home": 0.4651,
-"mkt_home": 0.4486,
-"p_home": 0.4527,
-"why": [
-"rating -1.3 (home)",
-"Alabama B2B",
-"Miami B2B"
-],
-"best": {
-"team": "Miami",
-"price": 0.55,
-"edge": -0.0353,
-"p": 0.5473
-},
-"status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401920534",
-"game": "Tennessee @ Louisville",
-"commence": "2026-11-27T21:00:00-05:00",
-"home": "Louisville",
-"away": "Tennessee",
-"margin": -2.18,
-"model_home": 0.4179,
+"id": "401919787",
+"game": "Le Moyne @ Niagara",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Niagara",
+"away": "Le Moyne",
+"margin": -1.74,
+"model_home": 0.4343,
 "mkt_home": 0.4739,
-"p_home": 0.4599,
+"p_home": 0.464,
 "why": [
-"rating -2.9 (home)",
-"Louisville B2B",
-"Tennessee B2B"
+"rating -2.2 (home)",
+"Niagara B2B",
+"Le Moyne B2B"
 ],
 "best": {
-"team": "Tennessee",
-"price": 0.49,
-"edge": 0.0642,
-"p": 0.5401
+"team": "Le Moyne",
+"price": 0.53,
+"edge": -0.0209,
+"p": 0.536
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401919736",
+"game": "Chicago State @ Bradley",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Bradley",
+"away": "Chicago State",
+"margin": 10.68,
+"model_home": 0.8454,
+"mkt_home": 0.9124,
+"p_home": 0.8957,
+"why": [
+"rating +5.5 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Chicago State",
+"price": 0.08,
+"edge": 0.2251,
+"p": 0.1043
+},
+"status": "long shot"
+},
+{
+"sport": "cbb",
+"id": "401917920",
+"game": "Southwestern Christian U @ Central Arkansas",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Central Arkansas",
+"away": "Southwestern Christian U",
+"margin": 20.87,
+"model_home": 0.9766,
+"mkt_home": null,
+"p_home": 0.9766,
+"why": [
+"rating +16.4 (home)",
+"home +9.8"
+],
+"best": null,
+"status": "no Kalshi market"
+},
+{
+"sport": "cbb",
+"id": "401911202",
+"game": "Fordham @ Harvard",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Harvard",
+"away": "Fordham",
+"margin": 5.6,
+"model_home": 0.703,
+"mkt_home": 0.4066,
+"p_home": 0.4807,
+"why": [
+"rating -2.1 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Harvard",
+"price": 0.42,
+"edge": 0.0999,
+"p": 0.4807
 },
 "status": "PLAY"
 },
 {
 "sport": "cbb",
-"id": "401919033",
-"game": "Wichita State @ Kentucky",
-"commence": "2026-11-27T21:00:00-05:00",
-"home": "Kentucky",
-"away": "Wichita State",
-"margin": 5.02,
-"model_home": 0.6837,
-"mkt_home": 0.6092,
-"p_home": 0.6279,
+"id": "401911031",
+"game": "Ball State @ Southern Indiana",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Southern Indiana",
+"away": "Ball State",
+"margin": 5.77,
+"model_home": 0.7087,
+"mkt_home": 0.4066,
+"p_home": 0.4821,
+"why": [
+"rating -2.2 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Southern Indiana",
+"price": 0.41,
+"edge": 0.1293,
+"p": 0.4821
+},
+"status": "PLAY"
+},
+{
+"sport": "cbb",
+"id": "401920859",
+"game": "East Texas A&M @ Marshall",
+"commence": "2026-11-28T14:00:00-05:00",
+"home": "Marshall",
+"away": "East Texas A&M",
+"margin": 9.59,
+"model_home": 0.8194,
+"mkt_home": 0.7768,
+"p_home": 0.7875,
+"why": [
+"rating +2.1 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Marshall",
+"price": 0.78,
+"edge": -0.0057,
+"p": 0.7875
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401929048",
+"game": "Western Illinois @ Coastal Carolina",
+"commence": "2026-11-28T15:00:00-05:00",
+"home": "Coastal Carolina",
+"away": "Western Illinois",
+"margin": 8.55,
+"model_home": 0.7921,
+"mkt_home": 0.84,
+"p_home": 0.828,
+"why": [
+"rating +1.1 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Western Illinois",
+"price": 0.14,
+"edge": 0.1586,
+"p": 0.172
+},
+"status": "edge too big - likely missing info"
+},
+{
+"sport": "cbb",
+"id": "401928848",
+"game": "Toledo @ Valparaiso",
+"commence": "2026-11-28T15:00:00-05:00",
+"home": "Valparaiso",
+"away": "Toledo",
+"margin": 7.42,
+"model_home": 0.7602,
+"mkt_home": 0.6164,
+"p_home": 0.6524,
+"why": [
+"rating -0.3 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Valparaiso",
+"price": 0.62,
+"edge": 0.025,
+"p": 0.6524
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401926796",
+"game": "Liberty @ UNC Wilmington",
+"commence": "2026-11-28T15:00:00-05:00",
+"home": "UNC Wilmington",
+"away": "Liberty",
+"margin": 8.54,
+"model_home": 0.7921,
+"mkt_home": 0.6806,
+"p_home": 0.7084,
+"why": [
+"rating +1.2 (home)",
+"home +9.8",
+"UNC Wilmington B2B",
+"Liberty B2B"
+],
+"best": {
+"team": "UNC Wilmington",
+"price": 0.68,
+"edge": 0.019,
+"p": 0.7084
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401926734",
+"game": "Kentucky Christian @ UT Martin",
+"commence": "2026-11-28T15:00:00-05:00",
+"home": "UT Martin",
+"away": "Kentucky Christian",
+"margin": 18.9,
+"model_home": 0.9641,
+"mkt_home": null,
+"p_home": 0.9641,
+"why": [
+"rating +13.7 (home)",
+"home +9.8"
+],
+"best": null,
+"status": "no Kalshi market"
+},
+{
+"sport": "cbb",
+"id": "401926229",
+"game": "Denver @ New Mexico State",
+"commence": "2026-11-28T15:00:00-05:00",
+"home": "New Mexico State",
+"away": "Denver",
+"margin": 5.05,
+"model_home": 0.6847,
+"mkt_home": 0.6164,
+"p_home": 0.6335,
+"why": [
+"rating -3.0 (home)",
+"home +9.8"
+],
+"best": {
+"team": "New Mexico State",
+"price": 0.62,
+"edge": -0.0047,
+"p": 0.6335
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401924913",
+"game": "UT Rio Grande Valley @ UNLV",
+"commence": "2026-11-28T15:00:00-05:00",
+"home": "UNLV",
+"away": "UT Rio Grande Valley",
+"margin": 5.3,
+"model_home": 0.6932,
+"mkt_home": 0.845,
+"p_home": 0.807,
+"why": [
+"rating -3.3 (home)",
+"home +9.8"
+],
+"best": {
+"team": "UT Rio Grande Valley",
+"price": 0.16,
+"edge": 0.139,
+"p": 0.193
+},
+"status": "PLAY"
+},
+{
+"sport": "cbb",
+"id": "401921009",
+"game": "Southeast Missouri State @ Kansas City",
+"commence": "2026-11-28T15:00:00-05:00",
+"home": "Kansas City",
+"away": "Southeast Missouri State",
+"margin": 5.01,
+"model_home": 0.6833,
+"mkt_home": 0.5635,
+"p_home": 0.5934,
 "why": [
 "rating -3.2 (home)",
 "home +9.8"
 ],
 "best": {
-"team": "Kentucky",
-"price": 0.62,
-"edge": -0.0136,
-"p": 0.6279
+"team": "Kansas City",
+"price": 0.57,
+"edge": 0.0107,
+"p": 0.5934
 },
 "status": "no edge"
 },
 {
 "sport": "cbb",
-"id": "401926783",
-"game": "Jacksonville State @ Omaha",
-"commence": "2026-11-27T22:30:00-05:00",
-"home": "Omaha",
-"away": "Jacksonville State",
-"margin": -4.25,
-"model_home": 0.3428,
-"mkt_home": 0.3092,
-"p_home": 0.3176,
+"id": "401920917",
+"game": "Northern Illinois @ Eastern Illinois",
+"commence": "2026-11-28T15:00:00-05:00",
+"home": "Eastern Illinois",
+"away": "Northern Illinois",
+"margin": 1.22,
+"model_home": 0.5462,
+"mkt_home": 0.1629,
+"p_home": 0.2587,
 "why": [
-"rating -5.8 (home)",
-"Omaha B2B",
-"Jax State B2B"
+"rating -8.0 (home)",
+"home +9.8"
 ],
 "best": {
-"team": "Omaha",
-"price": 0.31,
-"edge": -0.0227,
-"p": 0.3176
+"team": "Eastern Illinois",
+"price": 0.16,
+"edge": 0.5272,
+"p": 0.2587
+},
+"status": "edge too big - likely missing info"
+},
+{
+"sport": "cbb",
+"id": "401911312",
+"game": "Brown @ Air Force",
+"commence": "2026-11-28T15:00:00-05:00",
+"home": "Air Force",
+"away": "Brown",
+"margin": 5.15,
+"model_home": 0.6882,
+"mkt_home": 0.5721,
+"p_home": 0.6011,
+"why": [
+"rating -3.8 (home)",
+"home +9.8",
+"travel +0.4"
+],
+"best": {
+"team": "Air Force",
+"price": 0.57,
+"edge": 0.0237,
+"p": 0.6011
 },
 "status": "no edge"
 },
 {
 "sport": "cbb",
-"id": "401920544",
-"game": "Creighton @ Gonzaga",
-"commence": "2026-11-27T23:00:00-05:00",
-"home": "Gonzaga",
-"away": "Creighton",
-"margin": 2.4,
-"model_home": 0.5902,
-"mkt_home": 0.6854,
-"p_home": 0.6616,
+"id": "401929172",
+"game": "North Texas @ Boise State",
+"commence": "2026-11-28T15:30:00-05:00",
+"home": "Boise State",
+"away": "North Texas",
+"margin": 2.99,
+"model_home": 0.612,
+"mkt_home": 0.6369,
+"p_home": 0.6307,
+"why": [
+"rating +3.4 (home)",
+"Boise St B2B",
+"North Texas B2B",
+"travel +0.3"
+],
+"best": {
+"team": "North Texas",
+"price": 0.36,
+"edge": -0.0181,
+"p": 0.3693
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401928797",
+"game": "Paul Quinn @ Sam Houston",
+"commence": "2026-11-28T15:30:00-05:00",
+"home": "Sam Houston",
+"away": "Paul Quinn",
+"margin": 19.25,
+"model_home": 0.9666,
+"mkt_home": null,
+"p_home": 0.9666,
+"why": [
+"rating +14.1 (home)",
+"home +9.8"
+],
+"best": null,
+"status": "no Kalshi market"
+},
+{
+"sport": "cbb",
+"id": "401924811",
+"game": "Merrimack @ Hofstra",
+"commence": "2026-11-28T15:30:00-05:00",
+"home": "Hofstra",
+"away": "Merrimack",
+"margin": 5.38,
+"model_home": 0.6959,
+"mkt_home": 0.5217,
+"p_home": 0.5653,
+"why": [
+"rating -2.1 (home)",
+"home +9.8",
+"Hofstra B2B",
+"Merrimack B2B"
+],
+"best": {
+"team": "Hofstra",
+"price": 0.54,
+"edge": 0.0141,
+"p": 0.5653
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401911032",
+"game": "Buffalo @ Towson",
+"commence": "2026-11-28T15:30:00-05:00",
+"home": "Towson",
+"away": "Buffalo",
+"margin": -0.08,
+"model_home": 0.497,
+"mkt_home": 0.5996,
+"p_home": 0.574,
+"why": [
+"rating +0.6 (home)",
+"Towson B2B"
+],
+"best": {
+"team": "Buffalo",
+"price": 0.4,
+"edge": 0.0221,
+"p": 0.426
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401926218",
+"game": "Tennessee Tech @ Eastern Kentucky",
+"commence": "2026-11-28T16:00:00-05:00",
+"home": "Eastern Kentucky",
+"away": "Tennessee Tech",
+"margin": 6.46,
+"model_home": 0.7309,
+"mkt_home": 0.3425,
+"p_home": 0.4396,
+"why": [
+"rating -2.1 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Eastern Kentucky",
+"price": 0.34,
+"edge": 0.2359,
+"p": 0.4396
+},
+"status": "edge too big - likely missing info"
+},
+{
+"sport": "cbb",
+"id": "401925033",
+"game": "McNeese @ Louisiana",
+"commence": "2026-11-28T16:00:00-05:00",
+"home": "Louisiana",
+"away": "McNeese",
+"margin": 0.15,
+"model_home": 0.5058,
+"mkt_home": 0.2665,
+"p_home": 0.3263,
+"why": [
+"rating -9.4 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Louisiana",
+"price": 0.27,
+"edge": 0.1497,
+"p": 0.3263
+},
+"status": "PLAY"
+},
+{
+"sport": "cbb",
+"id": "401922024",
+"game": "Azusa Pacific @ Idaho State",
+"commence": "2026-11-28T16:00:00-05:00",
+"home": "Idaho State",
+"away": "Azusa Pacific",
+"margin": 13.5,
+"model_home": 0.9008,
+"mkt_home": null,
+"p_home": 0.9008,
+"why": [
+"rating +7.7 (home)",
+"home +9.8"
+],
+"best": null,
+"status": "no Kalshi market"
+},
+{
+"sport": "cbb",
+"id": "401920924",
+"game": "Drexel @ Mount St. Mary's",
+"commence": "2026-11-28T16:00:00-05:00",
+"home": "Mount St. Mary's",
+"away": "Drexel",
+"margin": 3.36,
+"model_home": 0.6257,
+"mkt_home": 0.3425,
+"p_home": 0.4133,
+"why": [
+"rating -5.2 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Mount St. Mary's",
+"price": 0.35,
+"edge": 0.1295,
+"p": 0.4133
+},
+"status": "PLAY"
+},
+{
+"sport": "cbb",
+"id": "401920906",
+"game": "Delaware @ Stony Brook",
+"commence": "2026-11-28T16:00:00-05:00",
+"home": "Stony Brook",
+"away": "Delaware",
+"margin": 9.02,
+"model_home": 0.8047,
+"mkt_home": 0.6908,
+"p_home": 0.7193,
+"why": [
+"rating +2.3 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Stony Brook",
+"price": 0.7,
+"edge": 0.0064,
+"p": 0.7193
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401920436",
+"game": "San Jos\u00e9 State @ Utah Valley",
+"commence": "2026-11-28T16:00:00-05:00",
+"home": "Utah Valley",
+"away": "San Jos\u00e9 State",
+"margin": 13.24,
+"model_home": 0.8963,
+"mkt_home": 0.6806,
+"p_home": 0.7345,
+"why": [
+"rating +7.1 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Utah Valley",
+"price": 0.7,
+"edge": 0.0277,
+"p": 0.7345
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401917954",
+"game": "Austin Peay @ Furman",
+"commence": "2026-11-28T16:00:00-05:00",
+"home": "Furman",
+"away": "Austin Peay",
+"margin": 12.23,
+"model_home": 0.878,
+"mkt_home": 0.7002,
+"p_home": 0.7446,
+"why": [
+"rating +5.3 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Furman",
+"price": 0.72,
+"edge": 0.0143,
+"p": 0.7446
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401917549",
+"game": "Northern Colorado @ San Diego",
+"commence": "2026-11-28T16:00:00-05:00",
+"home": "San Diego",
+"away": "Northern Colorado",
+"margin": 10.76,
+"model_home": 0.8473,
+"mkt_home": 0.88,
+"p_home": 0.8718,
+"why": [
+"rating +3.8 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Northern Colorado",
+"price": 0.1,
+"edge": 0.2057,
+"p": 0.1282
+},
+"status": "edge too big - likely missing info"
+},
+{
+"sport": "cbb",
+"id": "401912214",
+"game": "UMass Lowell @ American University",
+"commence": "2026-11-28T16:00:00-05:00",
+"home": "American University",
+"away": "UMass Lowell",
+"margin": 6.14,
+"model_home": 0.7207,
+"mkt_home": 0.6447,
+"p_home": 0.6637,
+"why": [
+"rating -1.6 (home)",
+"home +9.8",
+"American B2B",
+"UMass Lowell B2B"
+],
+"best": {
+"team": "American University",
+"price": 0.65,
+"edge": -0.0033,
+"p": 0.6637
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401923305",
+"game": "Maine @ Lafayette",
+"commence": "2026-11-28T16:30:00-05:00",
+"home": "Lafayette",
+"away": "Maine",
+"margin": 11.61,
+"model_home": 0.8657,
+"mkt_home": 0.705,
+"p_home": 0.7452,
+"why": [
+"rating +5.2 (home)",
+"home +9.8",
+"Lafayette B2B",
+"Maine B2B"
+],
+"best": {
+"team": "Lafayette",
+"price": 0.71,
+"edge": 0.0287,
+"p": 0.7452
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401926778",
+"game": "Lincoln (CA) @ UC Riverside",
+"commence": "2026-11-28T17:00:00-05:00",
+"home": "UC Riverside",
+"away": "Lincoln (CA)",
+"margin": 18.29,
+"model_home": 0.9593,
+"mkt_home": null,
+"p_home": 0.9593,
+"why": [
+"rating +12.2 (home)",
+"home +9.8"
+],
+"best": null,
+"status": "no Kalshi market"
+},
+{
+"sport": "cbb",
+"id": "401920160",
+"game": "Weber State @ Cal State Fullerton",
+"commence": "2026-11-28T17:00:00-05:00",
+"home": "Cal State Fullerton",
+"away": "Weber State",
+"margin": 17.05,
+"model_home": 0.9478,
+"mkt_home": 0.8223,
+"p_home": 0.8537,
+"why": [
+"rating +10.7 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Cal State Fullerton",
+"price": 0.85,
+"edge": -0.0061,
+"p": 0.8537
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401920139",
+"game": "Northern Arizona @ Cal State Bakersfield",
+"commence": "2026-11-28T17:00:00-05:00",
+"home": "Cal State Bakersfield",
+"away": "Northern Arizona",
+"margin": 10.29,
+"model_home": 0.8364,
+"mkt_home": 0.705,
+"p_home": 0.7379,
+"why": [
+"rating +4.0 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Cal State Bakersfield",
+"price": 0.71,
+"edge": 0.0186,
+"p": 0.7379
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401917548",
+"game": "UC Irvine @ Seattle U",
+"commence": "2026-11-28T17:00:00-05:00",
+"home": "Seattle U",
+"away": "UC Irvine",
+"margin": 9.54,
+"model_home": 0.8182,
+"mkt_home": 0.6447,
+"p_home": 0.6881,
+"why": [
+"rating +2.5 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Seattle U",
+"price": 0.66,
+"edge": 0.0183,
+"p": 0.6881
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401911459",
+"game": "Cal Poly Humboldt @ Nevada",
+"commence": "2026-11-28T17:00:00-05:00",
+"home": "Nevada",
+"away": "Cal Poly Humboldt",
+"margin": 15.55,
+"model_home": 0.9306,
+"mkt_home": null,
+"p_home": 0.9306,
+"why": [
+"rating +10.2 (home)",
+"home +9.8"
+],
+"best": null,
+"status": "no Kalshi market"
+},
+{
+"sport": "cbb",
+"id": "401929413",
+"game": "South Alabama @ South Dakota State",
+"commence": "2026-11-28T18:00:00-05:00",
+"home": "South Dakota State",
+"away": "South Alabama",
+"margin": 2.49,
+"model_home": 0.5939,
+"mkt_home": 0.5174,
+"p_home": 0.5365,
 "why": [
 "rating +3.0 (home)",
-"Gonzaga B2B",
+"South Alabama B2B",
+"travel -0.3"
+],
+"best": {
+"team": "South Dakota State",
+"price": 0.53,
+"edge": -0.02,
+"p": 0.5365
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401927367",
+"game": "Drake @ North Dakota State",
+"commence": "2026-11-28T18:00:00-05:00",
+"home": "North Dakota State",
+"away": "Drake",
+"margin": 1.43,
+"model_home": 0.5543,
+"mkt_home": 0.3364,
+"p_home": 0.3908,
+"why": [
+"rating +1.9 (home)",
+"N Dakota St B2B",
+"Drake B2B"
+],
+"best": {
+"team": "North Dakota State",
+"price": 0.34,
+"edge": 0.0988,
+"p": 0.3908
+},
+"status": "PLAY"
+},
+{
+"sport": "cbb",
+"id": "401921186",
+"game": "Bucknell @ Pennsylvania",
+"commence": "2026-11-28T18:00:00-05:00",
+"home": "Pennsylvania",
+"away": "Bucknell",
+"margin": 15.17,
+"model_home": 0.9258,
+"mkt_home": 0.9124,
+"p_home": 0.9158,
+"why": [
+"rating +9.9 (home)",
+"home +9.8",
+"Penn B2B",
+"Bucknell B2B"
+],
+"best": {
+"team": "Bucknell",
+"price": 0.08,
+"edge": -0.0109,
+"p": 0.0842
+},
+"status": "long shot"
+},
+{
+"sport": "cbb",
+"id": "401920879",
+"game": "Trinity College of Jacksonville @ Jacksonville",
+"commence": "2026-11-28T18:00:00-05:00",
+"home": "Jacksonville",
+"away": "Trinity College of Jacksonville",
+"margin": 13.49,
+"model_home": 0.9005,
+"mkt_home": null,
+"p_home": 0.9005,
+"why": [
+"rating +7.4 (home)",
+"home +9.8"
+],
+"best": null,
+"status": "no Kalshi market"
+},
+{
+"sport": "cbb",
+"id": "401911242",
+"game": "VMI @ Richmond",
+"commence": "2026-11-28T18:00:00-05:00",
+"home": "Richmond",
+"away": "VMI",
+"margin": 13.66,
+"model_home": 0.9033,
+"mkt_home": 0.9083,
+"p_home": 0.907,
+"why": [
+"rating +7.5 (home)",
+"home +9.8"
+],
+"best": {
+"team": "VMI",
+"price": 0.08,
+"edge": 0.0919,
+"p": 0.093
+},
+"status": "long shot"
+},
+{
+"sport": "cbb",
+"id": "401928620",
+"game": "Toccoa Falls @ Middle Tennessee",
+"commence": "2026-11-28T18:30:00-05:00",
+"home": "Middle Tennessee",
+"away": "Toccoa Falls",
+"margin": 17.36,
+"model_home": 0.9509,
+"mkt_home": null,
+"p_home": 0.9509,
+"why": [
+"rating +13.0 (home)",
+"home +9.8"
+],
+"best": null,
+"status": "no Kalshi market"
+},
+{
+"sport": "cbb",
+"id": "401924724",
+"game": "St. Lawrence @ Cornell",
+"commence": "2026-11-28T19:00:00-05:00",
+"home": "Cornell",
+"away": "St. Lawrence",
+"margin": 17.08,
+"model_home": 0.948,
+"mkt_home": null,
+"p_home": 0.948,
+"why": [
+"rating +11.7 (home)",
+"home +9.8"
+],
+"best": null,
+"status": "no Kalshi market"
+},
+{
+"sport": "cbb",
+"id": "401921065",
+"game": "Bethune-Cookman @ San Francisco",
+"commence": "2026-11-28T19:00:00-05:00",
+"home": "San Francisco",
+"away": "Bethune-Cookman",
+"margin": 6.93,
+"model_home": 0.7453,
+"mkt_home": 0.8082,
+"p_home": 0.7924,
+"why": [
+"rating -1.3 (home)",
+"home +9.8",
+"travel +0.7"
+],
+"best": {
+"team": "Bethune-Cookman",
+"price": 0.2,
+"edge": -0.0173,
+"p": 0.2076
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401920954",
+"game": "Portland State @ Southern Illinois",
+"commence": "2026-11-28T19:00:00-05:00",
+"home": "Southern Illinois",
+"away": "Portland State",
+"margin": 7.69,
+"model_home": 0.7679,
+"mkt_home": 0.7221,
+"p_home": 0.7335,
+"why": [
+"rating -0.5 (home)",
+"home +9.8",
+"travel +0.4"
+],
+"best": {
+"team": "Southern Illinois",
+"price": 0.74,
+"edge": -0.0264,
+"p": 0.7335
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401920197",
+"game": "Saint Joseph's @ Monmouth",
+"commence": "2026-11-28T19:00:00-05:00",
+"home": "Monmouth",
+"away": "Saint Joseph's",
+"margin": 5.99,
+"model_home": 0.7158,
+"mkt_home": 0.3908,
+"p_home": 0.472,
+"why": [
+"rating -2.1 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Monmouth",
+"price": 0.37,
+"edge": 0.2219,
+"p": 0.472
+},
+"status": "edge too big - likely missing info"
+},
+{
+"sport": "cbb",
+"id": "401917550",
+"game": "Utah Tech @ Santa Clara",
+"commence": "2026-11-28T19:00:00-05:00",
+"home": "Santa Clara",
+"away": "Utah Tech",
+"margin": 10.86,
+"model_home": 0.8495,
+"mkt_home": 0.9357,
+"p_home": 0.9141,
+"why": [
+"rating +3.5 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Utah Tech",
+"price": 0.06,
+"edge": 0.3428,
+"p": 0.0859
+},
+"status": "long shot"
+},
+{
+"sport": "cbb",
+"id": "401912232",
+"game": "Rider @ Army",
+"commence": "2026-11-28T19:00:00-05:00",
+"home": "Army",
+"away": "Rider",
+"margin": 10.24,
+"model_home": 0.8353,
+"mkt_home": 0.7768,
+"p_home": 0.7915,
+"why": [
+"rating +4.5 (home)",
+"home +9.8"
+],
+"best": {
+"team": "Army",
+"price": 0.77,
+"edge": 0.0116,
+"p": 0.7915
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401911381",
+"game": "Morehead State @ Charleston Southern",
+"commence": "2026-11-28T19:00:00-05:00",
+"home": "Charleston Southern",
+"away": "Morehead State",
+"margin": 2.14,
+"model_home": 0.5806,
+"mkt_home": 0.5427,
+"p_home": 0.5522,
+"why": [
+"rating +3.6 (home)",
+"Charleston So B2B"
+],
+"best": {
+"team": "Morehead State",
+"price": 0.45,
+"edge": -0.0418,
+"p": 0.4478
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401925783",
+"game": "South Carolina State @ Duquesne",
+"commence": "2026-11-28T19:30:00-05:00",
+"home": "Duquesne",
+"away": "South Carolina State",
+"margin": 10.27,
+"model_home": 0.836,
+"mkt_home": 0.9431,
+"p_home": 0.9163,
+"why": [
+"rating +3.7 (home)",
+"home +9.8"
+],
+"best": {
+"team": "South Carolina State",
+"price": 0.05,
+"edge": 0.5687,
+"p": 0.0837
+},
+"status": "long shot"
+},
+{
+"sport": "cbb",
+"id": "401919851",
+"game": "Stonehill @ Notre Dame",
+"commence": "2026-11-28T20:00:00-05:00",
+"home": "Notre Dame",
+"away": "Stonehill",
+"margin": 16.65,
+"model_home": 0.9436,
+"mkt_home": null,
+"p_home": 0.9436,
+"why": [
+"rating +11.2 (home)",
+"home +9.8"
+],
+"best": null,
+"status": "no Kalshi market"
+},
+{
+"sport": "cbb",
+"id": "401917968",
+"game": "Dallas @ Abilene Christian",
+"commence": "2026-11-28T20:00:00-05:00",
+"home": "Abilene Christian",
+"away": "Dallas",
+"margin": 13.71,
+"model_home": 0.9042,
+"mkt_home": null,
+"p_home": 0.9042,
+"why": [
+"rating +8.2 (home)",
+"home +9.8"
+],
+"best": null,
+"status": "no Kalshi market"
+},
+{
+"sport": "cbb",
+"id": "401916308",
+"game": "California @ Minnesota",
+"commence": "2026-11-28T20:00:00-05:00",
+"home": "Minnesota",
+"away": "California",
+"margin": 4.78,
+"model_home": 0.6755,
+"mkt_home": 0.7409,
+"p_home": 0.7245,
+"why": [
+"rating +6.0 (home)",
+"travel +0.4"
+],
+"best": {
+"team": "California",
+"price": 0.27,
+"edge": -0.0293,
+"p": 0.2755
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401917551",
+"game": "Loyola Marymount @ UC San Diego",
+"commence": "2026-11-28T22:00:00-05:00",
+"home": "UC San Diego",
+"away": "Loyola Marymount",
+"margin": 4.76,
+"model_home": 0.6749,
+"mkt_home": 0.5427,
+"p_home": 0.5758,
+"why": [
+"rating -3.6 (home)",
+"home +9.8"
+],
+"best": {
+"team": "UC San Diego",
+"price": 0.55,
+"edge": 0.0149,
+"p": 0.5758
+},
+"status": "no edge"
+},
+{
+"sport": "cbb",
+"id": "401920536",
+"game": "Creighton @ Louisville",
+"commence": "2026-11-28T22:30:00-05:00",
+"home": "Louisville",
+"away": "Creighton",
+"margin": 0.76,
+"model_home": 0.5287,
+"mkt_home": 0.6447,
+"p_home": 0.6157,
+"why": [
+"rating +1.2 (home)",
+"Louisville B2B",
 "Creighton B2B"
 ],
 "best": {
-"team": "Gonzaga",
-"price": 0.68,
-"edge": -0.0484,
-"p": 0.6616
+"team": "Creighton",
+"price": 0.36,
+"edge": 0.0217,
+"p": 0.3843
 },
 "status": "no edge"
-},
-{
-"sport": "cbb",
-"id": "401920535",
-"game": "Texas Tech @ San Diego State",
-"commence": "2026-11-27T23:30:00-05:00",
-"home": "San Diego State",
-"away": "Texas Tech",
-"margin": -1.58,
-"model_home": 0.44,
-"mkt_home": 0.295,
-"p_home": 0.3312,
-"why": [
-"rating -2.3 (home)",
-"San Diego St B2B",
-"Texas Tech B2B"
-],
-"best": {
-"team": "San Diego State",
-"price": 0.29,
-"edge": 0.0881,
-"p": 0.3312
-},
-"status": "PLAY"
 }
 ]
 },
@@ -7188,73 +8214,78 @@
 "nba": {
 "sd": 11.52,
 "w": 0.25,
-"hca": 1.58,
-"at": "2026-11-27T08:49:30.021610-05:00",
+"hca": 1.45,
+"at": "2026-11-28T08:58:54.424768-05:00",
 "ratings": [
 {
 "team": "San Antonio Spurs",
-"r": 7.46,
-"n": 19
+"r": 7.32,
+"n": 20
 },
 {
 "team": "Minnesota Timberwolves",
-"r": 6.24,
-"n": 19
+"r": 5.87,
+"n": 20
 },
 {
 "team": "Houston Rockets",
-"r": 5.77,
+"r": 5.7,
 "n": 19
 },
 {
 "team": "Boston Celtics",
-"r": 5.69,
-"n": 18
-},
-{
-"team": "New York Knicks",
-"r": 5.07,
-"n": 18
-},
-{
-"team": "Detroit Pistons",
-"r": 4.48,
-"n": 17
+"r": 5.4,
+"n": 19
 },
 {
 "team": "Portland Trail Blazers",
-"r": 4.45,
+"r": 4.99,
+"n": 19
+},
+{
+"team": "New York Knicks",
+"r": 4.76,
+"n": 19
+},
+{
+"team": "Detroit Pistons",
+"r": 4.63,
 "n": 18
 },
 {
 "team": "Oklahoma City Thunder",
-"r": 3.48,
+"r": 3.5,
 "n": 19
 },
 {
 "team": "Memphis Grizzlies",
-"r": 3.16,
-"n": 19
+"r": 3.43,
+"n": 20
 },
 {
 "team": "Los Angeles Lakers",
-"r": 2.9,
-"n": 18
+"r": 3.03,
+"n": 19
 },
 {
 "team": "Miami Heat",
-"r": 1.43,
-"n": 17
+"r": 1.76,
+"n": 18
 },
 {
 "team": "Denver Nuggets",
-"r": 1.25,
-"n": 16
+"r": 1.61,
+"n": 17
 },
 {
 "team": "Atlanta Hawks",
-"r": 1.19,
-"n": 17
+"r": 1.45,
+"n": 18
+},
+{
+"team": "Philadelphia 76ers",
+"r": 1.37,
+"n": 20
 },
 {
 "team": "Cleveland Cavaliers",
@@ -7263,32 +8294,27 @@
 },
 {
 "team": "Phoenix Suns",
-"r": 0.63,
-"n": 17
-},
-{
-"team": "Philadelphia 76ers",
-"r": 0.58,
-"n": 19
-},
-{
-"team": "Dallas Mavericks",
-"r": 0.14,
-"n": 18
-},
-{
-"team": "Golden State Warriors",
-"r": -0.4,
+"r": 0.4,
 "n": 18
 },
 {
 "team": "Toronto Raptors",
-"r": -0.54,
-"n": 17
+"r": 0.25,
+"n": 18
+},
+{
+"team": "Dallas Mavericks",
+"r": 0.23,
+"n": 19
+},
+{
+"team": "Golden State Warriors",
+"r": -1.0,
+"n": 19
 },
 {
 "team": "Chicago Bulls",
-"r": -2.69,
+"r": -2.68,
 "n": 18
 },
 {
@@ -7297,48 +8323,48 @@
 "n": 17
 },
 {
-"team": "Indiana Pacers",
-"r": -3.62,
-"n": 18
-},
-{
 "team": "Charlotte Hornets",
-"r": -3.83,
+"r": -3.77,
 "n": 17
 },
 {
 "team": "LA Clippers",
-"r": -3.96,
-"n": 17
+"r": -4.08,
+"n": 18
+},
+{
+"team": "Indiana Pacers",
+"r": -4.43,
+"n": 19
 },
 {
 "team": "Utah Jazz",
-"r": -4.58,
-"n": 19
+"r": -4.87,
+"n": 20
 },
 {
 "team": "New Orleans Pelicans",
-"r": -4.99,
-"n": 19
+"r": -4.87,
+"n": 20
 },
 {
 "team": "Washington Wizards",
-"r": -5.4,
+"r": -5.36,
 "n": 19
-},
-{
-"team": "Brooklyn Nets",
-"r": -6.71,
-"n": 17
 },
 {
 "team": "Milwaukee Bucks",
 "r": -6.89,
-"n": 19
+"n": 20
+},
+{
+"team": "Brooklyn Nets",
+"r": -7.48,
+"n": 18
 },
 {
 "team": "Sacramento Kings",
-"r": -8.23,
+"r": -8.18,
 "n": 18
 }
 ]
@@ -7346,373 +8372,373 @@
 "cbb": {
 "sd": 13.54,
 "w": 0.25,
-"hca": 9.81,
-"at": "2026-11-27T08:49:30.021610-05:00",
+"hca": 9.79,
+"at": "2026-11-28T08:58:54.424768-05:00",
 "ratings": [
 {
 "team": "Illinois Fighting Illini",
-"r": 16.31,
-"n": 7
+"r": 17.12,
+"n": 8
 },
 {
 "team": "Houston Cougars",
-"r": 15.79,
-"n": 6
+"r": 15.97,
+"n": 7
 },
 {
 "team": "Arizona Wildcats",
-"r": 14.76,
+"r": 14.79,
 "n": 8
 },
 {
 "team": "Utah State Aggies",
-"r": 14.37,
+"r": 14.4,
 "n": 7
 },
 {
 "team": "Nebraska Cornhuskers",
-"r": 13.89,
+"r": 14.08,
 "n": 7
-},
-{
-"team": "Florida Gators",
-"r": 13.6,
-"n": 8
 },
 {
 "team": "Vanderbilt Commodores",
-"r": 13.51,
-"n": 7
+"r": 13.93,
+"n": 8
+},
+{
+"team": "Florida Gators",
+"r": 13.88,
+"n": 8
 },
 {
 "team": "Virginia Cavaliers",
-"r": 13.41,
+"r": 13.67,
+"n": 9
+},
+{
+"team": "St. John's Red Storm",
+"r": 13.13,
 "n": 8
 },
 {
 "team": "Kansas Jayhawks",
-"r": 12.64,
-"n": 7
+"r": 12.79,
+"n": 8
 },
 {
 "team": "Duke Blue Devils",
-"r": 12.55,
-"n": 7
-},
-{
-"team": "Gonzaga Bulldogs",
-"r": 12.53,
-"n": 6
-},
-{
-"team": "St. John's Red Storm",
-"r": 12.44,
-"n": 7
-},
-{
-"team": "Tennessee Volunteers",
-"r": 12.35,
-"n": 7
-},
-{
-"team": "Michigan State Spartans",
-"r": 12.28,
+"r": 12.58,
 "n": 7
 },
 {
 "team": "Iowa Hawkeyes",
-"r": 12.22,
+"r": 12.13,
 "n": 6
 },
 {
-"team": "Minnesota Golden Gophers",
-"r": 11.68,
+"team": "Michigan State Spartans",
+"r": 12.12,
 "n": 7
-},
-{
-"team": "Iowa State Cyclones",
-"r": 11.39,
-"n": 6
-},
-{
-"team": "Texas Longhorns",
-"r": 11.37,
-"n": 7
-},
-{
-"team": "UConn Huskies",
-"r": 11.25,
-"n": 6
 },
 {
 "team": "Miami Hurricanes",
-"r": 11.23,
+"r": 11.77,
+"n": 9
+},
+{
+"team": "Minnesota Golden Gophers",
+"r": 11.58,
+"n": 7
+},
+{
+"team": "Louisville Cardinals",
+"r": 11.49,
+"n": 7
+},
+{
+"team": "Gonzaga Bulldogs",
+"r": 11.43,
+"n": 7
+},
+{
+"team": "Texas Longhorns",
+"r": 11.35,
+"n": 8
+},
+{
+"team": "UConn Huskies",
+"r": 11.35,
+"n": 6
+},
+{
+"team": "Indiana Hoosiers",
+"r": 11.31,
 "n": 8
 },
 {
 "team": "Ole Miss Rebels",
-"r": 11.19,
+"r": 11.14,
 "n": 7
 },
 {
-"team": "Saint Mary's Gaels",
+"team": "Cincinnati Bearcats",
 "r": 11.03,
 "n": 8
 },
 {
 "team": "Texas A&M Aggies",
-"r": 10.94,
-"n": 7
-},
-{
-"team": "Oklahoma State Cowboys",
-"r": 10.8,
-"n": 7
-},
-{
-"team": "LSU Tigers",
-"r": 10.57,
+"r": 10.92,
 "n": 8
 },
 {
-"team": "USC Trojans",
-"r": 10.54,
-"n": 8
+"team": "Saint Mary's Gaels",
+"r": 10.82,
+"n": 9
 },
 {
-"team": "Indiana Hoosiers",
-"r": 10.46,
+"team": "Iowa State Cyclones",
+"r": 10.81,
 "n": 7
 },
 {
 "team": "Texas Tech Red Raiders",
-"r": 10.4,
-"n": 7
-},
-{
-"team": "Cincinnati Bearcats",
-"r": 10.25,
-"n": 7
-},
-{
-"team": "Pittsburgh Panthers",
-"r": 10.24,
+"r": 10.77,
 "n": 8
 },
 {
-"team": "BYU Cougars",
-"r": 9.97,
+"team": "Oklahoma State Cowboys",
+"r": 10.7,
+"n": 7
+},
+{
+"team": "USC Trojans",
+"r": 10.51,
 "n": 8
 },
 {
-"team": "NC State Wolfpack",
-"r": 9.94,
-"n": 7
+"team": "Tennessee Volunteers",
+"r": 10.42,
+"n": 8
 },
 {
-"team": "Alabama Crimson Tide",
-"r": 9.9,
-"n": 7
+"team": "LSU Tigers",
+"r": 10.38,
+"n": 8
 },
 {
 "team": "UCLA Bruins",
-"r": 9.64,
-"n": 7
-},
-{
-"team": "Texas State Bobcats",
-"r": 9.58,
+"r": 10.34,
 "n": 8
 },
 {
 "team": "Creighton Bluejays",
-"r": 9.54,
-"n": 7
+"r": 10.34,
+"n": 8
 },
 {
-"team": "Seton Hall Pirates",
-"r": 9.47,
-"n": 7
+"team": "Pittsburgh Panthers",
+"r": 10.31,
+"n": 8
 },
 {
-"team": "Baylor Bears",
-"r": 9.46,
-"n": 7
-},
-{
-"team": "Louisville Cardinals",
-"r": 9.44,
-"n": 6
-},
-{
-"team": "St. Thomas Tommies",
-"r": 9.42,
+"team": "Texas State Bobcats",
+"r": 10.28,
 "n": 9
 },
 {
-"team": "Georgia Bulldogs",
-"r": 9.33,
-"n": 7
-},
-{
-"team": "Wyoming Cowboys",
-"r": 9.06,
-"n": 7
-},
-{
-"team": "Arkansas Razorbacks",
-"r": 8.99,
-"n": 7
-},
-{
-"team": "Missouri Tigers",
-"r": 8.9,
-"n": 7
-},
-{
-"team": "Florida State Seminoles",
-"r": 8.9,
-"n": 7
-},
-{
-"team": "DePaul Blue Demons",
-"r": 8.89,
-"n": 7
-},
-{
-"team": "Auburn Tigers",
-"r": 8.88,
-"n": 7
-},
-{
-"team": "Wichita State Shockers",
-"r": 8.86,
-"n": 7
-},
-{
-"team": "South Florida Bulls",
-"r": 8.8,
-"n": 7
-},
-{
-"team": "Notre Dame Fighting Irish",
-"r": 8.67,
-"n": 7
-},
-{
-"team": "North Carolina Tar Heels",
-"r": 8.65,
-"n": 6
-},
-{
-"team": "Murray State Racers",
-"r": 8.64,
-"n": 7
-},
-{
-"team": "Wright State Raiders",
-"r": 8.56,
+"team": "BYU Cougars",
+"r": 10.03,
 "n": 8
-},
-{
-"team": "New Mexico Lobos",
-"r": 8.53,
-"n": 6
-},
-{
-"team": "Columbia Lions",
-"r": 8.43,
-"n": 7
-},
-{
-"team": "Purdue Boilermakers",
-"r": 8.42,
-"n": 8
-},
-{
-"team": "High Point Panthers",
-"r": 8.32,
-"n": 6
-},
-{
-"team": "Western Kentucky Hilltoppers",
-"r": 8.25,
-"n": 7
-},
-{
-"team": "VCU Rams",
-"r": 8.19,
-"n": 7
-},
-{
-"team": "Miami (OH) RedHawks",
-"r": 8.16,
-"n": 6
-},
-{
-"team": "San Diego State Aztecs",
-"r": 8.11,
-"n": 7
-},
-{
-"team": "Grand Canyon Lopes",
-"r": 8.1,
-"n": 6
-},
-{
-"team": "Western Michigan Broncos",
-"r": 8.1,
-"n": 7
-},
-{
-"team": "West Virginia Mountaineers",
-"r": 8.06,
-"n": 6
-},
-{
-"team": "Lamar Cardinals",
-"r": 8.06,
-"n": 6
-},
-{
-"team": "Virginia Tech Hokies",
-"r": 8.04,
-"n": 7
 },
 {
 "team": "Michigan Wolverines",
-"r": 8.01,
-"n": 7
-},
-{
-"team": "Illinois State Redbirds",
-"r": 8.0,
+"r": 9.82,
 "n": 8
 },
 {
-"team": "Nevada Wolf Pack",
-"r": 7.99,
+"team": "NC State Wolfpack",
+"r": 9.75,
 "n": 7
 },
 {
 "team": "UC Santa Barbara Gauchos",
-"r": 7.96,
-"n": 6
-},
-{
-"team": "Ohio State Buckeyes",
-"r": 7.86,
+"r": 9.65,
 "n": 7
 },
 {
+"team": "Wichita State Shockers",
+"r": 9.46,
+"n": 8
+},
+{
+"team": "Seton Hall Pirates",
+"r": 9.39,
+"n": 7
+},
+{
+"team": "Alabama Crimson Tide",
+"r": 9.3,
+"n": 8
+},
+{
+"team": "West Virginia Mountaineers",
+"r": 9.27,
+"n": 7
+},
+{
+"team": "Missouri Tigers",
+"r": 9.18,
+"n": 8
+},
+{
+"team": "Arkansas Razorbacks",
+"r": 9.06,
+"n": 7
+},
+{
+"team": "Auburn Tigers",
+"r": 8.98,
+"n": 7
+},
+{
+"team": "Wyoming Cowboys",
+"r": 8.92,
+"n": 7
+},
+{
+"team": "Florida State Seminoles",
+"r": 8.88,
+"n": 7
+},
+{
+"team": "South Florida Bulls",
+"r": 8.86,
+"n": 7
+},
+{
+"team": "DePaul Blue Demons",
+"r": 8.81,
+"n": 7
+},
+{
+"team": "TCU Horned Frogs",
+"r": 8.79,
+"n": 8
+},
+{
+"team": "Notre Dame Fighting Irish",
+"r": 8.68,
+"n": 7
+},
+{
+"team": "New Mexico Lobos",
+"r": 8.67,
+"n": 6
+},
+{
+"team": "Wright State Raiders",
+"r": 8.51,
+"n": 8
+},
+{
+"team": "Columbia Lions",
+"r": 8.37,
+"n": 7
+},
+{
+"team": "Purdue Boilermakers",
+"r": 8.36,
+"n": 8
+},
+{
+"team": "St. Thomas Tommies",
+"r": 8.34,
+"n": 10
+},
+{
+"team": "VCU Rams",
+"r": 8.31,
+"n": 7
+},
+{
+"team": "Murray State Racers",
+"r": 8.31,
+"n": 7
+},
+{
+"team": "High Point Panthers",
+"r": 8.26,
+"n": 6
+},
+{
+"team": "George Washington Revolutionaries",
+"r": 8.22,
+"n": 8
+},
+{
+"team": "Nevada Wolf Pack",
+"r": 8.1,
+"n": 7
+},
+{
+"team": "Georgia Bulldogs",
+"r": 8.09,
+"n": 8
+},
+{
+"team": "Grand Canyon Lopes",
+"r": 8.08,
+"n": 6
+},
+{
+"team": "Lamar Cardinals",
+"r": 8.07,
+"n": 6
+},
+{
+"team": "Miami (OH) RedHawks",
+"r": 8.06,
+"n": 6
+},
+{
+"team": "Western Michigan Broncos",
+"r": 7.99,
+"n": 7
+},
+{
+"team": "San Diego State Aztecs",
+"r": 7.9,
+"n": 8
+},
+{
+"team": "Ohio State Buckeyes",
+"r": 7.9,
+"n": 7
+},
+{
+"team": "Illinois State Redbirds",
+"r": 7.87,
+"n": 8
+},
+{
+"team": "Virginia Tech Hokies",
+"r": 7.76,
+"n": 8
+},
+{
 "team": "Davidson Wildcats",
-"r": 7.79,
+"r": 7.75,
 "n": 7
 },
 {
 "team": "Saint Louis Billikens",
-"r": 7.79,
+"r": 7.71,
 "n": 7
+},
+{
+"team": "Marquette Golden Eagles",
+"r": 7.7,
+"n": 8
 },
 {
 "team": "Furman Paladins",
@@ -7720,89 +8746,99 @@
 "n": 8
 },
 {
-"team": "George Mason Patriots",
-"r": 7.66,
-"n": 7
+"team": "Baylor Bears",
+"r": 7.65,
+"n": 8
 },
 {
-"team": "UNC Wilmington Seahawks",
-"r": 7.54,
+"team": "George Mason Patriots",
+"r": 7.59,
 "n": 7
 },
 {
 "team": "Akron Zips",
-"r": 7.52,
+"r": 7.53,
 "n": 8
 },
 {
-"team": "Marquette Golden Eagles",
-"r": 7.49,
-"n": 7
-},
-{
 "team": "Rutgers Scarlet Knights",
-"r": 7.45,
-"n": 7
-},
-{
-"team": "George Washington Revolutionaries",
-"r": 7.38,
+"r": 7.43,
 "n": 7
 },
 {
 "team": "Sam Houston Bearkats",
-"r": 7.35,
+"r": 7.42,
 "n": 7
 },
 {
-"team": "Boston College Eagles",
-"r": 7.34,
-"n": 7
+"team": "Butler Bulldogs",
+"r": 7.37,
+"n": 8
+},
+{
+"team": "Western Kentucky Hilltoppers",
+"r": 7.32,
+"n": 8
 },
 {
 "team": "Villanova Wildcats",
-"r": 7.3,
-"n": 6
-},
-{
-"team": "Wake Forest Demon Deacons",
-"r": 7.19,
+"r": 7.31,
 "n": 7
 },
 {
 "team": "St. Bonaventure Bonnies",
-"r": 7.18,
+"r": 7.29,
 "n": 8
 },
 {
-"team": "TCU Horned Frogs",
-"r": 7.08,
-"n": 7
-},
-{
-"team": "Georgetown Hoyas",
-"r": 7.02,
+"team": "North Carolina Tar Heels",
+"r": 7.28,
 "n": 7
 },
 {
 "team": "Utah Valley Wolverines",
-"r": 6.93,
+"r": 6.99,
 "n": 6
 },
 {
+"team": "Wake Forest Demon Deacons",
+"r": 6.98,
+"n": 8
+},
+{
 "team": "Oregon State Beavers",
-"r": 6.82,
+"r": 6.88,
+"n": 8
+},
+{
+"team": "Memphis Tigers",
+"r": 6.68,
+"n": 7
+},
+{
+"team": "Boston College Eagles",
+"r": 6.64,
 "n": 8
 },
 {
 "team": "Wisconsin Badgers",
-"r": 6.52,
+"r": 6.64,
 "n": 7
 },
 {
-"team": "Providence Friars",
-"r": 6.5,
+"team": "UNC Wilmington Seahawks",
+"r": 6.56,
 "n": 8
+},
+{
+"team": "Providence Friars",
+"r": 6.54,
+"n": 8
+},
+{
+"team": "Seattle U Redhawks",
+"r": 6.49,
+"n": 7
 },
 {
 "team": "Stephen F. Austin Lumberjacks",
@@ -7810,189 +8846,199 @@
 "n": 7
 },
 {
-"team": "Seattle U Redhawks",
-"r": 6.48,
-"n": 7
-},
-{
-"team": "Mississippi State Bulldogs",
-"r": 6.44,
-"n": 7
-},
-{
-"team": "UT Martin Skyhawks",
-"r": 6.43,
-"n": 8
-},
-{
-"team": "SMU Mustangs",
-"r": 6.35,
-"n": 8
-},
-{
-"team": "South Carolina Gamecocks",
-"r": 6.31,
-"n": 7
-},
-{
-"team": "Memphis Tigers",
-"r": 6.2,
-"n": 6
-},
-{
-"team": "Cal State Fullerton Titans",
-"r": 6.18,
-"n": 5
-},
-{
-"team": "Central Arkansas Bears",
-"r": 6.08,
-"n": 7
-},
-{
-"team": "Arizona State Sun Devils",
-"r": 6.05,
-"n": 7
-},
-{
-"team": "Xavier Musketeers",
-"r": 5.97,
-"n": 7
-},
-{
-"team": "James Madison Dukes",
-"r": 5.93,
-"n": 7
-},
-{
-"team": "Montana State Bobcats",
-"r": 5.88,
-"n": 7
-},
-{
-"team": "Butler Bulldogs",
-"r": 5.85,
-"n": 7
-},
-{
-"team": "Tennessee Tech Golden Eagles",
-"r": 5.82,
-"n": 8
-},
-{
-"team": "Charlotte 49ers",
-"r": 5.75,
-"n": 7
-},
-{
-"team": "McNeese Cowboys",
-"r": 5.71,
-"n": 4
-},
-{
-"team": "UT Arlington Mavericks",
-"r": 5.67,
-"n": 8
-},
-{
-"team": "Washington Huskies",
-"r": 5.66,
-"n": 7
-},
-{
-"team": "Kentucky Wildcats",
-"r": 5.61,
-"n": 6
-},
-{
-"team": "California Golden Bears",
-"r": 5.56,
-"n": 7
-},
-{
-"team": "Northern Illinois Huskies",
-"r": 5.46,
-"n": 8
-},
-{
-"team": "Syracuse Orange",
-"r": 5.46,
-"n": 7
-},
-{
-"team": "Charleston Cougars",
-"r": 5.44,
-"n": 7
-},
-{
-"team": "Oklahoma Sooners",
-"r": 5.37,
-"n": 7
-},
-{
-"team": "UTEP Miners",
-"r": 5.32,
-"n": 7
-},
-{
-"team": "Pennsylvania Quakers",
-"r": 5.24,
+"team": "Colgate Raiders",
+"r": 6.4,
 "n": 7
 },
 {
 "team": "Oregon Ducks",
-"r": 5.2,
-"n": 6
+"r": 6.4,
+"n": 7
 },
 {
-"team": "Santa Clara Broncos",
-"r": 5.18,
+"team": "UT Martin Skyhawks",
+"r": 6.4,
 "n": 8
 },
 {
-"team": "Arkansas State Red Wolves",
-"r": 5.06,
+"team": "South Carolina Gamecocks",
+"r": 6.27,
+"n": 7
+},
+{
+"team": "Cal State Fullerton Titans",
+"r": 6.23,
+"n": 5
+},
+{
+"team": "SMU Mustangs",
+"r": 6.17,
 "n": 8
 },
 {
 "team": "Pacific Tigers",
-"r": 5.02,
+"r": 6.15,
+"n": 9
+},
+{
+"team": "James Madison Dukes",
+"r": 6.14,
+"n": 7
+},
+{
+"team": "Georgetown Hoyas",
+"r": 6.13,
+"n": 8
+},
+{
+"team": "Central Arkansas Bears",
+"r": 6.04,
+"n": 7
+},
+{
+"team": "Boise State Broncos",
+"r": 5.88,
+"n": 7
+},
+{
+"team": "Washington Huskies",
+"r": 5.87,
+"n": 7
+},
+{
+"team": "McNeese Cowboys",
+"r": 5.87,
+"n": 4
+},
+{
+"team": "Mississippi State Bulldogs",
+"r": 5.82,
+"n": 8
+},
+{
+"team": "Montana State Bobcats",
+"r": 5.79,
+"n": 7
+},
+{
+"team": "Tennessee Tech Golden Eagles",
+"r": 5.73,
+"n": 8
+},
+{
+"team": "Arizona State Sun Devils",
+"r": 5.71,
+"n": 7
+},
+{
+"team": "Charlotte 49ers",
+"r": 5.71,
+"n": 7
+},
+{
+"team": "Syracuse Orange",
+"r": 5.67,
+"n": 7
+},
+{
+"team": "UT Arlington Mavericks",
+"r": 5.62,
+"n": 8
+},
+{
+"team": "California Golden Bears",
+"r": 5.62,
+"n": 7
+},
+{
+"team": "Xavier Musketeers",
+"r": 5.58,
+"n": 8
+},
+{
+"team": "UCF Knights",
+"r": 5.46,
+"n": 8
+},
+{
+"team": "Liberty Flames",
+"r": 5.4,
+"n": 7
+},
+{
+"team": "Charleston Cougars",
+"r": 5.36,
+"n": 7
+},
+{
+"team": "Oklahoma Sooners",
+"r": 5.36,
+"n": 7
+},
+{
+"team": "Santa Clara Broncos",
+"r": 5.32,
+"n": 8
+},
+{
+"team": "UTEP Miners",
+"r": 5.25,
+"n": 7
+},
+{
+"team": "Northern Illinois Huskies",
+"r": 5.15,
+"n": 8
+},
+{
+"team": "Kentucky Wildcats",
+"r": 5.04,
+"n": 7
+},
+{
+"team": "Arkansas State Red Wolves",
+"r": 5.01,
+"n": 8
+},
+{
+"team": "William & Mary Tribe",
+"r": 4.91,
 "n": 8
 },
 {
 "team": "Belmont Bruins",
-"r": 4.85,
+"r": 4.87,
 "n": 8
 },
 {
-"team": "Howard Bison",
-"r": 4.81,
-"n": 7
-},
-{
-"team": "William & Mary Tribe",
+"team": "Rhode Island Rams",
 "r": 4.8,
 "n": 8
 },
 {
 "team": "Fordham Rams",
-"r": 4.79,
+"r": 4.77,
 "n": 8
 },
 {
 "team": "Portland State Vikings",
-"r": 4.78,
+"r": 4.77,
 "n": 8
 },
 {
-"team": "Cornell Big Red",
-"r": 4.74,
+"team": "Howard Bison",
+"r": 4.67,
 "n": 7
 },
 {
-"team": "Tulsa Golden Hurricane",
-"r": 4.71,
+"team": "Cornell Big Red",
+"r": 4.66,
 "n": 7
+},
+{
+"team": "Old Dominion Monarchs",
+"r": 4.66,
+"n": 8
 },
 {
 "team": "Richmond Spiders",
@@ -8000,89 +9046,49 @@
 "n": 8
 },
 {
-"team": "Maryland Terrapins",
-"r": 4.61,
-"n": 7
-},
-{
-"team": "Old Dominion Monarchs",
-"r": 4.61,
-"n": 7
-},
-{
-"team": "Rhode Island Rams",
+"team": "Tulsa Golden Hurricane",
 "r": 4.57,
+"n": 7
+},
+{
+"team": "Towson Tigers",
+"r": 4.52,
 "n": 8
 },
 {
-"team": "Boise State Broncos",
-"r": 4.56,
-"n": 6
-},
-{
-"team": "UCF Knights",
-"r": 4.47,
-"n": 7
+"team": "App State Mountaineers",
+"r": 4.45,
+"n": 8
 },
 {
 "team": "Purdue Fort Wayne Mastodons",
-"r": 4.45,
+"r": 4.43,
 "n": 7
 },
 {
 "team": "Clemson Tigers",
-"r": 4.4,
+"r": 4.37,
 "n": 8
-},
-{
-"team": "Vermont Catamounts",
-"r": 4.39,
-"n": 7
-},
-{
-"team": "App State Mountaineers",
-"r": 4.32,
-"n": 8
-},
-{
-"team": "Stanford Cardinal",
-"r": 4.32,
-"n": 8
-},
-{
-"team": "Washington State Cougars",
-"r": 4.31,
-"n": 7
 },
 {
 "team": "UT Rio Grande Valley Vaqueros",
-"r": 4.31,
+"r": 4.35,
 "n": 6
 },
 {
-"team": "Toledo Rockets",
-"r": 4.21,
-"n": 6
-},
-{
-"team": "Liberty Flames",
-"r": 4.18,
-"n": 6
-},
-{
-"team": "Saint Joseph's Hawks",
-"r": 4.15,
-"n": 7
-},
-{
-"team": "Yale Bulldogs",
-"r": 4.15,
-"n": 9
+"team": "Stanford Cardinal",
+"r": 4.33,
+"n": 8
 },
 {
 "team": "Southern Illinois Salukis",
-"r": 4.15,
+"r": 4.31,
 "n": 7
+},
+{
+"team": "Toledo Rockets",
+"r": 4.18,
+"n": 6
 },
 {
 "team": "Colorado Buffaloes",
@@ -8090,34 +9096,44 @@
 "n": 7
 },
 {
+"team": "Washington State Cougars",
+"r": 4.09,
+"n": 8
+},
+{
+"team": "Saint Joseph's Hawks",
+"r": 4.09,
+"n": 7
+},
+{
 "team": "Houston Christian Huskies",
-"r": 4.05,
+"r": 4.06,
 "n": 6
 },
 {
-"team": "East Tennessee State Buccaneers",
-"r": 4.04,
-"n": 6
+"team": "Yale Bulldogs",
+"r": 4.03,
+"n": 9
 },
 {
 "team": "UC Irvine Anteaters",
-"r": 4.01,
+"r": 4.02,
 "n": 6
 },
 {
+"team": "UMass Lowell River Hawks",
+"r": 3.99,
+"n": 7
+},
+{
 "team": "Stony Brook Seawolves",
-"r": 3.96,
+"r": 3.97,
 "n": 6
 },
 {
 "team": "Valparaiso Beacons",
-"r": 3.94,
+"r": 3.92,
 "n": 6
-},
-{
-"team": "Campbell Fighting Camels",
-"r": 3.93,
-"n": 7
 },
 {
 "team": "Buffalo Bulls",
@@ -8125,49 +9141,64 @@
 "n": 6
 },
 {
-"team": "Eastern Kentucky Colonels",
-"r": 3.8,
+"team": "Penn State Nittany Lions",
+"r": 3.85,
 "n": 8
 },
 {
+"team": "San Diego Toreros",
+"r": 3.71,
+"n": 7
+},
+{
 "team": "Cal State Bakersfield Roadrunners",
-"r": 3.78,
+"r": 3.7,
 "n": 6
 },
 {
-"team": "San Diego Toreros",
-"r": 3.74,
-"n": 7
+"team": "Boston University Terriers",
+"r": 3.7,
+"n": 8
 },
 {
 "team": "Texas A&M-Corpus Christi Islanders",
-"r": 3.61,
+"r": 3.66,
 "n": 7
 },
 {
-"team": "Boston University Terriers",
-"r": 3.56,
+"team": "Eastern Kentucky Colonels",
+"r": 3.64,
+"n": 8
+},
+{
+"team": "Campbell Fighting Camels",
+"r": 3.6,
+"n": 7
+},
+{
+"team": "Princeton Tigers",
+"r": 3.6,
 "n": 8
 },
 {
 "team": "South Dakota State Jackrabbits",
-"r": 3.55,
-"n": 7
-},
-{
-"team": "Northwestern Wildcats",
-"r": 3.54,
+"r": 3.44,
 "n": 7
 },
 {
 "team": "Green Bay Phoenix",
-"r": 3.43,
+"r": 3.38,
 "n": 8
 },
 {
-"team": "Siena Saints",
-"r": 3.34,
-"n": 7
+"team": "Pennsylvania Quakers",
+"r": 3.38,
+"n": 8
+},
+{
+"team": "Maryland Terrapins",
+"r": 3.36,
+"n": 8
 },
 {
 "team": "UIC Flames",
@@ -8175,328 +9206,318 @@
 "n": 7
 },
 {
-"team": "Kent State Golden Flashes",
-"r": 3.29,
-"n": 6
-},
-{
-"team": "North Dakota State Bison",
-"r": 3.23,
-"n": 8
+"team": "Siena Saints",
+"r": 3.27,
+"n": 7
 },
 {
 "team": "Rice Owls",
-"r": 3.23,
+"r": 3.21,
 "n": 8
 },
 {
 "team": "Cal State Northridge Matadors",
-"r": 3.22,
+"r": 3.16,
 "n": 6
 },
 {
-"team": "Bowling Green Falcons",
-"r": 3.2,
+"team": "Kent State Golden Flashes",
+"r": 3.13,
 "n": 6
 },
 {
-"team": "Penn State Nittany Lions",
-"r": 3.19,
-"n": 7
-},
-{
-"team": "Colgate Raiders",
-"r": 3.17,
-"n": 6
-},
-{
-"team": "Hofstra Pride",
-"r": 3.12,
-"n": 5
-},
-{
-"team": "Montana Grizzlies",
-"r": 3.11,
-"n": 6
-},
-{
-"team": "Bellarmine Knights",
-"r": 3.07,
-"n": 9
-},
-{
-"team": "Kennesaw State Owls",
-"r": 3.07,
+"team": "Mercer Bears",
+"r": 3.08,
 "n": 8
 },
 {
 "team": "Colorado State Rams",
-"r": 3.05,
+"r": 3.07,
 "n": 8
 },
 {
-"team": "Middle Tennessee Blue Raiders",
-"r": 2.97,
-"n": 8
+"team": "Montana Grizzlies",
+"r": 3.04,
+"n": 6
 },
 {
-"team": "Oral Roberts Golden Eagles",
-"r": 2.93,
-"n": 7
-},
-{
-"team": "Loyola Marymount Lions",
-"r": 2.92,
-"n": 8
-},
-{
-"team": "Mercer Bears",
-"r": 2.9,
+"team": "Kennesaw State Owls",
+"r": 3.03,
 "n": 8
 },
 {
 "team": "Pepperdine Waves",
-"r": 2.9,
+"r": 3.02,
 "n": 8
 },
 {
 "team": "Chattanooga Mocs",
-"r": 2.84,
+"r": 3.01,
 "n": 7
 },
 {
-"team": "American University Eagles",
-"r": 2.84,
-"n": 6
+"team": "North Dakota State Bison",
+"r": 3.0,
+"n": 9
 },
 {
-"team": "Tennessee State Tigers",
-"r": 2.8,
-"n": 5
-},
-{
-"team": "Princeton Tigers",
-"r": 2.8,
-"n": 7
-},
-{
-"team": "Towson Tigers",
-"r": 2.76,
-"n": 7
-},
-{
-"team": "Marshall Thundering Herd",
-"r": 2.65,
-"n": 7
-},
-{
-"team": "Harvard Crimson",
-"r": 2.58,
+"team": "Middle Tennessee Blue Raiders",
+"r": 2.99,
 "n": 8
 },
 {
-"team": "Idaho Vandals",
-"r": 2.57,
-"n": 7
-},
-{
-"team": "UMass Lowell River Hawks",
-"r": 2.54,
-"n": 6
-},
-{
-"team": "Loyola Chicago Ramblers",
-"r": 2.5,
-"n": 7
-},
-{
-"team": "Eastern Washington Eagles",
-"r": 2.45,
-"n": 7
-},
-{
-"team": "Austin Peay Governors",
-"r": 2.43,
-"n": 6
-},
-{
-"team": "Samford Bulldogs",
-"r": 2.41,
-"n": 6
-},
-{
-"team": "Jacksonville State Gamecocks",
-"r": 2.38,
+"team": "UAB Blazers",
+"r": 2.92,
 "n": 8
 },
 {
 "team": "Radford Highlanders",
+"r": 2.91,
+"n": 7
+},
+{
+"team": "Loyola Marymount Lions",
+"r": 2.82,
+"n": 8
+},
+{
+"team": "Idaho Vandals",
+"r": 2.8,
+"n": 8
+},
+{
+"team": "Northwestern Wildcats",
+"r": 2.8,
+"n": 8
+},
+{
+"team": "Fresno State Bulldogs",
+"r": 2.73,
+"n": 7
+},
+{
+"team": "Tennessee State Tigers",
+"r": 2.63,
+"n": 5
+},
+{
+"team": "Harvard Crimson",
+"r": 2.63,
+"n": 8
+},
+{
+"team": "Oral Roberts Golden Eagles",
+"r": 2.61,
+"n": 8
+},
+{
+"team": "Loyola Chicago Ramblers",
+"r": 2.54,
+"n": 7
+},
+{
+"team": "Eastern Washington Eagles",
+"r": 2.53,
+"n": 7
+},
+{
+"team": "North Texas Mean Green",
+"r": 2.51,
+"n": 6
+},
+{
+"team": "Bradley Braves",
+"r": 2.48,
+"n": 7
+},
+{
+"team": "Marshall Thundering Herd",
+"r": 2.48,
+"n": 7
+},
+{
+"team": "Elon Phoenix",
+"r": 2.39,
+"n": 7
+},
+{
+"team": "Massachusetts Minutemen",
+"r": 2.39,
+"n": 5
+},
+{
+"team": "Missouri State Bears",
+"r": 2.38,
+"n": 6
+},
+{
+"team": "Samford Bulldogs",
 "r": 2.36,
 "n": 6
 },
 {
-"team": "North Texas Mean Green",
-"r": 2.34,
-"n": 5
+"team": "Vermont Catamounts",
+"r": 2.36,
+"n": 8
+},
+{
+"team": "Austin Peay Governors",
+"r": 2.36,
+"n": 6
+},
+{
+"team": "American University Eagles",
+"r": 2.36,
+"n": 7
+},
+{
+"team": "Lafayette Leopards",
+"r": 2.32,
+"n": 8
 },
 {
 "team": "Georgia State Panthers",
-"r": 2.32,
+"r": 2.27,
 "n": 8
 },
 {
-"team": "Elon Phoenix",
-"r": 2.32,
+"team": "Charleston Southern Buccaneers",
+"r": 2.22,
+"n": 8
+},
+{
+"team": "East Tennessee State Buccaneers",
+"r": 2.19,
 "n": 7
-},
-{
-"team": "Bradley Braves",
-"r": 2.32,
-"n": 7
-},
-{
-"team": "Drake Bulldogs",
-"r": 2.29,
-"n": 6
-},
-{
-"team": "Massachusetts Minutemen",
-"r": 2.29,
-"n": 5
-},
-{
-"team": "South Alabama Jaguars",
-"r": 2.25,
-"n": 9
-},
-{
-"team": "Louisiana Tech Bulldogs",
-"r": 2.2,
-"n": 7
-},
-{
-"team": "Missouri State Bears",
-"r": 2.18,
-"n": 5
 },
 {
 "team": "Southern Miss Golden Eagles",
-"r": 2.08,
+"r": 2.07,
 "n": 8
 },
 {
-"team": "North Carolina A&T Aggies",
-"r": 2.01,
-"n": 6
+"team": "Bowling Green Falcons",
+"r": 2.04,
+"n": 7
 },
 {
-"team": "Monmouth Hawks",
-"r": 1.96,
+"team": "North Carolina A&T Aggies",
+"r": 2.03,
 "n": 6
 },
 {
 "team": "Denver Pioneers",
-"r": 1.95,
+"r": 1.97,
 "n": 6
 },
 {
-"team": "UAB Blazers",
-"r": 1.92,
-"n": 7
+"team": "Bellarmine Knights",
+"r": 1.95,
+"n": 10
+},
+{
+"team": "Monmouth Hawks",
+"r": 1.94,
+"n": 6
 },
 {
 "team": "Abilene Christian Wildcats",
-"r": 1.91,
+"r": 1.9,
 "n": 7
 },
 {
-"team": "New Hampshire Wildcats",
-"r": 1.87,
-"n": 8
-},
-{
 "team": "Florida Atlantic Owls",
-"r": 1.86,
+"r": 1.9,
 "n": 6
 },
 {
 "team": "Florida International Panthers",
+"r": 1.87,
+"n": 7
+},
+{
+"team": "Merrimack Warriors",
 "r": 1.8,
-"n": 7
-},
-{
-"team": "Duquesne Dukes",
-"r": 1.75,
-"n": 7
-},
-{
-"team": "Temple Owls",
-"r": 1.74,
-"n": 7
-},
-{
-"team": "Bethune-Cookman Wildcats",
-"r": 1.72,
-"n": 7
+"n": 6
 },
 {
 "team": "Utah Tech Trailblazers",
-"r": 1.69,
+"r": 1.79,
+"n": 7
+},
+{
+"team": "New Hampshire Wildcats",
+"r": 1.78,
+"n": 8
+},
+{
+"team": "Bethune-Cookman Wildcats",
+"r": 1.78,
 "n": 7
 },
 {
 "team": "Central Michigan Chippewas",
-"r": 1.69,
+"r": 1.76,
 "n": 7
 },
 {
-"team": "Tarleton State Texans",
-"r": 1.69,
+"team": "Duquesne Dukes",
+"r": 1.72,
+"n": 7
+},
+{
+"team": "Temple Owls",
+"r": 1.72,
 "n": 7
 },
 {
 "team": "Central Connecticut Blue Devils",
-"r": 1.67,
+"r": 1.66,
 "n": 6
+},
+{
+"team": "Delaware Blue Hens",
+"r": 1.64,
+"n": 7
+},
+{
+"team": "Tarleton State Texans",
+"r": 1.6,
+"n": 7
 },
 {
 "team": "Wofford Terriers",
-"r": 1.64,
-"n": 8
-},
-{
-"team": "Ohio Bobcats",
 "r": 1.57,
-"n": 6
+"n": 8
 },
 {
 "team": "Portland Pilots",
-"r": 1.55,
-"n": 8
-},
-{
-"team": "Longwood Lancers",
-"r": 1.55,
+"r": 1.56,
 "n": 8
 },
 {
 "team": "Florida Gulf Coast Eagles",
-"r": 1.5,
+"r": 1.48,
 "n": 8
 },
 {
-"team": "Delaware Blue Hens",
-"r": 1.35,
-"n": 7
+"team": "Ohio Bobcats",
+"r": 1.46,
+"n": 6
+},
+{
+"team": "Longwood Lancers",
+"r": 1.4,
+"n": 8
 },
 {
 "team": "IU Indianapolis Jaguars",
-"r": 1.34,
+"r": 1.38,
 "n": 7
 },
 {
 "team": "Northern Iowa Panthers",
-"r": 1.33,
+"r": 1.36,
 "n": 8
 },
 {
@@ -8505,74 +9526,79 @@
 "n": 9
 },
 {
-"team": "Marist Red Foxes",
+"team": "Jacksonville State Gamecocks",
 "r": 1.27,
-"n": 6
+"n": 9
 },
 {
-"team": "Eastern Michigan Eagles",
-"r": 1.22,
-"n": 7
+"team": "Louisiana Tech Bulldogs",
+"r": 1.26,
+"n": 8
 },
 {
 "team": "Dartmouth Big Green",
-"r": 1.21,
-"n": 7
-},
-{
-"team": "Kansas State Wildcats",
-"r": 1.12,
-"n": 7
-},
-{
-"team": "Quinnipiac Bobcats",
-"r": 1.05,
+"r": 1.23,
 "n": 7
 },
 {
 "team": "UC Riverside Highlanders",
-"r": 1.03,
+"r": 1.21,
 "n": 6
 },
 {
-"team": "Dayton Flyers",
-"r": 1.03,
+"team": "Marist Red Foxes",
+"r": 1.2,
+"n": 6
+},
+{
+"team": "Eastern Michigan Eagles",
+"r": 1.18,
 "n": 7
 },
 {
-"team": "Lafayette Leopards",
-"r": 1.03,
+"team": "Little Rock Trojans",
+"r": 1.18,
+"n": 8
+},
+{
+"team": "Drake Bulldogs",
+"r": 1.15,
 "n": 7
+},
+{
+"team": "Lindenwood Lions",
+"r": 1.11,
+"n": 8
+},
+{
+"team": "Fairleigh Dickinson Knights",
+"r": 1.1,
+"n": 8
 },
 {
 "team": "UNLV Rebels",
-"r": 1.03,
+"r": 1.08,
+"n": 7
+},
+{
+"team": "Dayton Flyers",
+"r": 1.07,
 "n": 7
 },
 {
 "team": "Queens University Royals",
-"r": 1.02,
+"r": 0.99,
 "n": 7
 },
 {
-"team": "Fairleigh Dickinson Knights",
-"r": 1.02,
-"n": 8
-},
-{
-"team": "UC Davis Aggies",
-"r": 1.0,
+"team": "Fairfield Stags",
+"r": 0.99,
 "n": 7
 },
 {
-"team": "Binghamton Bearcats",
-"r": 0.93,
-"n": 8
-},
-{
-"team": "Lindenwood Lions",
-"r": 0.93,
-"n": 8
+"team": "Quinnipiac Bobcats",
+"r": 0.95,
+"n": 7
 },
 {
 "team": "SIU Edwardsville Cougars",
@@ -8580,269 +9606,254 @@
 "n": 8
 },
 {
+"team": "Binghamton Bearcats",
+"r": 0.81,
+"n": 8
+},
+{
 "team": "Western Carolina Catamounts",
+"r": 0.78,
+"n": 7
+},
+{
+"team": "South Dakota Coyotes",
 "r": 0.76,
+"n": 10
+},
+{
+"team": "Drexel Dragons",
+"r": 0.7,
+"n": 6
+},
+{
+"team": "Idaho State Bengals",
+"r": 0.66,
+"n": 6
+},
+{
+"team": "Milwaukee Panthers",
+"r": 0.62,
 "n": 7
 },
 {
 "team": "Brown Bears",
-"r": 0.73,
+"r": 0.48,
 "n": 8
-},
-{
-"team": "Drexel Dragons",
-"r": 0.63,
-"n": 6
-},
-{
-"team": "Navy Midshipmen",
-"r": 0.61,
-"n": 8
-},
-{
-"team": "Charleston Southern Buccaneers",
-"r": 0.56,
-"n": 7
-},
-{
-"team": "Milwaukee Panthers",
-"r": 0.55,
-"n": 7
-},
-{
-"team": "Idaho State Bengals",
-"r": 0.55,
-"n": 6
-},
-{
-"team": "Fresno State Bulldogs",
-"r": 0.46,
-"n": 6
 },
 {
 "team": "San Francisco Dons",
-"r": 0.42,
+"r": 0.47,
 "n": 7
+},
+{
+"team": "South Alabama Jaguars",
+"r": 0.46,
+"n": 10
 },
 {
 "team": "East Texas A&M Lions",
-"r": 0.36,
+"r": 0.35,
 "n": 7
 },
 {
-"team": "Southeast Missouri State Redhawks",
+"team": "Robert Morris Colonials",
 "r": 0.35,
 "n": 7
 },
 {
 "team": "Cal Poly Mustangs",
-"r": 0.31,
+"r": 0.32,
 "n": 6
-},
-{
-"team": "Robert Morris Colonials",
-"r": 0.31,
-"n": 7
-},
-{
-"team": "Fairfield Stags",
-"r": 0.3,
-"n": 6
-},
-{
-"team": "Lehigh Mountain Hawks",
-"r": 0.26,
-"n": 7
-},
-{
-"team": "Georgia Southern Eagles",
-"r": 0.23,
-"n": 8
 },
 {
 "team": "Mercyhurst Lakers",
-"r": 0.21,
+"r": 0.29,
 "n": 9
 },
 {
-"team": "Hampton Pirates",
-"r": 0.08,
-"n": 5
-},
-{
-"team": "Troy Trojans",
-"r": 0.06,
-"n": 7
-},
-{
-"team": "South Dakota Coyotes",
-"r": 0.05,
-"n": 9
-},
-{
-"team": "Little Rock Trojans",
-"r": -0.03,
-"n": 7
-},
-{
-"team": "UNC Greensboro Spartans",
-"r": -0.12,
-"n": 8
-},
-{
-"team": "Ball State Cardinals",
-"r": -0.12,
-"n": 6
-},
-{
-"team": "Northern Colorado Bears",
-"r": -0.15,
-"n": 8
-},
-{
-"team": "North Carolina Central Eagles",
-"r": -0.17,
-"n": 7
-},
-{
-"team": "UMBC Retrievers",
-"r": -0.18,
-"n": 9
-},
-{
-"team": "Southern Utah Thunderbirds",
-"r": -0.19,
-"n": 9
-},
-{
-"team": "Northern Arizona Lumberjacks",
-"r": -0.26,
-"n": 6
-},
-{
-"team": "Indiana State Sycamores",
-"r": -0.28,
-"n": 7
-},
-{
-"team": "San Jos\u00e9 State Spartans",
-"r": -0.31,
-"n": 7
-},
-{
-"team": "Cleveland State Vikings",
-"r": -0.32,
-"n": 8
-},
-{
-"team": "Iona Gaels",
-"r": -0.33,
-"n": 8
-},
-{
-"team": "Hawai'i Rainbow Warriors",
-"r": -0.34,
-"n": 6
-},
-{
-"team": "Northwestern State Demons",
-"r": -0.39,
-"n": 7
-},
-{
-"team": "Grambling Tigers",
-"r": -0.48,
-"n": 6
-},
-{
-"team": "LSU New Orleans Privateers",
-"r": -0.49,
-"n": 6
-},
-{
-"team": "Alabama A&M Bulldogs",
-"r": -0.52,
-"n": 7
-},
-{
-"team": "Wagner Seahawks",
-"r": -0.63,
+"team": "Southeast Missouri State Redhawks",
+"r": 0.28,
 "n": 7
 },
 {
 "team": "Northeastern Huskies",
-"r": -0.66,
-"n": 7
-},
-{
-"team": "North Dakota Fighting Hawks",
-"r": -0.72,
+"r": 0.22,
 "n": 8
 },
 {
-"team": "Merrimack Warriors",
-"r": -0.74,
-"n": 5
-},
-{
-"team": "Georgia Tech Yellow Jackets",
-"r": -0.78,
-"n": 7
-},
-{
-"team": "The Citadel Bulldogs",
-"r": -0.93,
-"n": 7
-},
-{
-"team": "New Mexico State Aggies",
-"r": -0.96,
-"n": 7
-},
-{
-"team": "Utah Utes",
-"r": -0.96,
-"n": 6
-},
-{
-"team": "UC San Diego Tritons",
-"r": -0.97,
-"n": 6
-},
-{
-"team": "Oakland Golden Grizzlies",
-"r": -0.98,
+"team": "Georgia Southern Eagles",
+"r": 0.21,
 "n": 8
 },
 {
-"team": "Presbyterian Blue Hose",
-"r": -1.0,
+"team": "Troy Trojans",
+"r": 0.08,
+"n": 7
+},
+{
+"team": "UNC Greensboro Spartans",
+"r": -0.01,
+"n": 8
+},
+{
+"team": "San Jos\u00e9 State Spartans",
+"r": -0.09,
+"n": 7
+},
+{
+"team": "Ball State Cardinals",
+"r": -0.13,
 "n": 6
+},
+{
+"team": "Northern Colorado Bears",
+"r": -0.13,
+"n": 8
+},
+{
+"team": "Indiana State Sycamores",
+"r": -0.18,
+"n": 7
+},
+{
+"team": "UC Davis Aggies",
+"r": -0.18,
+"n": 8
+},
+{
+"team": "Southern Utah Thunderbirds",
+"r": -0.18,
+"n": 9
+},
+{
+"team": "North Carolina Central Eagles",
+"r": -0.18,
+"n": 7
+},
+{
+"team": "Youngstown State Penguins",
+"r": -0.22,
+"n": 8
 },
 {
 "team": "East Carolina Pirates",
-"r": -1.17,
+"r": -0.24,
+"n": 8
+},
+{
+"team": "Hofstra Pride",
+"r": -0.29,
+"n": 6
+},
+{
+"team": "Navy Midshipmen",
+"r": -0.29,
+"n": 9
+},
+{
+"team": "Northern Arizona Lumberjacks",
+"r": -0.3,
+"n": 6
+},
+{
+"team": "Hawai'i Rainbow Warriors",
+"r": -0.3,
+"n": 6
+},
+{
+"team": "Cleveland State Vikings",
+"r": -0.44,
+"n": 8
+},
+{
+"team": "LSU New Orleans Privateers",
+"r": -0.46,
+"n": 6
+},
+{
+"team": "Northwestern State Demons",
+"r": -0.49,
+"n": 7
+},
+{
+"team": "Grambling Tigers",
+"r": -0.54,
+"n": 6
+},
+{
+"team": "Alabama A&M Bulldogs",
+"r": -0.55,
+"n": 7
+},
+{
+"team": "Kansas State Wildcats",
+"r": -0.6,
+"n": 8
+},
+{
+"team": "Iona Gaels",
+"r": -0.65,
+"n": 8
+},
+{
+"team": "North Dakota Fighting Hawks",
+"r": -0.71,
+"n": 8
+},
+{
+"team": "Wagner Seahawks",
+"r": -0.72,
+"n": 7
+},
+{
+"team": "UC San Diego Tritons",
+"r": -0.76,
+"n": 6
+},
+{
+"team": "Utah Utes",
+"r": -0.8,
+"n": 6
+},
+{
+"team": "Georgia Tech Yellow Jackets",
+"r": -0.94,
+"n": 7
+},
+{
+"team": "UMBC Retrievers",
+"r": -0.95,
+"n": 10
+},
+{
+"team": "The Citadel Bulldogs",
+"r": -0.96,
+"n": 7
+},
+{
+"team": "Oakland Golden Grizzlies",
+"r": -0.99,
+"n": 9
+},
+{
+"team": "New Mexico State Aggies",
+"r": -1.03,
 "n": 7
 },
 {
 "team": "Winthrop Eagles",
-"r": -1.17,
-"n": 7
-},
-{
-"team": "Coastal Carolina Chanticleers",
-"r": -1.19,
+"r": -1.07,
 "n": 7
 },
 {
 "team": "Long Beach State Beach",
-"r": -1.23,
+"r": -1.09,
 "n": 7
 },
 {
-"team": "Southern Jaguars",
-"r": -1.24,
-"n": 7
+"team": "Presbyterian Blue Hose",
+"r": -1.13,
+"n": 6
 },
 {
 "team": "Nicholls Colonels",
@@ -8850,169 +9861,194 @@
 "n": 7
 },
 {
-"team": "Youngstown State Penguins",
-"r": -1.29,
+"team": "Stetson Hatters",
+"r": -1.26,
+"n": 7
+},
+{
+"team": "Hampton Pirates",
+"r": -1.27,
+"n": 6
+},
+{
+"team": "UNC Asheville Bulldogs",
+"r": -1.32,
+"n": 8
+},
+{
+"team": "Evansville Purple Aces",
+"r": -1.32,
+"n": 7
+},
+{
+"team": "Coastal Carolina Chanticleers",
+"r": -1.36,
 "n": 7
 },
 {
 "team": "Army Black Knights",
-"r": -1.31,
+"r": -1.37,
 "n": 8
 },
 {
-"team": "UNC Asheville Bulldogs",
-"r": -1.33,
+"team": "Lehigh Mountain Hawks",
+"r": -1.38,
 "n": 8
 },
 {
-"team": "La Salle Explorers",
-"r": -1.36,
+"team": "Morehead State Eagles",
+"r": -1.4,
 "n": 7
 },
 {
-"team": "Evansville Purple Aces",
-"r": -1.36,
-"n": 7
-},
-{
-"team": "West Florida Argonauts",
+"team": "Long Island University Sharks",
 "r": -1.4,
 "n": 8
 },
 {
-"team": "Long Island University Sharks",
-"r": -1.42,
-"n": 8
-},
-{
 "team": "Northern Kentucky Norse",
-"r": -1.47,
+"r": -1.48,
 "n": 8
 },
 {
 "team": "Incarnate Word Cardinals",
-"r": -1.48,
-"n": 7
-},
-{
-"team": "Morehead State Eagles",
 "r": -1.49,
-"n": 7
-},
-{
-"team": "Stetson Hatters",
-"r": -1.49,
-"n": 7
-},
-{
-"team": "Sacramento State Hornets",
-"r": -1.5,
-"n": 4
-},
-{
-"team": "Tulane Green Wave",
-"r": -1.51,
-"n": 7
-},
-{
-"team": "North Alabama Lions",
-"r": -1.51,
 "n": 7
 },
 {
 "team": "Prairie View A&M Panthers",
+"r": -1.55,
+"n": 7
+},
+{
+"team": "North Alabama Lions",
+"r": -1.55,
+"n": 7
+},
+{
+"team": "Tulane Green Wave",
 "r": -1.57,
 "n": 7
 },
 {
+"team": "Sacramento State Hornets",
+"r": -1.58,
+"n": 4
+},
+{
+"team": "West Florida Argonauts",
+"r": -1.6,
+"n": 8
+},
+{
+"team": "Southern Jaguars",
+"r": -1.65,
+"n": 8
+},
+{
+"team": "La Salle Explorers",
+"r": -1.65,
+"n": 8
+},
+{
 "team": "Sacred Heart Pioneers",
-"r": -1.71,
+"r": -1.68,
 "n": 6
 },
 {
 "team": "SE Louisiana Lions",
-"r": -1.89,
+"r": -1.82,
 "n": 7
 },
 {
 "team": "New Haven Chargers",
-"r": -1.91,
+"r": -1.83,
 "n": 7
 },
 {
 "team": "Bryant Bulldogs",
-"r": -1.92,
+"r": -1.89,
 "n": 8
 },
 {
-"team": "South Carolina State Bulldogs",
-"r": -1.94,
-"n": 7
-},
-{
-"team": "Le Moyne Dolphins",
-"r": -1.94,
-"n": 7
-},
-{
 "team": "West Georgia Wolves",
-"r": -2.03,
+"r": -1.91,
+"n": 7
+},
+{
+"team": "South Carolina State Bulldogs",
+"r": -1.99,
 "n": 7
 },
 {
 "team": "North Florida Ospreys",
-"r": -2.16,
+"r": -2.0,
+"n": 8
+},
+{
+"team": "Le Moyne Dolphins",
+"r": -2.23,
 "n": 8
 },
 {
 "team": "Southern Indiana Screaming Eagles",
-"r": -2.31,
+"r": -2.32,
 "n": 8
 },
 {
-"team": "Western Illinois Leathernecks",
-"r": -2.46,
-"n": 8
+"team": "Omaha Mavericks",
+"r": -2.35,
+"n": 9
 },
 {
 "team": "Loyola Maryland Greyhounds",
+"r": -2.39,
+"n": 7
+},
+{
+"team": "Western Illinois Leathernecks",
 "r": -2.47,
+"n": 8
+},
+{
+"team": "Stonehill Skyhawks",
+"r": -2.56,
 "n": 7
 },
 {
 "team": "Jackson State Tigers",
-"r": -2.53,
+"r": -2.71,
 "n": 7
-},
-{
-"team": "Stonehill Skyhawks",
-"r": -2.66,
-"n": 7
-},
-{
-"team": "Menlo Oaks",
-"r": -2.86,
-"n": 2
-},
-{
-"team": "VMI Keydets",
-"r": -2.87,
-"n": 8
-},
-{
-"team": "Niagara Purple Eagles",
-"r": -2.93,
-"n": 5
-},
-{
-"team": "Kansas City Roos",
-"r": -2.96,
-"n": 8
 },
 {
 "team": "Eastern Illinois Panthers",
-"r": -2.98,
+"r": -2.84,
 "n": 8
+},
+{
+"team": "Maine Black Bears",
+"r": -2.89,
+"n": 8
+},
+{
+"team": "VMI Keydets",
+"r": -2.91,
+"n": 8
+},
+{
+"team": "Kansas City Roos",
+"r": -2.95,
+"n": 8
+},
+{
+"team": "Menlo Oaks",
+"r": -3.0,
+"n": 2
+},
+{
+"team": "Alabama State Hornets",
+"r": -3.01,
+"n": 7
 },
 {
 "team": "Chicago State Cougars",
@@ -9020,213 +10056,213 @@
 "n": 8
 },
 {
-"team": "Alabama State Hornets",
-"r": -3.13,
-"n": 7
-},
-{
-"team": "Delaware State Hornets",
-"r": -3.18,
-"n": 7
-},
-{
 "team": "Jacksonville Dolphins",
-"r": -3.21,
-"n": 7
-},
-{
-"team": "Maine Black Bears",
-"r": -3.32,
+"r": -3.1,
 "n": 7
 },
 {
 "team": "UAlbany Great Danes",
-"r": -3.36,
+"r": -3.17,
 "n": 9
 },
 {
 "team": "Air Force Falcons",
-"r": -3.39,
+"r": -3.3,
+"n": 7
+},
+{
+"team": "Delaware State Hornets",
+"r": -3.33,
 "n": 7
 },
 {
 "team": "Texas Southern Tigers",
-"r": -3.44,
+"r": -3.46,
 "n": 7
 },
 {
-"team": "Omaha Mavericks",
-"r": -3.44,
-"n": 8
-},
-{
-"team": "Morgan State Bears",
-"r": -3.52,
-"n": 8
-},
-{
 "team": "Louisiana Ragin' Cajuns",
-"r": -3.58,
+"r": -3.55,
 "n": 6
 },
 {
 "team": "UTSA Roadrunners",
-"r": -3.63,
+"r": -3.56,
 "n": 7
 },
 {
+"team": "Morgan State Bears",
+"r": -3.65,
+"n": 8
+},
+{
 "team": "Manhattan Jaspers",
-"r": -3.85,
+"r": -3.81,
 "n": 7
 },
 {
 "team": "Maryland Eastern Shore Hawks",
-"r": -3.94,
+"r": -3.89,
 "n": 9
 },
 {
-"team": "South Carolina Upstate Spartans",
-"r": -3.98,
-"n": 8
-},
-{
-"team": "Coppin State Eagles",
-"r": -4.14,
-"n": 8
-},
-{
-"team": "Mount St. Mary's Mountaineers",
-"r": -4.31,
-"n": 6
-},
-{
 "team": "Saint Peter's Peacocks",
-"r": -4.35,
+"r": -4.21,
 "n": 7
 },
 {
+"team": "Coppin State Eagles",
+"r": -4.24,
+"n": 8
+},
+{
+"team": "South Carolina Upstate Spartans",
+"r": -4.33,
+"n": 9
+},
+{
 "team": "California Baptist Lancers",
+"r": -4.33,
+"n": 7
+},
+{
+"team": "Niagara Purple Eagles",
+"r": -4.39,
+"n": 6
+},
+{
+"team": "UL Monroe Warhawks",
 "r": -4.4,
+"n": 9
+},
+{
+"team": "Mount St. Mary's Mountaineers",
+"r": -4.46,
+"n": 6
+},
+{
+"team": "Weber State Wildcats",
+"r": -4.49,
 "n": 7
 },
 {
 "team": "Central State Marauders",
-"r": -4.48,
+"r": -4.49,
 "n": 2
 },
 {
-"team": "UL Monroe Warhawks",
-"r": -4.48,
-"n": 9
-},
-{
-"team": "Weber State Wildcats",
-"r": -4.57,
-"n": 7
-},
-{
 "team": "SUNY Old Westbury Panthers",
-"r": -5.24,
+"r": -5.22,
 "n": 2
 },
 {
 "team": "Detroit Mercy Titans",
-"r": -5.4,
+"r": -5.37,
 "n": 7
 },
 {
+"team": "Lane College Dragons",
+"r": -5.51,
+"n": 2
+},
+{
 "team": "Norfolk State Spartans",
-"r": -5.58,
+"r": -5.62,
 "n": 8
 },
 {
 "team": "Rider Broncs",
-"r": -5.88,
+"r": -5.89,
 "n": 8
 },
 {
 "team": "Gardner-Webb Runnin' Bulldogs",
-"r": -5.89,
+"r": -5.97,
 "n": 7
 },
 {
 "team": "Canisius Golden Griffins",
-"r": -6.17,
+"r": -6.08,
 "n": 8
 },
 {
 "team": "Holy Cross Crusaders",
-"r": -6.42,
+"r": -6.36,
 "n": 7
 },
 {
 "team": "NJIT Highlanders",
-"r": -6.44,
+"r": -6.41,
 "n": 9
 },
 {
-"team": "Southern New Orleans Knights",
-"r": -6.63,
-"n": 2
-},
-{
 "team": "Bucknell Bison",
-"r": -6.66,
-"n": 7
-},
-{
-"team": "Newman Jets",
-"r": -6.69,
-"n": 2
+"r": -6.5,
+"n": 8
 },
 {
 "team": "Mississippi Valley State Delta Devils",
-"r": -6.69,
+"r": -6.57,
 "n": 6
 },
 {
-"team": "Arkansas-Pine Bluff Golden Lions",
-"r": -6.99,
-"n": 7
-},
-{
-"team": "Milligan Buffaloes",
-"r": -7.11,
+"team": "Southern New Orleans Knights",
+"r": -6.62,
 "n": 2
 },
 {
+"team": "Newman Jets",
+"r": -6.67,
+"n": 2
+},
+{
+"team": "Milligan Buffaloes",
+"r": -7.07,
+"n": 2
+},
+{
+"team": "Arkansas-Pine Bluff Golden Lions",
+"r": -7.27,
+"n": 8
+},
+{
 "team": "Howard Payne Yellow Jackets",
-"r": -7.62,
+"r": -7.54,
 "n": 2
 },
 {
 "team": "Mary Baldwin Fighting Squirrels",
-"r": -7.65,
+"r": -7.68,
 "n": 2
 },
 {
 "team": "Alcorn State Braves",
-"r": -7.72,
+"r": -7.8,
 "n": 8
 },
 {
 "team": "Mayville State Comets",
-"r": -7.95,
+"r": -7.94,
+"n": 2
+},
+{
+"team": "Southern Wesleyan Warriors",
+"r": -8.14,
 "n": 2
 },
 {
 "team": "LaGrange Panthers",
-"r": -8.13,
+"r": -8.2,
 "n": 2
 },
 {
 "team": "Northwest Indian RedHawks",
-"r": -8.56,
+"r": -8.55,
 "n": 2
 },
 {
 "team": "Notre Dame (MD) Gators",
-"r": -8.61,
+"r": -8.58,
 "n": 2
 },
 {
@@ -9235,38 +10271,48 @@
 "n": 2
 },
 {
-"team": "Kentucky State Thorobreds",
-"r": -9.08,
-"n": 2
-},
-{
 "team": "Regent Regent Royals",
-"r": -9.15,
+"r": -9.12,
 "n": 2
 },
 {
 "team": "Florida A&M Rattlers",
-"r": -9.2,
+"r": -9.21,
 "n": 7
 },
 {
 "team": "Montreat Cavaliers",
-"r": -9.21,
+"r": -9.29,
+"n": 2
+},
+{
+"team": "Kentucky State Thorobreds",
+"r": -9.29,
 "n": 2
 },
 {
 "team": "New College Mighty Banyans",
-"r": -9.39,
+"r": -9.37,
 "n": 2
 },
 {
-"team": "Bob Jones Bruins",
-"r": -9.59,
+"team": "Clarke Pride",
+"r": -9.45,
 "n": 2
 },
 {
 "team": "Midway Eagles",
-"r": -9.59,
+"r": -9.58,
+"n": 3
+},
+{
+"team": "Bob Jones Bruins",
+"r": -9.6,
+"n": 2
+},
+{
+"team": "West Coast Baptist Eagles",
+"r": -9.9,
 "n": 3
 },
 {
@@ -9276,78 +10322,58 @@
 },
 {
 "team": "Grace (CA) Talons",
-"r": -10.05,
-"n": 3
-},
-{
-"team": "West Coast Baptist Eagles",
-"r": -10.05,
+"r": -10.01,
 "n": 3
 },
 {
 "team": "College of Biblical Studies Ambassadors",
-"r": -10.3,
+"r": -10.28,
 "n": 5
 },
 {
 "team": "Louisiana Christian Wildcats",
-"r": -10.31,
+"r": -10.3,
 "n": 3
 },
 {
 "team": "Vermont State Randolph Knights",
-"r": -10.39,
+"r": -10.33,
 "n": 2
 },
 {
 "team": "Champion Christian Tigers",
-"r": -10.45,
+"r": -10.42,
 "n": 2
 },
 {
 "team": "Fisk Bulldogs",
-"r": -10.48,
+"r": -10.46,
 "n": 3
 },
 {
 "team": "Calumet St. Joseph Crimson Wave",
-"r": -10.56,
+"r": -10.52,
 "n": 3
 },
 {
 "team": "Erskine Flying Fleet",
-"r": -10.74,
+"r": -10.71,
 "n": 3
 },
 {
 "team": "East West Phantoms",
-"r": -11.04,
+"r": -11.02,
 "n": 2
 },
 {
 "team": "Lincoln (CA) Oaklanders",
-"r": -11.08,
+"r": -11.03,
 "n": 5
 },
 {
 "team": "Dallas Christian Crusaders",
-"r": -11.33,
+"r": -11.29,
 "n": 3
-},
-{
-"team": "Ecclesia Royals",
-"r": -11.47,
-"n": 3
-},
-{
-"team": "Cheyney (PA) Wolves",
-"r": -12.22,
-"n": 5
-},
-{
-"team": "Bethesda Flames",
-"r": -14.22,
-"n": 7
 }
 ]
 },
