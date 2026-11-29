@@ -2440,10 +2440,10 @@
 "home +9.5"
 ],
 "locked_at": "2026-11-29T08:59:53.076310-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 93.0,
+"away_score": 62.0,
 "close_price": 0.1,
 "close_fair": 0.095,
 "clv": -0.18701,
@@ -2474,10 +2474,10 @@
 "home +9.5"
 ],
 "locked_at": "2026-11-29T08:59:53.076310-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "W",
+"pl": 1.0947,
+"home_score": 77.0,
+"away_score": 71.0,
 "close_price": 0.54,
 "close_fair": 0.535,
 "clv": 0.12068,
@@ -2508,10 +2508,10 @@
 "home +9.5"
 ],
 "locked_at": "2026-11-29T08:59:53.076310-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 72.0,
+"away_score": 78.0,
 "close_price": 0.5,
 "close_fair": 0.495,
 "clv": 0.03689,
@@ -2542,10 +2542,10 @@
 "home +9.5"
 ],
 "locked_at": "2026-11-29T08:59:53.076310-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 64.0,
+"away_score": 70.0,
 "close_price": 0.38,
 "close_fair": 0.375,
 "clv": -0.0542,
@@ -2576,10 +2576,10 @@
 "home +9.5"
 ],
 "locked_at": "2026-11-29T08:59:53.076310-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "W",
+"pl": 0.8958,
+"home_score": 82.0,
+"away_score": 72.0,
 "close_price": 0.51,
 "close_fair": 0.505,
 "clv": -0.04264,
@@ -5335,7 +5335,7 @@
 }
 },
 "401922213": {
-"t": "2026-11-29T16:02:20.263338-05:00",
+"t": "2026-11-29T16:48:05.182445-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -5345,10 +5345,10 @@
 0.61
 ],
 "away": [
-0.59,
 0.6,
-0.4,
-0.41
+0.61,
+0.39,
+0.4
 ]
 },
 "spreads": [],
@@ -5360,13 +5360,13 @@
 -135.0
 ],
 "cur": [
-130.0,
--155.0
+140.0,
+-166.0
 ]
 }
 },
 "401869542": {
-"t": "2026-11-29T16:02:20.263338-05:00",
+"t": "2026-11-29T16:48:05.182445-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -5397,7 +5397,7 @@
 }
 },
 "401869545": {
-"t": "2026-11-29T16:02:20.263338-05:00",
+"t": "2026-11-29T16:48:05.182445-05:00",
 "k": {
 "h2h": {
 "home": [
