@@ -2612,10 +2612,10 @@
 "Vermont B2B"
 ],
 "locked_at": "2026-11-29T08:59:53.076310-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "W",
+"pl": 0.8606,
+"home_score": 82.0,
+"away_score": 64.0,
 "close_price": 0.53,
 "close_fair": 0.5275,
 "clv": -0.01855,
@@ -2786,10 +2786,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.4,
+"close_fair": 0.395,
+"clv": -0.13614,
+"close_mins": 12
 },
 "401869542|h2h": {
 "id": "401869542|h2h",
@@ -5366,13 +5366,13 @@
 }
 },
 "401869542": {
-"t": "2026-11-29T16:48:05.182445-05:00",
+"t": "2026-11-29T17:30:49.546051-05:00",
 "k": {
 "h2h": {
 "away": [
 0.13,
-0.15,
-0.85,
+0.14,
+0.86,
 0.87
 ],
 "home": [
@@ -5397,7 +5397,7 @@
 }
 },
 "401869545": {
-"t": "2026-11-29T16:48:05.182445-05:00",
+"t": "2026-11-29T17:30:49.546051-05:00",
 "k": {
 "h2h": {
 "home": [
