@@ -851,10 +851,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.29,
+"close_fair": 0.285,
+"clv": -0.03098,
+"close_mins": 20
 },
 "401909320|h2h": {
 "id": "401909320|h2h",
