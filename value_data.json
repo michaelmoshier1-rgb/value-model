@@ -3643,10 +3643,10 @@
 "home +9.2"
 ],
 "locked_at": "2026-12-03T08:02:31.321781-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 72.0,
+"away_score": 77.0,
 "close_price": 0.43,
 "close_fair": 0.425,
 "clv": -0.14568,
@@ -3678,10 +3678,10 @@
 "travel +0.4"
 ],
 "locked_at": "2026-12-03T08:02:31.321781-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "W",
+"pl": 0.9705,
+"home_score": 84.0,
+"away_score": 69.0,
 "close_price": 0.46,
 "close_fair": 0.455,
 "clv": -0.10344,
@@ -3712,10 +3712,10 @@
 "home +9.2"
 ],
 "locked_at": "2026-12-03T08:02:31.321781-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 67.0,
+"away_score": 86.0,
 "close_price": 0.39,
 "close_fair": 0.385,
 "clv": -0.00341,
@@ -3746,10 +3746,10 @@
 "home +9.2"
 ],
 "locked_at": "2026-12-03T08:02:31.321781-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 62.0,
+"away_score": 80.0,
 "close_price": 0.51,
 "close_fair": 0.505,
 "clv": -0.09399,
@@ -3784,10 +3784,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.13,
+"close_fair": 0.125,
+"clv": -0.01878,
+"close_mins": 12
 }
 },
 "closes": {
@@ -6297,7 +6297,7 @@
 }
 },
 "401869542": {
-"t": "2026-12-03T22:17:57.338162-05:00",
+"t": "2026-12-03T23:40:11.251801-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -6328,7 +6328,7 @@
 }
 },
 "401869545": {
-"t": "2026-12-03T22:17:57.338162-05:00",
+"t": "2026-12-03T23:40:11.251801-05:00",
 "k": {
 "h2h": {
 "home": [
