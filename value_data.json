@@ -2816,10 +2816,10 @@
 "home +4.5"
 ],
 "locked_at": "2026-11-29T09:46:11.127590-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 28.0,
+"away_score": 17.0,
 "close_price": 0.13,
 "close_fair": 0.13,
 "clv": -0.12415,
@@ -4018,10 +4018,10 @@
 "rating +3.5 (home)"
 ],
 "locked_at": "2026-12-04T08:57:04.775336-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 70.0,
+"away_score": 59.0,
 "close_price": 0.28,
 "close_fair": 0.275,
 "clv": -0.031,
@@ -6601,7 +6601,7 @@
 }
 },
 "401869545": {
-"t": "2026-12-04T22:44:42.651146-05:00",
+"t": "2026-12-04T23:42:13.124528-05:00",
 "k": {
 "h2h": {
 "home": [
