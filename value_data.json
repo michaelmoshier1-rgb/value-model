@@ -2820,10 +2820,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.13,
+"close_fair": 0.13,
+"clv": -0.12415,
+"close_mins": 52
 },
 "401869545|h2h": {
 "id": "401869545|h2h",
@@ -3814,10 +3814,10 @@
 "Grambling B2B"
 ],
 "locked_at": "2026-12-04T08:57:04.775336-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 64.0,
+"away_score": 56.0,
 "close_price": 0.25,
 "close_fair": 0.245,
 "clv": -0.19517,
@@ -3848,10 +3848,10 @@
 "home +9.1"
 ],
 "locked_at": "2026-12-04T08:57:04.775336-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 64.0,
+"away_score": 67.0,
 "close_price": 0.57,
 "close_fair": 0.565,
 "clv": -0.03774,
@@ -4022,10 +4022,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.28,
+"close_fair": 0.275,
+"clv": -0.031,
+"close_mins": 82
 },
 "401917557|h2h": {
 "id": "401917557|h2h",
@@ -6601,7 +6601,7 @@
 }
 },
 "401869545": {
-"t": "2026-12-04T19:07:38.243066-05:00",
+"t": "2026-12-04T20:43:13.407882-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -7686,20 +7686,20 @@
 }
 },
 "401917557": {
-"t": "2026-12-04T19:07:38.243066-05:00",
+"t": "2026-12-04T20:43:13.407882-05:00",
 "k": {
 "h2h": {
 "home": [
-0.58,
 0.59,
-0.41,
-0.42
+0.6,
+0.4,
+0.41
 ],
 "away": [
+0.4,
 0.41,
-0.42,
-0.58,
-0.59
+0.59,
+0.6
 ]
 },
 "spreads": [],
