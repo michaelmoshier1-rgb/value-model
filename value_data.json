@@ -2849,10 +2849,10 @@
 "rating +7.2 (home)"
 ],
 "locked_at": "2026-11-29T09:46:11.127590-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 34.0,
+"away_score": 17.0,
 "close_price": 0.26,
 "close_fair": 0.255,
 "clv": -0.03088,
@@ -5006,10 +5006,10 @@
 "home +9.1"
 ],
 "locked_at": "2026-12-05T08:53:12.566538-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 84.0,
+"away_score": 90.0,
 "close_price": 0.48,
 "close_fair": 0.475,
 "clv": -0.04517,
@@ -5040,10 +5040,10 @@
 "home +9.1"
 ],
 "locked_at": "2026-12-05T08:53:12.566538-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 75.0,
+"away_score": 84.0,
 "close_price": 0.45,
 "close_fair": 0.445,
 "clv": -0.06785,
@@ -5180,10 +5180,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.55,
+"close_fair": 0.55,
+"clv": -0.0472,
+"close_mins": 2
 },
 "401912234|h2h": {
 "id": "401912234|h2h",
@@ -5214,10 +5214,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.57,
+"close_fair": 0.57,
+"clv": -0.04531,
+"close_mins": 2
 },
 "401911383|h2h": {
 "id": "401911383|h2h",
@@ -5248,10 +5248,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.47,
+"close_fair": 0.465,
+"clv": -0.04603,
+"close_mins": 2
 },
 "401909547|h2h": {
 "id": "401909547|h2h",
@@ -10095,7 +10095,7 @@
 }
 },
 "401909547": {
-"t": "2026-12-05T18:57:49.387808-05:00",
+"t": "2026-12-05T19:57:53.458967-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -10126,7 +10126,7 @@
 }
 },
 "401913425": {
-"t": "2026-12-05T18:57:49.387808-05:00",
+"t": "2026-12-05T19:57:53.458967-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -10157,7 +10157,7 @@
 }
 },
 "401911474": {
-"t": "2026-12-05T18:57:49.387808-05:00",
+"t": "2026-12-05T19:57:53.458967-05:00",
 "k": {
 "h2h": {
 "home": [
