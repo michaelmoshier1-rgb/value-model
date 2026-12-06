@@ -5381,10 +5381,10 @@
 "Tari Eason Day-To-Day -0.3"
 ],
 "locked_at": "2026-12-06T08:49:39.104550-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 121.0,
+"away_score": 110.0,
 "close_price": 0.22,
 "close_fair": 0.22,
 "clv": -0.00728,
@@ -5483,10 +5483,10 @@
 "rating +0.4 (home)"
 ],
 "locked_at": "2026-12-06T08:49:39.104550-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "W",
+"pl": 1.6587,
+"home_score": 76.0,
+"away_score": 65.0,
 "close_price": 0.35,
 "close_fair": 0.355,
 "clv": -0.05617,
@@ -10612,7 +10612,7 @@
 }
 },
 "401906855": {
-"t": "2026-12-06T17:43:06.018171-05:00",
+"t": "2026-12-06T18:27:14.675420-05:00",
 "k": {
 "h2h": {
 "home": [
