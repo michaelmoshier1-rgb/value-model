@@ -5517,10 +5517,10 @@
 "home +8.7"
 ],
 "locked_at": "2026-12-06T08:49:39.104550-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 55.0,
+"away_score": 74.0,
 "close_price": 0.56,
 "close_fair": 0.56,
 "clv": -0.02988,
@@ -5551,10 +5551,10 @@
 "home +8.7"
 ],
 "locked_at": "2026-12-06T08:49:39.104550-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 62.0,
+"away_score": 49.0,
 "close_price": 0.16,
 "close_fair": 0.16,
 "clv": -0.05553,
@@ -5588,10 +5588,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.35,
+"close_fair": 0.345,
+"clv": -0.0301,
+"close_mins": 33
 }
 },
 "closes": {
