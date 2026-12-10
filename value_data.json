@@ -6064,10 +6064,10 @@
 "Denver B2B"
 ],
 "locked_at": "2026-12-09T08:57:45.700175-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 64.0,
+"away_score": 77.0,
 "close_price": 0.25,
 "close_fair": 0.245,
 "clv": -0.1041,
@@ -6103,10 +6103,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.16,
+"close_fair": 0.16,
+"clv": -0.1105,
+"close_mins": 7
 },
 "401926790|h2h": {
 "id": "401926790|h2h",
@@ -6137,10 +6137,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.48,
+"close_fair": 0.48,
+"clv": -0.03512,
+"close_mins": 37
 },
 "401920872|h2h": {
 "id": "401920872|h2h",
@@ -6171,10 +6171,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.5,
+"close_fair": 0.495,
+"clv": -0.15696,
+"close_mins": 37
 },
 "401911266|h2h": {
 "id": "401911266|h2h",
@@ -6205,10 +6205,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.44,
+"close_fair": 0.44,
+"clv": -0.03772,
+"close_mins": 37
 },
 "401911047|h2h": {
 "id": "401911047|h2h",
@@ -6239,10 +6239,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.38,
+"close_fair": 0.375,
+"clv": -0.02929,
+"close_mins": 37
 },
 "401926736|h2h": {
 "id": "401926736|h2h",
@@ -6273,10 +6273,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.35,
+"close_fair": 0.345,
+"clv": -0.10695,
+"close_mins": 67
 },
 "401920745|h2h": {
 "id": "401920745|h2h",
@@ -6307,10 +6307,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.14,
+"close_fair": 0.135,
+"clv": -0.09047,
+"close_mins": 67
 },
 "401921886|h2h": {
 "id": "401921886|h2h",
@@ -11709,7 +11709,7 @@
 }
 },
 "401873119": {
-"t": "2026-12-09T18:22:44.632203-05:00",
+"t": "2026-12-09T19:36:40.235496-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -11719,10 +11719,10 @@
 0.43
 ],
 "home": [
-0.41,
 0.42,
-0.58,
-0.59
+0.43,
+0.57,
+0.58
 ]
 },
 "spreads": [],
@@ -11740,7 +11740,7 @@
 }
 },
 "401873117": {
-"t": "2026-12-09T18:22:44.632203-05:00",
+"t": "2026-12-09T19:36:40.235496-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -11765,13 +11765,13 @@
 280.0
 ],
 "cur": [
--543.0,
-411.0
+-541.0,
+410.0
 ]
 }
 },
 "401873114": {
-"t": "2026-12-09T18:22:44.632203-05:00",
+"t": "2026-12-09T19:36:40.235496-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -11802,7 +11802,7 @@
 }
 },
 "401873116": {
-"t": "2026-12-09T18:22:44.632203-05:00",
+"t": "2026-12-09T19:36:40.235496-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -12081,20 +12081,20 @@
 }
 },
 "401921886": {
-"t": "2026-12-09T18:22:44.632203-05:00",
+"t": "2026-12-09T19:36:40.235496-05:00",
 "k": {
 "h2h": {
 "away": [
-0.62,
 0.63,
-0.37,
-0.38
+0.64,
+0.36,
+0.37
 ],
 "home": [
+0.37,
 0.38,
-0.39,
-0.61,
-0.62
+0.62,
+0.63
 ]
 },
 "spreads": [],
@@ -12106,13 +12106,13 @@
 -175.0
 ],
 "cur": [
-141.0,
--172.0
+148.0,
+-180.0
 ]
 }
 },
 "401920300": {
-"t": "2026-12-09T18:22:44.632203-05:00",
+"t": "2026-12-09T19:36:40.235496-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -12137,8 +12137,8 @@
 114.0
 ],
 "cur": [
--130.0,
-108.0
+-138.0,
+114.0
 ]
 }
 }
