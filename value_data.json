@@ -6099,10 +6099,10 @@
 "Kansas City B2B"
 ],
 "locked_at": "2026-12-09T08:57:45.700175-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 82.0,
+"away_score": 69.0,
 "close_price": 0.16,
 "close_fair": 0.16,
 "clv": -0.1105,
@@ -6133,10 +6133,10 @@
 "home +8.7"
 ],
 "locked_at": "2026-12-09T08:57:45.700175-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 73.0,
+"away_score": 75.0,
 "close_price": 0.48,
 "close_fair": 0.48,
 "clv": -0.03512,
@@ -6167,10 +6167,10 @@
 "home +8.7"
 ],
 "locked_at": "2026-12-09T08:57:45.700175-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 60.0,
+"away_score": 63.0,
 "close_price": 0.5,
 "close_fair": 0.495,
 "clv": -0.15696,
@@ -6201,10 +6201,10 @@
 "home +8.7"
 ],
 "locked_at": "2026-12-09T08:57:45.700175-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "W",
+"pl": 1.187,
+"home_score": 92.0,
+"away_score": 90.0,
 "close_price": 0.44,
 "close_fair": 0.44,
 "clv": -0.03772,
@@ -6235,10 +6235,10 @@
 "home +8.7"
 ],
 "locked_at": "2026-12-09T08:57:45.700175-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 71.0,
+"away_score": 86.0,
 "close_price": 0.38,
 "close_fair": 0.375,
 "clv": -0.02929,
@@ -6341,10 +6341,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.37,
+"close_fair": 0.37,
+"clv": -0.04224,
+"close_mins": 53
 },
 "401920300|h2h": {
 "id": "401920300|h2h",
@@ -6375,10 +6375,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.56,
+"close_fair": 0.555,
+"clv": -0.05477,
+"close_mins": 83
 }
 },
 "closes": {
@@ -11709,7 +11709,7 @@
 }
 },
 "401873119": {
-"t": "2026-12-09T19:36:40.235496-05:00",
+"t": "2026-12-09T21:35:33.992997-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -11740,7 +11740,7 @@
 }
 },
 "401873117": {
-"t": "2026-12-09T19:36:40.235496-05:00",
+"t": "2026-12-09T21:35:33.992997-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -11771,7 +11771,7 @@
 }
 },
 "401873114": {
-"t": "2026-12-09T19:36:40.235496-05:00",
+"t": "2026-12-09T21:35:33.992997-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -11796,13 +11796,13 @@
 200.0
 ],
 "cur": [
--139.0,
-118.0
+-138.0,
+117.0
 ]
 }
 },
 "401873116": {
-"t": "2026-12-09T19:36:40.235496-05:00",
+"t": "2026-12-09T21:35:33.992997-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -11812,10 +11812,10 @@
 0.56
 ],
 "home": [
-0.55,
 0.56,
-0.44,
-0.45
+0.57,
+0.43,
+0.44
 ]
 },
 "spreads": [],
