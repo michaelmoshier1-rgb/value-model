@@ -5924,10 +5924,10 @@
 "home +0.9"
 ],
 "locked_at": "2026-12-08T09:58:45.310187-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 30.0,
+"away_score": 20.0,
 "close_price": 0.55,
 "close_fair": 0.545,
 "clv": -0.10204,
@@ -5958,10 +5958,10 @@
 "home +0.9"
 ],
 "locked_at": "2026-12-08T09:58:45.310187-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "W",
+"pl": 0.2184,
+"home_score": 31.0,
+"away_score": 24.0,
 "close_price": 0.81,
 "close_fair": 0.81,
 "clv": -0.01313,
@@ -6030,10 +6030,10 @@
 "Lamar Jackson Injured Reserve -2.3"
 ],
 "locked_at": "2026-12-08T09:58:45.310187-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "W",
+"pl": 1.1398,
+"home_score": 32.0,
+"away_score": 33.0,
 "close_price": 0.45,
 "close_fair": 0.445,
 "clv": -0.04777,
@@ -13581,7 +13581,7 @@
 }
 },
 "401874404": {
-"t": "2026-12-13T15:51:32.702638-05:00",
+"t": "2026-12-13T16:58:22.807387-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -13612,13 +13612,13 @@
 }
 },
 "401874405": {
-"t": "2026-12-13T15:51:32.702638-05:00",
+"t": "2026-12-13T16:58:22.807387-05:00",
 "k": {
 "h2h": {
 "home": [
 0.43,
-0.44,
-0.56,
+0.45,
+0.55,
 0.57
 ],
 "away": [
