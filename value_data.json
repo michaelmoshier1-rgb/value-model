@@ -7477,10 +7477,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.4,
+"close_fair": 0.395,
+"clv": -0.09622,
+"close_mins": 24
 },
 "401920375|h2h": {
 "id": "401920375|h2h",
@@ -7512,10 +7512,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.71,
+"close_fair": 0.71,
+"clv": 0.00713,
+"close_mins": 24
 }
 },
 "closes": {
@@ -13931,7 +13931,7 @@
 }
 },
 "401874404": {
-"t": "2026-12-15T19:36:09.447883-05:00",
+"t": "2026-12-15T20:48:23.501717-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -13962,7 +13962,7 @@
 }
 },
 "401874405": {
-"t": "2026-12-15T19:36:09.447883-05:00",
+"t": "2026-12-15T20:48:23.501717-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -13973,8 +13973,8 @@
 ],
 "away": [
 0.53,
-0.54,
-0.46,
+0.55,
+0.45,
 0.47
 ]
 },
