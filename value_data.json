@@ -7544,10 +7544,10 @@
 "Jaime Jaquez Jr. Out -1.4"
 ],
 "locked_at": "2026-12-16T08:30:07.027458-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 122.0,
+"away_score": 111.0,
 "close_price": 0.11,
 "close_fair": 0.11,
 "clv": -0.13652,
@@ -14236,7 +14236,7 @@
 }
 },
 "401874405": {
-"t": "2026-12-16T22:35:25.725518-05:00",
+"t": "2026-12-16T23:27:04.287456-05:00",
 "k": {
 "h2h": {
 "home": [
