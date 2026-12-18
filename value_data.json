@@ -7820,10 +7820,10 @@
 "P.J. Washington Out -0.9"
 ],
 "locked_at": "2026-12-17T08:07:31.743850-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 111.0,
+"away_score": 108.0,
 "close_price": 0.27,
 "close_fair": 0.27,
 "clv": -0.08198,
@@ -7855,10 +7855,10 @@
 "travel +0.7"
 ],
 "locked_at": "2026-12-17T08:07:31.743850-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 71.0,
+"away_score": 81.0,
 "close_price": 0.59,
 "close_fair": 0.585,
 "clv": 0.04954,
@@ -14343,7 +14343,7 @@
 }
 },
 "401874405": {
-"t": "2026-12-17T21:26:58.891989-05:00",
+"t": "2026-12-17T22:15:45.721779-05:00",
 "k": {
 "h2h": {
 "home": [
