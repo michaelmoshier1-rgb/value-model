@@ -7893,10 +7893,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.52,
+"close_fair": 0.515,
+"clv": -0.05925,
+"close_mins": 13
 }
 },
 "closes": {
@@ -14343,7 +14343,7 @@
 }
 },
 "401874405": {
-"t": "2026-12-17T19:47:20.281928-05:00",
+"t": "2026-12-17T20:41:13.239188-05:00",
 "k": {
 "h2h": {
 "home": [
