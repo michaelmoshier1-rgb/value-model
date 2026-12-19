@@ -8506,10 +8506,10 @@
 "home +8.8"
 ],
 "locked_at": "2026-12-19T08:24:47.327968-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 68.0,
+"away_score": 84.0,
 "close_price": 0.31,
 "close_fair": 0.31,
 "clv": -0.1285,
@@ -8540,10 +8540,10 @@
 "home +8.8"
 ],
 "locked_at": "2026-12-19T08:24:47.327968-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "W",
+"pl": 1.3423,
+"home_score": 75.0,
+"away_score": 69.0,
 "close_price": 0.41,
 "close_fair": 0.405,
 "clv": -0.05137,
@@ -8816,10 +8816,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.31,
+"close_fair": 0.305,
+"clv": 0.07471,
+"close_mins": 20
 },
 "401918964|h2h": {
 "id": "401918964|h2h",
@@ -16885,7 +16885,7 @@
 }
 },
 "401918964": {
-"t": "2026-12-19T18:10:28.826668-05:00",
+"t": "2026-12-19T18:41:17.963671-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -16916,7 +16916,7 @@
 }
 },
 "401921761": {
-"t": "2026-12-19T18:10:28.826668-05:00",
+"t": "2026-12-19T18:41:17.963671-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -16947,7 +16947,7 @@
 }
 },
 "401918081": {
-"t": "2026-12-19T18:10:28.826668-05:00",
+"t": "2026-12-19T18:41:17.963671-05:00",
 "k": {
 "h2h": {
 "away": [
