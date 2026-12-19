@@ -7994,10 +7994,10 @@
 "home +8.8"
 ],
 "locked_at": "2026-12-18T08:08:31.207027-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 82.0,
+"away_score": 91.0,
 "close_price": 0.62,
 "close_fair": 0.62,
 "clv": 0.15355,
@@ -8134,10 +8134,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.43,
+"close_fair": 0.425,
+"clv": 0.01967,
+"close_mins": 45
 }
 },
 "closes": {
