@@ -8173,10 +8173,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.4,
+"close_fair": 0.395,
+"clv": -0.00376,
+"close_mins": 16
 },
 "401920068|h2h": {
 "id": "401920068|h2h",
@@ -8439,10 +8439,10 @@
 "rating -0.6 (home)"
 ],
 "locked_at": "2026-12-19T08:24:47.327968-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "W",
+"pl": 1.983,
+"home_score": 56.0,
+"away_score": 66.0,
 "close_price": 0.31,
 "close_fair": 0.305,
 "clv": -0.09018,
@@ -8472,10 +8472,10 @@
 "rating -4.3 (home)"
 ],
 "locked_at": "2026-12-19T08:24:47.327968-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 68.0,
+"away_score": 73.0,
 "close_price": 0.29,
 "close_fair": 0.285,
 "clv": 0.00424,
@@ -8714,10 +8714,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.55,
+"close_fair": 0.545,
+"clv": -0.03935,
+"close_mins": 16
 },
 "401911956|h2h": {
 "id": "401911956|h2h",
@@ -8782,10 +8782,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.51,
+"close_fair": 0.51,
+"clv": 0.00494,
+"close_mins": 16
 },
 "401909747|h2h": {
 "id": "401909747|h2h",
@@ -16854,20 +16854,20 @@
 }
 },
 "401909747": {
-"t": "2026-12-19T17:43:59.838887-05:00",
+"t": "2026-12-19T18:10:28.826668-05:00",
 "k": {
 "h2h": {
 "away": [
-0.27,
-0.28,
-0.72,
-0.73
+0.3,
+0.31,
+0.69,
+0.7
 ],
 "home": [
-0.72,
-0.73,
-0.27,
-0.28
+0.69,
+0.7,
+0.3,
+0.31
 ]
 },
 "spreads": [],
@@ -16879,13 +16879,13 @@
 321.0
 ],
 "cur": [
--305.0,
-245.0
+-277.0,
+224.0
 ]
 }
 },
 "401918964": {
-"t": "2026-12-19T17:43:59.838887-05:00",
+"t": "2026-12-19T18:10:28.826668-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -16916,7 +16916,7 @@
 }
 },
 "401921761": {
-"t": "2026-12-19T17:43:59.838887-05:00",
+"t": "2026-12-19T18:10:28.826668-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -16947,7 +16947,7 @@
 }
 },
 "401918081": {
-"t": "2026-12-19T17:43:59.838887-05:00",
+"t": "2026-12-19T18:10:28.826668-05:00",
 "k": {
 "h2h": {
 "away": [
