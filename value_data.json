@@ -8169,10 +8169,10 @@
 "Damian Lillard Out -2.0"
 ],
 "locked_at": "2026-12-19T08:24:47.327968-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 108.0,
+"away_score": 119.0,
 "close_price": 0.4,
 "close_fair": 0.395,
 "clv": -0.00376,
@@ -8710,10 +8710,10 @@
 "home +8.8"
 ],
 "locked_at": "2026-12-19T08:24:47.327968-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 79.0,
+"away_score": 96.0,
 "close_price": 0.55,
 "close_fair": 0.545,
 "clv": -0.03935,
@@ -8778,10 +8778,10 @@
 "home +8.8"
 ],
 "locked_at": "2026-12-19T08:24:47.327968-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "W",
+"pl": 0.9705,
+"home_score": 85.0,
+"away_score": 81.0,
 "close_price": 0.51,
 "close_fair": 0.51,
 "clv": 0.00494,
@@ -16947,7 +16947,7 @@
 }
 },
 "401918081": {
-"t": "2026-12-19T20:12:09.195758-05:00",
+"t": "2026-12-19T20:55:00.412094-05:00",
 "k": {
 "h2h": {
 "away": [
