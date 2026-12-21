@@ -9299,10 +9299,10 @@
 "rating -3.7 (home)"
 ],
 "locked_at": "2026-12-20T08:32:21.997607-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 86.0,
+"away_score": 89.0,
 "close_price": 0.27,
 "close_fair": 0.27,
 "clv": 0.06817,
@@ -17807,7 +17807,7 @@
 }
 },
 "401874414": {
-"t": "2026-12-20T22:50:54.252439-05:00",
+"t": "2026-12-20T23:54:58.514729-05:00",
 "k": {
 "h2h": {
 "home": [
