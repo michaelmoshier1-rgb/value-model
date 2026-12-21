@@ -9061,10 +9061,10 @@
 "Quenton Jackson Out -0.8"
 ],
 "locked_at": "2026-12-20T08:32:21.997607-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 124.0,
+"away_score": 132.0,
 "close_price": 0.36,
 "close_fair": 0.3575,
 "clv": -0.12087,
@@ -9334,10 +9334,10 @@
 "travel +0.7"
 ],
 "locked_at": "2026-12-20T08:32:21.997607-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
+"result": "L",
+"pl": -1.0,
+"home_score": 70.0,
+"away_score": 72.0,
 "close_price": 0.54,
 "close_fair": 0.535,
 "clv": 0.01423,
@@ -17807,14 +17807,14 @@
 }
 },
 "401874414": {
-"t": "2026-12-20T23:54:58.514729-05:00",
+"t": "2026-12-21T00:55:11.129627-05:00",
 "k": {
 "h2h": {
 "home": [
-0.39,
+0.4,
 0.41,
 0.59,
-0.61
+0.6
 ],
 "away": [
 0.59,
