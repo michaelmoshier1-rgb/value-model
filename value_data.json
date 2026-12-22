@@ -10412,6 +10412,41 @@
 "close_fair": null,
 "clv": null,
 "close_mins": null
+},
+"401873146|h2h": {
+"id": "401873146|h2h",
+"sport": "nfl",
+"event_id": "401873146",
+"commence": "2026-12-27T13:00:00-05:00",
+"mkt": "h2h",
+"side": "home",
+"home": "Falcons",
+"away": "Buccaneers",
+"game": "Buccaneers @ Falcons",
+"label": "Falcons",
+"book": "kalshi",
+"price": 0.4,
+"american": null,
+"d_eff": 2.39923,
+"fair": 0.4755,
+"model": 0.4917,
+"edge": 0.1408,
+"max_price": 0.4443,
+"units": 1.0,
+"why": [
+"rating +0.1 (home)",
+"home +1.0",
+"Michael Penix Jr. Injured Reserve -1.5"
+],
+"locked_at": "2026-12-22T09:25:32.201177-05:00",
+"result": null,
+"pl": null,
+"home_score": null,
+"away_score": null,
+"close_price": null,
+"close_fair": null,
+"clv": null,
+"close_mins": null
 }
 },
 "closes": {
@@ -18842,7 +18877,7 @@
 }
 },
 "401874414": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -19338,7 +19373,7 @@
 }
 },
 "401919013": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -19369,7 +19404,7 @@
 }
 },
 "401923314": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -19379,10 +19414,10 @@
 0.62
 ],
 "away": [
-0.61,
 0.62,
-0.38,
-0.39
+0.63,
+0.37,
+0.38
 ]
 },
 "spreads": [],
@@ -19394,13 +19429,13 @@
 -177.0
 ],
 "cur": [
-146.0,
--177.0
+152.0,
+-184.0
 ]
 }
 },
 "401921040": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -19425,13 +19460,13 @@
 730.0
 ],
 "cur": [
--950.0,
-670.0
+-990.0,
+700.0
 ]
 }
 },
 "401917584": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -19462,7 +19497,7 @@
 }
 },
 "401917587": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -19487,13 +19522,13 @@
 106.0
 ],
 "cur": [
--120.0,
-100.0
+-125.0,
+104.0
 ]
 }
 },
 "401917588": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -19524,20 +19559,20 @@
 }
 },
 "401911833": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "home": [
+0.48,
+0.49,
+0.51,
+0.52
+],
+"away": [
 0.5,
 0.51,
 0.49,
 0.5
-],
-"away": [
-0.48,
-0.5,
-0.5,
-0.52
 ]
 },
 "spreads": [],
@@ -19555,20 +19590,20 @@
 }
 },
 "401920575": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "home": [
+0.53,
 0.54,
-0.55,
-0.45,
-0.46
+0.46,
+0.47
 ],
 "away": [
-0.45,
-0.46,
-0.54,
-0.55
+0.47,
+0.48,
+0.52,
+0.53
 ]
 },
 "spreads": [],
@@ -19580,26 +19615,26 @@
 111.0
 ],
 "cur": [
--121.0,
-100.0
+-117.0,
+-103.0
 ]
 }
 },
 "401928355": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "away": [
+0.67,
 0.68,
-0.69,
-0.31,
-0.32
+0.32,
+0.33
 ],
 "home": [
-0.31,
 0.32,
-0.68,
-0.69
+0.33,
+0.67,
+0.68
 ]
 },
 "spreads": [],
@@ -19611,13 +19646,13 @@
 -307.0
 ],
 "cur": [
-209.0,
--258.0
+191.0,
+-234.0
 ]
 }
 },
 "401924740": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -19648,7 +19683,7 @@
 }
 },
 "401921147": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -19658,10 +19693,10 @@
 0.52
 ],
 "away": [
-0.5,
 0.51,
-0.49,
-0.5
+0.52,
+0.48,
+0.49
 ]
 },
 "spreads": [],
@@ -19679,20 +19714,20 @@
 }
 },
 "401920314": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "away": [
+0.18,
 0.19,
-0.2,
-0.8,
-0.81
+0.81,
+0.82
 ],
 "home": [
-0.8,
 0.81,
-0.19,
-0.2
+0.82,
+0.18,
+0.19
 ]
 },
 "spreads": [],
@@ -19710,20 +19745,20 @@
 }
 },
 "401919000": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "away": [
-0.55,
-0.56,
-0.44,
-0.45
+0.57,
+0.58,
+0.42,
+0.43
 ],
 "home": [
+0.43,
 0.44,
-0.45,
-0.55,
-0.56
+0.56,
+0.57
 ]
 },
 "spreads": [],
@@ -19735,13 +19770,13 @@
 -133.0
 ],
 "cur": [
-111.0,
--133.0
+117.0,
+-141.0
 ]
 }
 },
 "401920725": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -19751,10 +19786,10 @@
 0.36
 ],
 "home": [
-0.33,
 0.34,
-0.66,
-0.67
+0.35,
+0.65,
+0.66
 ]
 },
 "spreads": [],
@@ -19772,7 +19807,7 @@
 }
 },
 "401920127": {
-"t": "2026-12-22T08:33:54.312705-05:00",
+"t": "2026-12-22T09:25:32.201177-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -19797,8 +19832,39 @@
 487.0
 ],
 "cur": [
--650.0,
-487.0
+-680.0,
+505.0
+]
+}
+},
+"401873146": {
+"t": "2026-12-22T09:25:32.201177-05:00",
+"k": {
+"h2h": {
+"away": [
+0.6,
+0.61,
+0.39,
+0.4
+],
+"home": [
+0.4,
+0.41,
+0.59,
+0.6
+]
+},
+"spreads": [],
+"totals": []
+},
+"dk": {
+"open": [
+105.0,
+-125.0
+],
+"cur": [
+134.0,
+-159.0
 ]
 }
 }
@@ -19806,7 +19872,7 @@
 "locks": {
 "nba": "2026-12-22T08:00:00-05:00",
 "cbb": "2026-12-22T08:00:00-05:00",
-"nfl": "2026-12-08T09:00:00-05:00",
+"nfl": "2026-12-22T09:00:00-05:00",
 "cfb": "2026-12-20T09:00:00-05:00"
 },
 "catchup": {
@@ -21737,368 +21803,387 @@
 ]
 },
 "nfl": {
-"at": "2026-12-08T09:58:45.310187-05:00",
+"at": "2026-12-22T09:25:32.201177-05:00",
 "rows": [
 {
 "sport": "nfl",
-"id": "401873109",
-"game": "Vikings @ Patriots",
-"commence": "2026-12-10T20:15:00-05:00",
-"home": "Patriots",
-"away": "Vikings",
-"margin": 1.49,
-"model_home": 0.5439,
-"mkt_home": 0.3245,
-"p_home": 0.4781,
+"id": "401873140",
+"game": "Texans @ Eagles",
+"commence": "2026-12-24T20:15:00-05:00",
+"home": "Eagles",
+"away": "Texans",
+"margin": -6.03,
+"model_home": 0.3275,
+"mkt_home": 0.249,
+"p_home": 0.3118,
 "why": [
-"rating +0.3 (home)",
-"home +0.9",
-"Patriots short week",
-"Vikings short week"
+"rating -6.2 (home)",
+"home +1.0",
+"Eagles short week",
+"Texans short week",
+"wind 12 mph, rain 4.0 mm/h"
 ],
 "best": {
-"team": "Patriots",
-"price": 0.32,
-"edge": 0.4261,
-"p": 0.4781
+"team": "Eagles",
+"price": 0.25,
+"edge": 0.1849,
+"p": 0.3118
 },
 "status": "edge too big - likely missing info"
 },
 {
 "sport": "nfl",
-"id": "401873119",
-"game": "Chiefs @ Bengals",
-"commence": "2026-12-13T13:00:00-05:00",
-"home": "Bengals",
-"away": "Chiefs",
-"margin": -6.34,
-"model_home": 0.3193,
-"mkt_home": 0.4347,
-"p_home": 0.3539,
+"id": "401873141",
+"game": "Packers @ Bears",
+"commence": "2026-12-25T13:00:00-05:00",
+"home": "Bears",
+"away": "Packers",
+"margin": 1.26,
+"model_home": 0.5372,
+"mkt_home": 0.6301,
+"p_home": 0.5558,
 "why": [
-"rating -5.9 (home)",
-"home +0.9"
+"rating -0.6 (home)",
+"home +1.0",
+"Packers short week"
 ],
 "best": {
-"team": "Chiefs",
-"price": 0.59,
-"edge": 0.0645,
-"p": 0.6461
-},
-"status": "PLAY"
-},
-{
-"sport": "nfl",
-"id": "401873110",
-"game": "Falcons @ Browns",
-"commence": "2026-12-13T13:00:00-05:00",
-"home": "Browns",
-"away": "Falcons",
-"margin": 1.46,
-"model_home": 0.5429,
-"mkt_home": 0.6594,
-"p_home": 0.5779,
-"why": [
-"rating +0.8 (home)",
-"home +0.9",
-"Deshaun Watson Injured Reserve -2.2",
-"Michael Penix Jr. Out -1.8"
-],
-"best": {
-"team": "Falcons",
-"price": 0.33,
-"edge": 0.2219,
-"p": 0.4221
+"team": "Packers",
+"price": 0.36,
+"edge": 0.181,
+"p": 0.4442
 },
 "status": "edge too big - likely missing info"
 },
 {
 "sport": "nfl",
-"id": "401873117",
-"game": "Titans @ Lions",
-"commence": "2026-12-13T13:00:00-05:00",
-"home": "Lions",
-"away": "Titans",
-"margin": 15.71,
-"model_home": 0.8778,
-"mkt_home": 0.799,
-"p_home": 0.8541,
-"why": [
-"rating +12.0 (home)",
-"home +0.9"
-],
-"best": {
-"team": "Lions",
-"price": 0.81,
-"edge": 0.0406,
-"p": 0.8541
-},
-"status": "PLAY"
-},
-{
-"sport": "nfl",
-"id": "401873111",
-"game": "Bears @ Dolphins",
-"commence": "2026-12-13T13:00:00-05:00",
-"home": "Dolphins",
-"away": "Bears",
-"margin": -8.05,
-"model_home": 0.2756,
-"mkt_home": 0.0751,
-"p_home": 0.2154,
-"why": [
-"rating -8.8 (home)",
-"home +0.9",
-"Caleb Williams Questionable -1.0",
-"wind 17 mph, rain 0.0 mm/h"
-],
-"best": {
-"team": "Dolphins",
-"price": 0.08,
-"edge": 1.5301,
-"p": 0.2154
-},
-"status": "edge too big - likely missing info"
-},
-{
-"sport": "nfl",
-"id": "401873112",
-"game": "Broncos @ Jets",
-"commence": "2026-12-13T13:00:00-05:00",
-"home": "Jets",
-"away": "Broncos",
-"margin": -2.87,
-"model_home": 0.4159,
-"mkt_home": 0.3859,
-"p_home": 0.4069,
+"id": "401873142",
+"game": "Bills @ Broncos",
+"commence": "2026-12-25T16:30:00-05:00",
+"home": "Broncos",
+"away": "Bills",
+"margin": -4.99,
+"model_home": 0.3557,
+"mkt_home": 0.3874,
+"p_home": 0.3621,
 "why": [
 "rating -4.2 (home)",
-"home +0.9",
-"Jets off bye"
+"home +1.0",
+"Broncos short week"
 ],
 "best": {
-"team": "Jets",
-"price": 0.4,
-"edge": -0.0238,
-"p": 0.4069
+"team": "Bills",
+"price": 0.62,
+"edge": 0.0023,
+"p": 0.6379
 },
 "status": "no edge"
 },
 {
 "sport": "nfl",
-"id": "401873114",
-"game": "Colts @ Eagles",
-"commence": "2026-12-13T13:00:00-05:00",
-"home": "Eagles",
-"away": "Colts",
-"margin": 0.51,
-"model_home": 0.5151,
-"mkt_home": 0.5863,
-"p_home": 0.5364,
+"id": "401873143",
+"game": "Rams @ Seahawks",
+"commence": "2026-12-25T20:15:00-05:00",
+"home": "Seahawks",
+"away": "Rams",
+"margin": 6.22,
+"model_home": 0.6774,
+"mkt_home": 0.6361,
+"p_home": 0.6692,
 "why": [
-"rating +1.1 (home)",
-"home +0.9",
-"Colts off bye",
-"Jalen Hurts Injured Reserve -0.8"
+"rating +3.0 (home)",
+"home +1.0",
+"Rams short week"
+],
+"best": {
+"team": "Seahawks",
+"price": 0.66,
+"edge": -0.0097,
+"p": 0.6692
+},
+"status": "no edge"
+},
+{
+"sport": "nfl",
+"id": "401873145",
+"game": "Bengals @ Colts",
+"commence": "2026-12-26T16:30:00-05:00",
+"home": "Colts",
+"away": "Bengals",
+"margin": -4.41,
+"model_home": 0.3721,
+"mkt_home": 0.2604,
+"p_home": 0.3497,
+"why": [
+"rating -4.2 (home)",
+"home +1.0"
 ],
 "best": {
 "team": "Colts",
-"price": 0.41,
-"edge": 0.0858,
-"p": 0.4636
+"price": 0.25,
+"edge": 0.3292,
+"p": 0.3497
 },
-"status": "PLAY"
-},
-{
-"sport": "nfl",
-"id": "401873113",
-"game": "Texans @ Commanders",
-"commence": "2026-12-13T13:00:00-05:00",
-"home": "Commanders",
-"away": "Texans",
-"margin": -3.98,
-"model_home": 0.3839,
-"mkt_home": 0.4322,
-"p_home": 0.3984,
-"why": [
-"rating -3.5 (home)",
-"home +0.9",
-"Jayden Daniels Questionable -0.8"
-],
-"best": {
-"team": "Texans",
-"price": 0.58,
-"edge": 0.0076,
-"p": 0.6016
-},
-"status": "no edge"
+"status": "edge too big - likely missing info"
 },
 {
 "sport": "nfl",
-"id": "401873115",
-"game": "Saints @ Panthers",
-"commence": "2026-12-13T13:00:00-05:00",
-"home": "Panthers",
-"away": "Saints",
-"margin": 7.78,
-"model_home": 0.7177,
-"mkt_home": 0.6861,
-"p_home": 0.7082,
-"why": [
-"rating +4.1 (home)",
-"home +0.9",
-"Tyler Shough Out -1.7"
-],
-"best": {
-"team": "Panthers",
-"price": 0.7,
-"edge": -0.009,
-"p": 0.7082
-},
-"status": "no edge"
-},
-{
-"sport": "nfl",
-"id": "401873116",
-"game": "Buccaneers @ Ravens",
-"commence": "2026-12-13T13:00:00-05:00",
-"home": "Ravens",
-"away": "Buccaneers",
-"margin": -0.64,
-"model_home": 0.481,
-"mkt_home": 0.5475,
-"p_home": 0.501,
-"why": [
-"rating -0.3 (home)",
-"home +0.9",
-"Ravens off bye",
-"Lamar Jackson Injured Reserve -2.3"
-],
-"best": {
-"team": "Buccaneers",
-"price": 0.45,
-"edge": 0.0678,
-"p": 0.499
-},
-"status": "PLAY"
-},
-{
-"sport": "nfl",
-"id": "401873118",
-"game": "Chargers @ Raiders",
-"commence": "2026-12-13T16:05:00-05:00",
-"home": "Raiders",
-"away": "Chargers",
-"margin": 2.8,
-"model_home": 0.582,
-"mkt_home": 0.6174,
-"p_home": 0.5926,
-"why": [
-"rating +0.8 (home)",
-"home +0.9",
-"Raiders off bye"
-],
-"best": {
-"team": "Chargers",
-"price": 0.38,
-"edge": 0.0274,
-"p": 0.4074
-},
-"status": "no edge"
-},
-{
-"sport": "nfl",
-"id": "401873120",
-"game": "Rams @ 49ers",
-"commence": "2026-12-13T16:25:00-05:00",
-"home": "49ers",
-"away": "Rams",
-"margin": 5.29,
-"model_home": 0.6525,
-"mkt_home": 0.6919,
-"p_home": 0.6643,
+"id": "401873147",
+"game": "Commanders @ Vikings",
+"commence": "2026-12-26T20:00:00-05:00",
+"home": "Vikings",
+"away": "Commanders",
+"margin": 5.91,
+"model_home": 0.6692,
+"mkt_home": 0.7309,
+"p_home": 0.6815,
 "why": [
 "rating +3.6 (home)",
-"home +0.9"
+"home +1.0"
 ],
 "best": {
-"team": "Rams",
-"price": 0.3,
-"edge": 0.0667,
-"p": 0.3357
+"team": "Commanders",
+"price": 0.25,
+"edge": 0.2105,
+"p": 0.3185
+},
+"status": "edge too big - likely missing info"
+},
+{
+"sport": "nfl",
+"id": "401873146",
+"game": "Buccaneers @ Falcons",
+"commence": "2026-12-27T13:00:00-05:00",
+"home": "Falcons",
+"away": "Buccaneers",
+"margin": -0.28,
+"model_home": 0.4917,
+"mkt_home": 0.4104,
+"p_home": 0.4755,
+"why": [
+"rating +0.1 (home)",
+"home +1.0",
+"Michael Penix Jr. Injured Reserve -1.5"
+],
+"best": {
+"team": "Falcons",
+"price": 0.4,
+"edge": 0.1408,
+"p": 0.4755
+},
+"status": "PLAY"
+},
+{
+"sport": "nfl",
+"id": "401873150",
+"game": "Chargers @ Dolphins",
+"commence": "2026-12-27T13:00:00-05:00",
+"home": "Dolphins",
+"away": "Chargers",
+"margin": -2.01,
+"model_home": 0.4409,
+"mkt_home": 0.3395,
+"p_home": 0.4206,
+"why": [
+"rating -2.9 (home)",
+"home +1.0",
+"travel +0.4"
+],
+"best": {
+"team": "Dolphins",
+"price": 0.33,
+"edge": 0.2175,
+"p": 0.4206
+},
+"status": "edge too big - likely missing info"
+},
+{
+"sport": "nfl",
+"id": "401873148",
+"game": "Cardinals @ Saints",
+"commence": "2026-12-27T13:00:00-05:00",
+"home": "Saints",
+"away": "Cardinals",
+"margin": 2.36,
+"model_home": 0.5693,
+"mkt_home": 0.6989,
+"p_home": 0.5952,
+"why": [
+"rating +1.9 (home)",
+"home +1.0",
+"Tyler Shough Out -1.5"
+],
+"best": {
+"team": "Cardinals",
+"price": 0.28,
+"edge": 0.3764,
+"p": 0.4048
+},
+"status": "edge too big - likely missing info"
+},
+{
+"sport": "nfl",
+"id": "401873151",
+"game": "Patriots @ Jets",
+"commence": "2026-12-27T13:00:00-05:00",
+"home": "Jets",
+"away": "Patriots",
+"margin": -1.84,
+"model_home": 0.4457,
+"mkt_home": 0.5273,
+"p_home": 0.462,
+"why": [
+"rating -4.3 (home)",
+"home +1.0",
+"Drake Maye Out -2.6"
+],
+"best": {
+"team": "Patriots",
+"price": 0.46,
+"edge": 0.1269,
+"p": 0.538
+},
+"status": "market moved 24 pts against - news"
+},
+{
+"sport": "nfl",
+"id": "401873144",
+"game": "Panthers @ Steelers",
+"commence": "2026-12-27T13:00:00-05:00",
+"home": "Steelers",
+"away": "Panthers",
+"margin": -0.7,
+"model_home": 0.4793,
+"mkt_home": 0.4193,
+"p_home": 0.4673,
+"why": [
+"rating -0.7 (home)",
+"home +1.0",
+"Mason Rudolph Out -0.9"
+],
+"best": {
+"team": "Steelers",
+"price": 0.4,
+"edge": 0.1211,
+"p": 0.4673
 },
 "status": "market moved 21 pts against - news"
 },
 {
 "sport": "nfl",
-"id": "401873121",
-"game": "Giants @ Seahawks",
-"commence": "2026-12-13T16:25:00-05:00",
-"home": "Seahawks",
+"id": "401873149",
+"game": "Browns @ Ravens",
+"commence": "2026-12-27T13:00:00-05:00",
+"home": "Ravens",
+"away": "Browns",
+"margin": 2.02,
+"model_home": 0.5594,
+"mkt_home": 0.5671,
+"p_home": 0.561,
+"why": [
+"rating +0.7 (home)",
+"home +1.0"
+],
+"best": {
+"team": "Browns",
+"price": 0.43,
+"edge": -0.0181,
+"p": 0.439
+},
+"status": "no edge"
+},
+{
+"sport": "nfl",
+"id": "401873152",
+"game": "Titans @ Raiders",
+"commence": "2026-12-27T16:05:00-05:00",
+"home": "Raiders",
+"away": "Titans",
+"margin": 2.62,
+"model_home": 0.5771,
+"mkt_home": 0.5824,
+"p_home": 0.5781,
+"why": [
+"rating +0.9 (home)",
+"home +1.0"
+],
+"best": {
+"team": "Titans",
+"price": 0.42,
+"edge": -0.0347,
+"p": 0.4219
+},
+"status": "no edge"
+},
+{
+"sport": "nfl",
+"id": "401873153",
+"game": "49ers @ Chiefs",
+"commence": "2026-12-27T16:25:00-05:00",
+"home": "Chiefs",
+"away": "49ers",
+"margin": -2.19,
+"model_home": 0.4357,
+"mkt_home": 0.3869,
+"p_home": 0.4259,
+"why": [
+"rating -2.8 (home)",
+"home +1.0"
+],
+"best": {
+"team": "Chiefs",
+"price": 0.38,
+"edge": 0.0743,
+"p": 0.4259
+},
+"status": "market moved 20 pts against - news"
+},
+{
+"sport": "nfl",
+"id": "401873154",
+"game": "Jaguars @ Cowboys",
+"commence": "2026-12-27T20:20:00-05:00",
+"home": "Cowboys",
+"away": "Jaguars",
+"margin": -5.91,
+"model_home": 0.3308,
+"mkt_home": 0.3496,
+"p_home": 0.3346,
+"why": [
+"rating -6.6 (home)",
+"home +1.0",
+"Trevor Lawrence Questionable -1.3"
+],
+"best": {
+"team": "Jaguars",
+"price": 0.66,
+"edge": -0.0152,
+"p": 0.6654
+},
+"status": "no edge"
+},
+{
+"sport": "nfl",
+"id": "401873155",
+"game": "Giants @ Lions",
+"commence": "2026-12-28T20:15:00-05:00",
+"home": "Lions",
 "away": "Giants",
-"margin": 9.16,
-"model_home": 0.7513,
-"mkt_home": 0.7443,
-"p_home": 0.7492,
+"margin": 9.95,
+"model_home": 0.7694,
+"mkt_home": 0.6949,
+"p_home": 0.7545,
 "why": [
-"rating +8.1 (home)",
-"home +0.9",
-"travel +0.4",
-"Drew Lock Injured Reserve -2.4"
+"rating +6.9 (home)",
+"home +1.0"
 ],
 "best": {
-"team": "Seahawks",
-"price": 0.75,
-"edge": -0.0182,
-"p": 0.7492
+"team": "Lions",
+"price": 0.72,
+"edge": 0.0278,
+"p": 0.7545
 },
 "status": "no edge"
-},
-{
-"sport": "nfl",
-"id": "401873122",
-"game": "Bills @ Packers",
-"commence": "2026-12-13T20:20:00-05:00",
-"home": "Packers",
-"away": "Bills",
-"margin": -3.44,
-"model_home": 0.3994,
-"mkt_home": 0.4269,
-"p_home": 0.4077,
-"why": [
-"rating -3.5 (home)",
-"home +0.9"
-],
-"best": {
-"team": "Bills",
-"price": 0.58,
-"edge": -0.0079,
-"p": 0.5923
-},
-"status": "no edge"
-},
-{
-"sport": "nfl",
-"id": "401873123",
-"game": "Steelers @ Jaguars",
-"commence": "2026-12-14T20:15:00-05:00",
-"home": "Jaguars",
-"away": "Steelers",
-"margin": 5.04,
-"model_home": 0.6456,
-"mkt_home": 0.7053,
-"p_home": 0.6635,
-"why": [
-"rating +3.3 (home)",
-"home +0.9"
-],
-"best": {
-"team": "Steelers",
-"price": 0.28,
-"edge": 0.1441,
-"p": 0.3365
-},
-"status": "market moved 11 pts against - news"
 }
 ]
 },
@@ -24662,170 +24747,170 @@
 ]
 },
 "nfl": {
-"sd": 10.94,
-"w": 0.7,
-"hca": 0.87,
-"at": "2026-12-08T09:58:45.310187-05:00",
+"sd": 10.53,
+"w": 0.8,
+"hca": 1.0,
+"at": "2026-12-22T09:25:32.201177-05:00",
 "ratings": [
 {
 "team": "San Francisco 49ers",
-"r": 8.29,
-"n": 12
+"r": 8.1,
+"n": 14
 },
 {
 "team": "Seattle Seahawks",
-"r": 6.91,
-"n": 12
-},
-{
-"team": "Kansas City Chiefs",
-"r": 6.85,
-"n": 12
+"r": 7.13,
+"n": 14
 },
 {
 "team": "Buffalo Bills",
-"r": 6.0,
-"n": 12
+"r": 5.61,
+"n": 14
+},
+{
+"team": "Kansas City Chiefs",
+"r": 5.26,
+"n": 14
 },
 {
 "team": "Detroit Lions",
-"r": 4.99,
-"n": 12
-},
-{
-"team": "Los Angeles Rams",
-"r": 4.72,
-"n": 12
+"r": 4.87,
+"n": 14
 },
 {
 "team": "Jacksonville Jaguars",
-"r": 4.2,
-"n": 12
+"r": 4.43,
+"n": 14
 },
 {
-"team": "Chicago Bears",
-"r": 2.61,
-"n": 12
+"team": "Los Angeles Rams",
+"r": 4.09,
+"n": 14
 },
 {
 "team": "Green Bay Packers",
-"r": 2.46,
-"n": 12
+"r": 3.03,
+"n": 14
+},
+{
+"team": "Chicago Bears",
+"r": 2.4,
+"n": 14
 },
 {
 "team": "New England Patriots",
-"r": 2.14,
-"n": 12
+"r": 2.21,
+"n": 14
 },
 {
 "team": "Minnesota Vikings",
-"r": 1.85,
-"n": 12
+"r": 2.17,
+"n": 14
 },
 {
 "team": "Houston Texans",
-"r": 1.72,
-"n": 12
+"r": 1.49,
+"n": 14
 },
 {
 "team": "Denver Broncos",
-"r": 1.61,
-"n": 12
-},
-{
-"team": "Cincinnati Bengals",
-"r": 0.94,
-"n": 12
-},
-{
-"team": "Pittsburgh Steelers",
-"r": 0.93,
-"n": 12
+"r": 1.41,
+"n": 14
 },
 {
 "team": "Carolina Panthers",
-"r": -0.64,
-"n": 12
+"r": 1.03,
+"n": 14
 },
 {
-"team": "New York Giants",
-"r": -1.23,
-"n": 12
+"team": "Pittsburgh Steelers",
+"r": 0.31,
+"n": 14
 },
 {
-"team": "Tampa Bay Buccaneers",
-"r": -1.46,
-"n": 12
-},
-{
-"team": "Cleveland Browns",
-"r": -1.47,
-"n": 12
+"team": "Cincinnati Bengals",
+"r": 0.2,
+"n": 14
 },
 {
 "team": "Baltimore Ravens",
-"r": -1.77,
-"n": 12
+"r": -0.62,
+"n": 14
+},
+{
+"team": "Cleveland Browns",
+"r": -1.35,
+"n": 14
 },
 {
 "team": "Washington Commanders",
-"r": -1.81,
-"n": 12
+"r": -1.44,
+"n": 14
 },
 {
-"team": "Atlanta Falcons",
-"r": -2.23,
-"n": 12
-},
-{
-"team": "Dallas Cowboys",
-"r": -2.36,
-"n": 13
+"team": "New York Giants",
+"r": -2.0,
+"n": 14
 },
 {
 "team": "New York Jets",
-"r": -2.55,
-"n": 12
+"r": -2.08,
+"n": 14
 },
 {
-"team": "Las Vegas Raiders",
-"r": -3.99,
-"n": 12
+"team": "Dallas Cowboys",
+"r": -2.2,
+"n": 14
 },
 {
-"team": "Philadelphia Eagles",
-"r": -4.06,
-"n": 12
+"team": "Atlanta Falcons",
+"r": -2.59,
+"n": 14
 },
 {
-"team": "New Orleans Saints",
-"r": -4.74,
-"n": 12
+"team": "Tampa Bay Buccaneers",
+"r": -2.66,
+"n": 14
 },
 {
 "team": "Los Angeles Chargers",
-"r": -4.75,
-"n": 12
+"r": -3.26,
+"n": 14
 },
 {
-"team": "Arizona Cardinals",
-"r": -4.86,
-"n": 13
+"team": "New Orleans Saints",
+"r": -3.97,
+"n": 14
 },
 {
 "team": "Indianapolis Colts",
-"r": -5.15,
-"n": 12
+"r": -4.03,
+"n": 14
 },
 {
-"team": "Miami Dolphins",
-"r": -6.16,
-"n": 12
+"team": "Philadelphia Eagles",
+"r": -4.67,
+"n": 14
+},
+{
+"team": "Las Vegas Raiders",
+"r": -4.97,
+"n": 14
+},
+{
+"team": "Arizona Cardinals",
+"r": -5.85,
+"n": 14
 },
 {
 "team": "Tennessee Titans",
-"r": -6.99,
-"n": 12
+"r": -5.86,
+"n": 14
+},
+{
+"team": "Miami Dolphins",
+"r": -6.18,
+"n": 14
 }
 ]
 },
