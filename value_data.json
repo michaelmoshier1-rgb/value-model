@@ -10205,10 +10205,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.34,
+"close_fair": 0.335,
+"clv": -0.00069,
+"close_mins": 30
 },
 "401924740|h2h": {
 "id": "401924740|h2h",
@@ -10239,10 +10239,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.52,
+"close_fair": 0.52,
+"clv": -0.0142,
+"close_mins": 30
 },
 "401921147|h2h": {
 "id": "401921147|h2h",
@@ -10273,10 +10273,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.51,
+"close_fair": 0.505,
+"clv": -0.00491,
+"close_mins": 30
 },
 "401920314|h2h": {
 "id": "401920314|h2h",
@@ -10307,10 +10307,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.18,
+"close_fair": 0.175,
+"clv": -0.1714,
+"close_mins": 30
 },
 "401919000|h2h": {
 "id": "401919000|h2h",
@@ -10341,10 +10341,10 @@
 "pl": null,
 "home_score": null,
 "away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"close_price": 0.42,
+"close_fair": 0.415,
+"clv": -0.11197,
+"close_mins": 30
 },
 "401920725|h2h": {
 "id": "401920725|h2h",
@@ -18877,7 +18877,7 @@
 }
 },
 "401874414": {
-"t": "2026-12-22T18:30:24.252861-05:00",
+"t": "2026-12-22T19:04:15.381162-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -19776,7 +19776,7 @@
 }
 },
 "401920725": {
-"t": "2026-12-22T18:30:24.252861-05:00",
+"t": "2026-12-22T19:04:15.381162-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -19807,7 +19807,7 @@
 }
 },
 "401920127": {
-"t": "2026-12-22T18:30:24.252861-05:00",
+"t": "2026-12-22T19:04:15.381162-05:00",
 "k": {
 "h2h": {
 "home": [
@@ -19838,7 +19838,7 @@
 }
 },
 "401873146": {
-"t": "2026-12-22T18:30:24.252861-05:00",
+"t": "2026-12-22T19:04:15.381162-05:00",
 "k": {
 "h2h": {
 "away": [
@@ -19849,8 +19849,8 @@
 ],
 "home": [
 0.4,
-0.41,
-0.59,
+0.42,
+0.58,
 0.6
 ]
 },
