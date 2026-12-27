@@ -10439,14 +10439,14 @@
 "Michael Penix Jr. Injured Reserve -1.5"
 ],
 "locked_at": "2026-12-22T09:25:32.201177-05:00",
-"result": null,
-"pl": null,
-"home_score": null,
-"away_score": null,
-"close_price": null,
-"close_fair": null,
-"clv": null,
-"close_mins": null
+"result": "L",
+"pl": -1.0,
+"home_score": 9.0,
+"away_score": 26.0,
+"close_price": 0.38,
+"close_fair": 0.38,
+"clv": -0.08829,
+"close_mins": 68
 },
 "401910173|h2h": {
 "id": "401910173|h2h",
